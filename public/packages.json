@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-08T18:25:18.000Z",
+  "generatedAt": "2026-12-09T11:09:30.000Z",
   "source": {
     "repository": "https://github.com/microsoft/winget-pkgs.git",
-    "commit": "1a39f416877ceb5505ad2a49e43952c435f913be"
+    "commit": "dd75069372920ac9d1aec0001072852ae84b43b9"
   },
   "data": [
     {
@@ -467,6 +467,31 @@
       }
     },
     {
+      "id": "1broseidon.cymbal",
+      "name": "cymbal",
+      "publisher": "1broseidon",
+      "version": "0.17.0",
+      "description": "Language-agnostic code navigation CLI powered by tree-sitter.",
+      "tags": [
+        "agent",
+        "ai",
+        "cli",
+        "code-analysis",
+        "code-navigation",
+        "code-search",
+        "developer-tools",
+        "sqlite",
+        "static-analysis",
+        "tree-sitter"
+      ],
+      "category": "Development",
+      "icon": {
+        "monogram": "CY",
+        "background": "#BE123C",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "1broseidon.ketch",
       "name": "ketch",
       "publisher": "1broseidon",
@@ -641,7 +666,7 @@
       "id": "2BrightSparks.SyncBackFree",
       "name": "SyncBackFree",
       "publisher": "2BrightSparks",
-      "version": "12.1.34.0",
+      "version": "12.2.20.0",
       "description": "Windows Backup Software that is free for personal, educational, charity, government, and commercial use.",
       "tags": [
         "backup",
@@ -659,7 +684,7 @@
       "id": "2BrightSparks.SyncBackPro",
       "name": "SyncBackPro",
       "publisher": "2BrightSparks",
-      "version": "12.1.34.0",
+      "version": "12.2.20.0",
       "description": "SyncBackPro backup software, the professional's tool to backup, synchronize, and restore data files.",
       "tags": [
         "backup",
@@ -676,7 +701,7 @@
       "id": "2BrightSparks.SyncBackSE",
       "name": "SyncBackSE",
       "publisher": "2BrightSparks",
-      "version": "12.1.34.0",
+      "version": "12.2.20.0",
       "description": "SyncBackSE is the ideal Windows solution for home users to backup their personal data.",
       "tags": [
         "backup",
@@ -4098,6 +4123,45 @@
       }
     },
     {
+      "id": "Acer.AcerSense.ARM64",
+      "name": "AcerSense (ARM64)",
+      "publisher": "Acer",
+      "version": "5.0.2068",
+      "description": "A versatile application that lets you access all of your device's AI features in one place. Monitor your device's performance, optimize battery settings, perform a device health checkup, and more with the AcerSense application.",
+      "tags": [
+        "9nt9vkd8qcw7",
+        "acer-app-center",
+        "acer-sense-arm64",
+        "acersense-arm64"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "AA",
+        "background": "#4338CA",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "Acer.AcerSense.x64",
+      "name": "AcerSense (x64)",
+      "publisher": "Acer",
+      "version": "5.0.2048",
+      "description": "A versatile application that lets you access all of your device's AI features in one place. Monitor your device's performance, optimize battery settings, perform a device health checkup, and more with the AcerSense application.",
+      "tags": [
+        "9nt9vkd8qcw7",
+        "acer-app-center",
+        "acer-sense-64-bit",
+        "acersense-64-bit",
+        "acersense64bit"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "AX",
+        "background": "#2563EB",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "Acer.AutoDetectSerialNumber",
       "name": "AutoDetectSerialNumber",
       "publisher": "Acer",
@@ -6042,7 +6106,7 @@
       "id": "Adobe.Acrobat.Reader.64-bit",
       "name": "Adobe Acrobat Reader (64-bit)",
       "publisher": "Adobe",
-      "version": "26.003.22182",
+      "version": "26.003.22210",
       "description": "The free global standard for reliably viewing, printing, signing, and commenting on PDF documents.",
       "tags": [
         "adobe-acrobat-reader-dc",
@@ -6727,7 +6791,7 @@
       "id": "Aenvo.MuseLink",
       "name": "MuseLink",
       "publisher": "github",
-      "version": "0.6.0",
+      "version": "0.6.1",
       "description": "Lets Muse search, read, and write files in authorized Windows folders and drives, and optionally run project commands in a write-restricted sandbox with local approval.",
       "tags": [
         "ai",
@@ -6956,7 +7020,7 @@
       "id": "AffluentLabs.ZestSSH",
       "name": "ZestSSH",
       "publisher": "Affluent Labs",
-      "version": "5.3.0",
+      "version": "5.4.1",
       "description": "Cross-platform SSH, SFTP, and terminal client for developers, sysadmins, and homelabs.",
       "tags": [
         "console",
@@ -7184,7 +7248,7 @@
       "id": "AgentClash.AgentClash",
       "name": "AgentClash",
       "publisher": "AgentClash",
-      "version": "3.0.0",
+      "version": "3.1.1",
       "description": "CLI for the AgentClash AI agent evaluation platform",
       "tags": [
         "ai",
@@ -9493,7 +9557,7 @@
       "id": "Akka.Cli",
       "name": "Akka CLI",
       "publisher": "Akka",
-      "version": "3.0.86",
+      "version": "3.0.87",
       "description": "CLI for building and deploying Akka applications",
       "tags": [],
       "category": "Others",
@@ -9521,7 +9585,7 @@
       "id": "akon47.ClaudeAccountSwitcher",
       "name": "Claude Account Switcher",
       "publisher": "Kim, Hwan",
-      "version": "0.12.0",
+      "version": "0.14.0",
       "description": "A Windows system-tray app to switch and concurrently run multiple Claude Code (CLI) accounts.",
       "tags": [
         "account-switcher",
@@ -9637,7 +9701,7 @@
       "id": "alagrede.znote",
       "name": "znote",
       "publisher": "alagrede",
-      "version": "4.10.0",
+      "version": "4.12.0",
       "description": "Markdown-based note-taking app for developers",
       "tags": [
         "dev",
@@ -10640,7 +10704,7 @@
       "id": "Alexbed.ALMP",
       "name": "Alexbed Light Media Player",
       "publisher": "Alexander Bediako",
-      "version": "8.6.2",
+      "version": "8.7.0",
       "description": "A simple, free, offline media player for Windows with big clear buttons, built on mpv.",
       "tags": [
         "accessibility",
@@ -11035,7 +11099,7 @@
       "id": "Alibaba.AlibabaCloudCLI",
       "name": "Alibaba Cloud CLI",
       "publisher": "Alibaba Cloud",
-      "version": "3.6.0",
+      "version": "3.6.1",
       "description": "The Alibaba Cloud CLI is a tool to manage and use Alibaba Cloud resources through a command line interface. It is written in Go and built on the top of Alibaba Cloud OpenAPI.",
       "tags": [
         "alibaba-cloud",
@@ -11669,7 +11733,7 @@
       "id": "Alibaba.QwenWork.CN",
       "name": "CN",
       "publisher": "Alibaba",
-      "version": "2.5.0",
+      "version": "2.5.1",
       "description": "Beyond chat, get it done",
       "tags": [
         "agent",
@@ -16090,7 +16154,7 @@
       "id": "AMD.LemonadeServer",
       "name": "Lemonade Server",
       "publisher": "AMD",
-      "version": "2026.50.7",
+      "version": "2026.50.10",
       "description": "Refreshingly fast LLMs on GPUs and NPUs.",
       "tags": [
         "ai",
@@ -17122,6 +17186,27 @@
       "icon": {
         "monogram": "WE",
         "background": "#0F766E",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "anasedf.PimPid",
+      "name": "PimPid",
+      "publisher": "anasedf",
+      "version": "1.0.0",
+      "description": "Fix text typed in the wrong keyboard layout between Thai and English with one hotkey.",
+      "tags": [
+        "input",
+        "keyboard",
+        "keyboard-layout",
+        "thai",
+        "typo",
+        "utility"
+      ],
+      "category": "Utilities",
+      "icon": {
+        "monogram": "PI",
+        "background": "#2563EB",
         "foreground": "#FFFFFF"
       }
     },
@@ -18310,7 +18395,7 @@
       "id": "Anomaly.OpenCode.Desktop",
       "name": "OpenCode",
       "publisher": "OpenCode",
-      "version": "2.4.6",
+      "version": "2.5.0",
       "description": "The open source AI coding agent as a desktop app.",
       "tags": [
         "ai",
@@ -20155,7 +20240,7 @@
       "id": "Appest.TickTick",
       "name": "TickTick",
       "publisher": "Appest.com",
-      "version": "8.2.6.0",
+      "version": "8.2.7.0",
       "description": "To-Do List & Calendar",
       "tags": [
         "agenda",
@@ -20889,7 +20974,7 @@
       "id": "Apryse.Able2Extract.Professional",
       "name": "Able2Extract Professional",
       "publisher": "Investintech.com Inc.",
-      "version": "21.0",
+      "version": "22.0",
       "description": "The All-in-One PDF Converter",
       "tags": [
         "docs",
@@ -21656,7 +21741,7 @@
       "id": "Arelle.Arelle",
       "name": "Arelle",
       "publisher": "Arelle",
-      "version": "2.48.0",
+      "version": "2.48.1",
       "description": "Arelle is an end-to-end open source XBRL platform",
       "tags": [],
       "category": "Others",
@@ -21736,7 +21821,7 @@
       "id": "Argente.DataShredder",
       "name": "Argente Data Shredder",
       "publisher": "Raúl Argente",
-      "version": "1.0.9.4",
+      "version": "1.0.9.5",
       "description": "Securely delete all types of files and sensitive data, ensuring they can never be recovered.",
       "tags": [
         "data-shredder"
@@ -21752,7 +21837,7 @@
       "id": "Argente.DriveAnalyzer",
       "name": "Argente Drive Analyzer",
       "publisher": "Raúl Argente",
-      "version": "1.0.2.6",
+      "version": "1.0.2.7",
       "description": "Analyze and optimize your drive storage to identify space-consuming files, remove unnecessary content, and improve system performance.",
       "tags": [
         "disk",
@@ -21770,7 +21855,7 @@
       "id": "Argente.DriveCleaner",
       "name": "Argente Drive Cleaner",
       "publisher": "Raúl Argente",
-      "version": "3.1.2.9",
+      "version": "3.1.3.0",
       "description": "Detect and remove all types of unnecessary files, freeing up space quickly and safely.",
       "tags": [],
       "category": "Others",
@@ -21784,7 +21869,7 @@
       "id": "Argente.DuplicateFinder",
       "name": "Argente Duplicate Finder",
       "publisher": "Raúl Argente",
-      "version": "2.0.8.0",
+      "version": "2.0.8.1",
       "description": "Search for all duplicate files on your computer and remove those that only take up unnecessary space.",
       "tags": [],
       "category": "Others",
@@ -21798,7 +21883,7 @@
       "id": "Argente.MalwareCleaner",
       "name": "Argente Malware Cleaner",
       "publisher": "Raúl Argente",
-      "version": "3.1.1.6",
+      "version": "3.1.1.7",
       "description": "Detect and remove all types of malware. The perfect complement to your antivirus, ensuring your system is free of threats while protecting your data and privacy.",
       "tags": [],
       "category": "Security & Privacy",
@@ -21812,7 +21897,7 @@
       "id": "Argente.PasswordManager",
       "name": "Argente Password Manager",
       "publisher": "Raúl Argente",
-      "version": "1.0.4.5",
+      "version": "1.0.4.6",
       "description": "Manage and protect your passwords, notes, emails, and other encrypted data with automatic secure password generation.",
       "tags": [
         "password-manager",
@@ -21829,7 +21914,7 @@
       "id": "Argente.RegistryCleaner",
       "name": "Argente Registry Cleaner",
       "publisher": "Raúl Argente",
-      "version": "4.1.1.9",
+      "version": "4.1.2.0",
       "description": "Detect and remove errors in the Windows® registry to improve system performance and stability.",
       "tags": [],
       "category": "Others",
@@ -21843,7 +21928,7 @@
       "id": "Argente.SoftwareUpdater",
       "name": "Argente Software Updater",
       "publisher": "Raúl Argente",
-      "version": "1.1.1.0",
+      "version": "1.1.1.1",
       "description": "Detect and automatically update your programs to keep the system secure, stable, and up to date with the latest versions.",
       "tags": [],
       "category": "Others",
@@ -21857,7 +21942,7 @@
       "id": "Argente.StartupManager",
       "name": "Argente Startup Manager",
       "publisher": "Raúl Argente",
-      "version": "4.1.0.8",
+      "version": "4.1.0.9",
       "description": "Manage all applications that start with Windows® when your computer boots. Gain speed and security by disabling or removing startup applications that slow down system startup.",
       "tags": [],
       "category": "Security & Privacy",
@@ -21871,7 +21956,7 @@
       "id": "Argente.SystemManager",
       "name": "Argente System Manager",
       "publisher": "Raúl Argente",
-      "version": "1.0.6.4",
+      "version": "1.0.6.5",
       "description": "Automate system configuration, install or uninstall applications, and automatically optimize system performance with ease.",
       "tags": [],
       "category": "Others",
@@ -21885,7 +21970,7 @@
       "id": "Argente.SystemRepair",
       "name": "Argente System Repair",
       "publisher": "Raúl Argente",
-      "version": "1.1.1.5",
+      "version": "1.1.1.6",
       "description": "Repair all types of system errors and optimize it automatically to keep it stable, secure, and running at peak performance.",
       "tags": [],
       "category": "Others",
@@ -21899,7 +21984,7 @@
       "id": "Argente.UninstallManager",
       "name": "Argente Uninstall Manager",
       "publisher": "Raúl Argente",
-      "version": "4.1.1.3",
+      "version": "4.1.1.4",
       "description": "Manage all installed applications on your computer. Free up space by uninstalling or removing applications you no longer use.",
       "tags": [],
       "category": "Others",
@@ -21986,7 +22071,7 @@
       "id": "Argotronic.ArgusMonitor",
       "name": "Argus Monitor",
       "publisher": "Argotronic GmbH",
-      "version": "7.5.1.3201",
+      "version": "7.5.1.3202",
       "description": "Fan speed control based on all available temperature sources, like HDD/SSD or GPU temperatures.",
       "tags": [
         "cpu",
@@ -22792,7 +22877,7 @@
       "id": "ArtCraft.CraftAnything",
       "name": "Craft Anything",
       "publisher": "Learning Machines LLC",
-      "version": "0.6.1",
+      "version": "0.7.0",
       "description": "See how any website, app or game works, then have AI build your own version.",
       "tags": [
         "agent",
@@ -22971,7 +23056,7 @@
       "id": "ArtCraft.PhotoCraft",
       "name": "PhotoCraft",
       "publisher": "Learning Machines LLC",
-      "version": "0.24.3",
+      "version": "0.24.4",
       "description": "An open-source, clean-room reimplementation of Adobe Photoshop in pure Rust",
       "tags": [
         "image",
@@ -23155,7 +23240,7 @@
       "id": "Articulate.Articulate360",
       "name": "Articulate 360",
       "publisher": "Articulate Global, LLC",
-      "version": "1.131.39495.0",
+      "version": "1.132.39598.0",
       "description": "The #1 e‐learning platform for creating workplace training",
       "tags": [],
       "category": "Others",
@@ -23324,7 +23409,7 @@
       "id": "arvindell.SessionGraph",
       "name": "SessionGraph",
       "publisher": "sessiongraph",
-      "version": "1.0.40",
+      "version": "1.0.41",
       "description": "Explore and visualize your local coding-agent session history.",
       "tags": [
         "coding-agents",
@@ -24244,7 +24329,7 @@
       "id": "AsjerS.VeSCU",
       "name": "VeSCU",
       "publisher": "AsjerS",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "description": "Versatile Screen Capture Utility",
       "tags": [
         "screencapture",
@@ -24477,7 +24562,7 @@
       "id": "AsterPrivacy.AsterMail",
       "name": "Aster Mail",
       "publisher": "Aster Privacy",
-      "version": "1.4.97",
+      "version": "1.4.99",
       "description": "Cross-platform encrypted email client",
       "tags": [
         "email",
@@ -26922,7 +27007,7 @@
       "id": "Automattic.Simplenote",
       "name": "Simplenote",
       "publisher": "Automattic, Inc.",
-      "version": "2.24.0",
+      "version": "2.27.2",
       "description": "Simplenote is an easy way to keep notes, lists, ideas and more. Your notes stay in sync with all your devices for free.",
       "tags": [
         "electron",
@@ -27595,7 +27680,7 @@
       "id": "AvivSinai.Bitbucket-CLI",
       "name": "Bitbucket CLI",
       "publisher": "Aviv Sinai",
-      "version": "0.42.1",
+      "version": "0.42.2",
       "description": "CLI for Bitbucket Cloud and Data Center",
       "tags": [
         "bitbucket",
@@ -28880,7 +28965,7 @@
       "id": "aziontech.azion",
       "name": "Azion CLI",
       "publisher": "Azion Technologies",
-      "version": "4.26.2",
+      "version": "4.28.0",
       "description": "Azion CLI is used for managing Azion services via command-line",
       "tags": [
         "cli",
@@ -30840,7 +30925,7 @@
       "id": "Balena.BalenaCLI",
       "name": "balena-cli",
       "publisher": "Balena Inc. (https://balena.io/)",
-      "version": "25.3.2",
+      "version": "26.0.0",
       "description": "The balena CLI is a Command Line Interface for balenaCloud or openBalena.",
       "tags": [
         "balena-io",
@@ -31009,7 +31094,7 @@
       "id": "BandBinder.BandBinder",
       "name": "BandBinder",
       "publisher": "Diligent Design and Consulting Incorporated",
-      "version": "1.8.0",
+      "version": "1.8.1",
       "description": "BandBinder keeps your charts, setlists and rehearsal notes in one place - solo or whole bands.",
       "tags": [],
       "category": "Design & Creation",
@@ -31085,7 +31170,7 @@
       "id": "Bandisoft.BandiView",
       "name": "BandiView",
       "publisher": "Bandisoft.com",
-      "version": "8.05",
+      "version": "8.06",
       "description": "A New Standard for Image Viewers",
       "tags": [
         "comic",
@@ -32273,7 +32358,7 @@
       "id": "Beeper.Beeper",
       "name": "Beeper",
       "publisher": "Beeper Inc.",
-      "version": "4.3.386",
+      "version": "4.3.412",
       "description": "All your chats in one app. Yes, really.",
       "tags": [
         "chat",
@@ -32549,7 +32634,7 @@
       "id": "BellSoft.LibericaJDK.11.Lite",
       "name": "Liberica JDK 11 Lite",
       "publisher": "BellSoft",
-      "version": "11.0.33.0.3+7",
+      "version": "11.0.33.10005",
       "description": "Liberica JDK is a free and open source Java Development Kit produced by BellSoft.",
       "tags": [
         "hotspot",
@@ -32885,7 +32970,7 @@
       "id": "BellSoft.LibericaJDK.17.Lite",
       "name": "Liberica JDK 17 Lite",
       "publisher": "BellSoft",
-      "version": "17.0.21.0.3+5",
+      "version": "17.0.21.10005",
       "description": "Liberica JDK is a free and open source Java Development Kit produced by BellSoft.",
       "tags": [
         "hotspot",
@@ -33121,7 +33206,7 @@
       "id": "BellSoft.LibericaJDK.21.Lite",
       "name": "Liberica JDK 21 Lite",
       "publisher": "BellSoft",
-      "version": "21.0.13.0.3+5",
+      "version": "21.0.13.10005",
       "description": "Liberica JDK is a free and open source Java Development Kit produced by BellSoft.",
       "tags": [
         "hotspot",
@@ -33475,7 +33560,7 @@
       "id": "BellSoft.LibericaJDK.8.Lite",
       "name": "Liberica JDK 8 Lite",
       "publisher": "BellSoft",
-      "version": "8.0.513.9",
+      "version": "8.0.514.5",
       "description": "Liberica JDK is a free and open source Java Development Kit produced by BellSoft.",
       "tags": [
         "hotspot",
@@ -34436,6 +34521,25 @@
       }
     },
     {
+      "id": "Benfranklinms.Glint",
+      "name": "Glint",
+      "publisher": "Benfranklinms",
+      "version": "0.2.0",
+      "description": "Spotlight-style search for Windows - files, apps, Settings and sums, typos forgiven.",
+      "tags": [
+        "file-search",
+        "launcher",
+        "search",
+        "spotlight"
+      ],
+      "category": "Utilities",
+      "icon": {
+        "monogram": "GL",
+        "background": "#2563EB",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "BenHollis.PNGGauntlet",
       "name": "PNGGauntlet",
       "publisher": "Ben Hollis",
@@ -35333,7 +35437,7 @@
       "id": "Betterbird.Betterbird",
       "name": "Betterbird",
       "publisher": "Betterbird Project",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "Betterbird is a fork of Mozilla Thunderbird with additional features and bugfixes.",
       "tags": [
         "email",
@@ -36098,7 +36202,7 @@
       "id": "Bilibili.Bilibili",
       "name": "哔哩哔哩",
       "publisher": "哔哩哔哩",
-      "version": "1.21.0",
+      "version": "1.21.1",
       "description": "Bilibili Windows client",
       "tags": [
         "animation",
@@ -36364,7 +36468,7 @@
       "id": "BinaryFortress.ClipboardFusion",
       "name": "ClipboardFusion",
       "publisher": "Binary Fortress Software",
-      "version": "6.3.0.0",
+      "version": "6.4.0.0",
       "description": "Supercharge Your Clipboard",
       "tags": [
         "clipboard",
@@ -36421,7 +36525,7 @@
       "id": "BinaryFortress.FileSeek",
       "name": "FileSeek",
       "publisher": "Binary Fortress Software",
-      "version": "7.2.0.0",
+      "version": "7.3.0.0",
       "description": "Lightning Fast File Search",
       "tags": [
         "directory",
@@ -36441,7 +36545,7 @@
       "id": "BinaryFortress.HashTools",
       "name": "HashTools",
       "publisher": "Binary Fortress Software",
-      "version": "4.8.4.0",
+      "version": "4.8.5.0",
       "description": "Compute and Check Hashes with One Click",
       "tags": [
         "checksum",
@@ -36465,7 +36569,7 @@
       "id": "BinaryFortress.LogFusion",
       "name": "LogFusion",
       "publisher": "Binary Fortress Software",
-      "version": "7.2.0.0",
+      "version": "7.3.0.0",
       "description": "Real-Time Log Monitoring Made Easy",
       "tags": [
         "log",
@@ -36483,7 +36587,7 @@
       "id": "BinaryFortress.TrayStatus",
       "name": "TrayStatus",
       "publisher": "Binary Fortress Software",
-      "version": "5.2.1.0",
+      "version": "5.3.0.0",
       "description": "Caps Lock, Num Lock, Scroll Lock, and more in your Tray",
       "tags": [
         "caps-lock",
@@ -36503,7 +36607,7 @@
       "id": "BinaryFortress.VoiceBot",
       "name": "VoiceBot",
       "publisher": "Binary Fortress Software",
-      "version": "4.0.0.0",
+      "version": "4.1.0.0",
       "description": "Voice Powered Game Control",
       "tags": [
         "automate",
@@ -36526,7 +36630,7 @@
       "id": "BinaryFortress.WindowInspector",
       "name": "Window Inspector",
       "publisher": "Binary Fortress Software",
-      "version": "3.9.2.0",
+      "version": "3.9.3.0",
       "description": "Inspect Your Desktop Windows",
       "tags": [
         "inspect",
@@ -38754,7 +38858,7 @@
       "id": "blacktop.ipsw",
       "name": "ipsw",
       "publisher": "blacktop",
-      "version": "3.1.760",
+      "version": "3.1.761",
       "description": "iOS/macOS Research Swiss Army Knife",
       "tags": [],
       "category": "Others",
@@ -38768,7 +38872,7 @@
       "id": "blacktop.ipswd",
       "name": "ipswd",
       "publisher": "blacktop",
-      "version": "3.1.759",
+      "version": "3.1.761",
       "description": "ipsw - Daemon",
       "tags": [],
       "category": "Others",
@@ -39996,7 +40100,7 @@
       "id": "Blur009.BlurAutoClicker",
       "name": "Blur-AutoClicker",
       "publisher": "Blur009",
-      "version": "3.10.2",
+      "version": "3.10.3",
       "description": "An Auto-clicker with a few advanced features and generally better performance than popular alternatives.",
       "tags": [
         "autoclick-bot",
@@ -40513,7 +40617,7 @@
       "id": "BookxSoftware.BookxNotePro",
       "name": "BookxNote Pro",
       "publisher": "BookxSoftware",
-      "version": "3.0.0.2023",
+      "version": "3.0.0.2025",
       "description": "A brand new ebook learning tool to boost you study and think, helping you memorize more efficiently.",
       "tags": [
         "annotate",
@@ -41087,7 +41191,7 @@
       "id": "Box.Box",
       "name": "Box",
       "publisher": "Box, Inc.",
-      "version": "2.55.145",
+      "version": "2.56.275",
       "description": "Apps for secure file sharing and collaboration from anywhere",
       "tags": [
         "backup",
@@ -41478,7 +41582,7 @@
       "id": "Brave.Brave.Beta",
       "name": "Brave Beta",
       "publisher": "Brave Software Inc",
-      "version": "159.1.102.61",
+      "version": "159.1.102.64",
       "description": "Brave Beta is an early preview for new versions of Brave that showcases the newest advances that we're bringing to your browser.",
       "tags": [
         "browser",
@@ -41909,7 +42013,7 @@
       "id": "BRFTech.filex",
       "name": "filex",
       "publisher": "BRF Tech",
-      "version": "0.65.1",
+      "version": "0.66.0",
       "description": "filex server, folder sync and command-line client in one binary",
       "tags": [
         "artificial-intelligence",
@@ -42153,7 +42257,7 @@
       "id": "BridgeCommunications.AskClyde",
       "name": "AskClyde",
       "publisher": "Bridge Communications, LLC",
-      "version": "2.2.8",
+      "version": "2.2.9",
       "description": "Encrypted remote desktop support, NOC monitoring, fleet automation, and Clyde AI diagnostics.",
       "tags": [
         "ai",
@@ -44643,7 +44747,7 @@
       "id": "Buildkite.Agent",
       "name": "Buildkite Agent",
       "publisher": "Buildkite Pty. Ltd.",
-      "version": "4.17.0",
+      "version": "4.18.0",
       "description": "The Buildkite Agent is an open-source toolkit written in Go for securely running build jobs on any device or network",
       "tags": [
         "buildkite",
@@ -44665,7 +44769,7 @@
       "id": "Buildkite.CLI",
       "name": "Buildkite CLI",
       "publisher": "Buildkite Pty. Ltd.",
-      "version": "3.71.0",
+      "version": "3.72.0",
       "description": "A command line interface for Buildkite.",
       "tags": [
         "buildkite",
@@ -45767,7 +45871,7 @@
       "id": "ByteDance.Doudian",
       "name": "Doudian",
       "publisher": "ByteDance",
-      "version": "1.3.7",
+      "version": "1.3.8",
       "description": "Douyin E-commerce Merchant One-Stop Business Operation Platform",
       "tags": [
         "after-sales",
@@ -46388,7 +46492,7 @@
       "id": "BytePioneer-AI.CodexHost",
       "name": "CodexHost",
       "publisher": "BytePioneer-AI",
-      "version": "0.38.0",
+      "version": "0.40.0",
       "description": "Run Pi, Claude Code, and other Agent Harnesses directly inside Codex Desktop",
       "tags": [
         "agent",
@@ -46572,7 +46676,7 @@
       "id": "C-POPLO.Unreal-GUI",
       "name": "Unreal-GUI",
       "publisher": "C-POPLO",
-      "version": "0.6.3.2",
+      "version": "0.6.4.0",
       "description": "Unreal-GUI Setup",
       "tags": [
         "automation",
@@ -48394,7 +48498,7 @@
       "id": "CassetteCat.CassetteCat",
       "name": "CassetteCat",
       "publisher": "CaffeineLabs",
-      "version": "1.0.4",
+      "version": "1.1.0",
       "description": "A local-first desktop music player for your audio library",
       "tags": [
         "audio",
@@ -48649,7 +48753,7 @@
       "id": "CatConnect.SotaConnect",
       "name": "Sota Connect",
       "publisher": "Cat Connect",
-      "version": "1.9.5+2276",
+      "version": "1.9.8+2334",
       "description": "Sota VPN helps bypass blocks and maintain privacy",
       "tags": [],
       "category": "Security & Privacy",
@@ -48952,7 +49056,7 @@
       "id": "cccadet.omni-sql",
       "name": "omni-sql",
       "publisher": "Cristian Carlos dos Santos",
-      "version": "0.25.1",
+      "version": "0.26.0",
       "description": "A desktop SQL IDE for PostgreSQL, MySQL, MariaDB, SQL Server, Oracle, MongoDB, and JDBC/ODBC databases.",
       "tags": [
         "database",
@@ -49075,7 +49179,7 @@
       "id": "CCGnomes.VaultManager",
       "name": "Vault Manager",
       "publisher": "CCGnomes",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Flash a Vault Node USB stick, then set the node up and manage it",
       "tags": [
         "flasher",
@@ -50381,7 +50485,7 @@
       "id": "ChangYo.Dela",
       "name": "Dela",
       "publisher": "ChangYo",
-      "version": "3.3.0",
+      "version": "3.3.1",
       "description": "Agent harness for SJTU students with campus services, an AI coding agent, and workspace tools.",
       "tags": [
         "agent",
@@ -50552,7 +50656,7 @@
       "id": "charles-lindecker.bloodborne-legendary-run",
       "name": "Bloodborne Legendary Run",
       "publisher": "Charles Lindecker",
-      "version": "3.4.1",
+      "version": "3.4.2",
       "description": "A Bloodborne companion: game guide and personal hunt tracker across the canvases",
       "tags": [
         "achievements",
@@ -52739,7 +52843,7 @@
       "id": "Chromium.ChromeDriver",
       "name": "ChromeDriver",
       "publisher": "Chromium",
-      "version": "158.0.8127.107",
+      "version": "159.0.8154.59",
       "description": "An open source tool for automated testing of webapps across many browsers",
       "tags": [],
       "category": "Browsers",
@@ -53307,7 +53411,7 @@
       "id": "CirclebackAI.Circleback",
       "name": "Circleback",
       "publisher": "Circleback AI, Inc.",
-      "version": "3.0.32",
+      "version": "3.0.33",
       "description": "AI-powered meeting notes, action items, automations, and search.",
       "tags": [],
       "category": "Productivity",
@@ -53321,7 +53425,7 @@
       "id": "CircleCI.CLI",
       "name": "CircleCI CLI",
       "publisher": "CircleCI",
-      "version": "1.22.0",
+      "version": "1.23.0",
       "description": "CircleCI command line tool.",
       "tags": [
         "circle-ci",
@@ -53554,7 +53658,7 @@
       "id": "Cisco.Webex",
       "name": "Webex",
       "publisher": "Cisco Systems, Inc",
-      "version": "46.11.0.36194",
+      "version": "46.12.0.36362",
       "description": "With industry leading video conferencing, calling, and contact center solutions, Webex fuels hybrid work for businesses of all sizes.",
       "tags": [
         "chat",
@@ -54246,7 +54350,7 @@
       "id": "CKopoer.BiliSail",
       "name": "BiliSail",
       "publisher": "CKopoer",
-      "version": "1.3.2007",
+      "version": "1.3.2008",
       "description": "A cross-platform Bilibili third-party client focused on the viewing experience.",
       "tags": [
         "bilibili",
@@ -54579,7 +54683,7 @@
       "id": "ClearanceClarence.SpaceSharp",
       "name": "SpaceSharp",
       "publisher": "ClearanceClarence",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "description": "Disk space analyzer for Windows that draws each drive as a zoomable treemap so you can see what is using space and clear it.",
       "tags": [
         "cleanup",
@@ -55646,7 +55750,7 @@
       "id": "CloudTalk.Phone",
       "name": "CloudTalk Phone",
       "publisher": "CloudTalk",
-      "version": "6.1.1",
+      "version": "6.1.2",
       "description": "CloudTalk Phone is the desktop softphone app for CloudTalk, enabling users to make and receive business calls, manage contacts, messages (SMS/MMS), and voicemails from Windows.",
       "tags": [],
       "category": "Others",
@@ -55690,7 +55794,7 @@
       "id": "clsid2.mpc-hc",
       "name": "MPC-HC",
       "publisher": "MPC-HC Team",
-      "version": "2.8.5",
+      "version": "2.8.6",
       "description": "MPC-HC is an extremely light-weight, open source media player for Windows. It supports all common video and audio file formats available for playback.",
       "tags": [
         "audio",
@@ -55937,7 +56041,7 @@
       "id": "co2lab.Anchors",
       "name": "Anchors",
       "publisher": "co2lab",
-      "version": "0.2.73",
+      "version": "0.2.78",
       "description": "Spec-first continuity framework for AI-assisted development",
       "tags": [
         "ai",
@@ -58107,7 +58211,7 @@
       "id": "colibrisec.ojo",
       "name": "ojo",
       "publisher": "colibrisec",
-      "version": "v0.5.2",
+      "version": "v0.5.3",
       "description": "Security scanner for dependencies, secrets, misconfiguration, and code",
       "tags": [
         "cli",
@@ -58128,7 +58232,7 @@
       "id": "ColinGPT9.ClipsKitty",
       "name": "Clips Kitty",
       "publisher": "ColinGPT9",
-      "version": "2.1.0",
+      "version": "3.0.0",
       "description": "Turn long videos into vertical clips using AI that runs on your own PC.",
       "tags": [
         "ai",
@@ -58297,7 +58401,7 @@
       "id": "CologneCodeCompany.XYplorer",
       "name": "XYplorer",
       "publisher": "Donald Lessau, Cologne Code Company",
-      "version": "28.50.0700",
+      "version": "28.50.0800",
       "description": "XYplorer is a file manager for Windows",
       "tags": [
         "file-manager",
@@ -59872,7 +59976,7 @@
       "id": "Cookieboty.Nomi",
       "name": "Nomi",
       "publisher": "Cookieboty",
-      "version": "2.5.17",
+      "version": "2.5.20",
       "description": "A desktop AI companion that connects any model, does the work itself, and delegates specialist jobs to coding agents.",
       "tags": [
         "agent",
@@ -61820,7 +61924,7 @@
       "id": "CPUID.CPU-Z.ROG",
       "name": "CPUID ROG CPU-Z",
       "publisher": "CPUID, Inc.",
-      "version": "3.01.3",
+      "version": "3.02.1",
       "description": "CPU-Z Customized for Asus ROG",
       "tags": [
         "amd",
@@ -62924,7 +63028,7 @@
       "id": "CrowdSecurity.CrowdSec",
       "name": "CrowdSec",
       "publisher": "CrowdSecurity",
-      "version": "1.8.2",
+      "version": "1.8.3",
       "description": "CrowdSec Agent for Windows",
       "tags": [
         "attacks-prevention",
@@ -64637,7 +64741,7 @@
       "id": "CyberPowerSystems.PowerPanel.Personal",
       "name": "CyberPower PowerPanel Personal",
       "publisher": "CyberPower Systems, Inc.",
-      "version": "2.7.1.1",
+      "version": "2.7.2",
       "description": "CyberPower PowerPanel Personal",
       "tags": [
         "cyberpower",
@@ -64847,7 +64951,7 @@
       "id": "CylCastillo.AgentConsole",
       "name": "Agent Console",
       "publisher": "Carlos Castillo",
-      "version": "0.101.0",
+      "version": "0.101.1",
       "description": "Minimalist AI-native console for directing coding agents inside a repository.",
       "tags": [
         "agent",
@@ -66609,7 +66713,7 @@
       "id": "DaouTech.DaouMessenger",
       "name": "Daou Messenger",
       "publisher": "Daou Tech Inc.",
-      "version": "4.6.0",
+      "version": "4.6.1",
       "description": "Desktop Messenger for Daou Office",
       "tags": [],
       "category": "Productivity",
@@ -67163,7 +67267,7 @@
       "id": "Datadog.dd-trace-dotnet",
       "name": "Datadog .NET Tracer",
       "publisher": "Datadog, Inc.",
-      "version": "3.59.0",
+      "version": "3.60.0",
       "description": "Automatic instrumentation for .NET applications",
       "tags": [
         "apm",
@@ -67856,7 +67960,7 @@
       "id": "DavidEngelhart.Termpolis",
       "name": "Termpolis",
       "publisher": "Termpolis",
-      "version": "1.64.5",
+      "version": "1.65.1",
       "description": "The open-source multi-agent terminal where Claude, Codex, Gemini, and Qwen work together as a team — without your source code leaving the machine.",
       "tags": [
         "ai",
@@ -68011,7 +68115,7 @@
       "id": "DavidOndrej.Cloudroom",
       "name": "Cloudroom",
       "publisher": "David Ondrej",
-      "version": "193.0.0",
+      "version": "195.0.0",
       "description": "Run any coding agent harness in the cloud.",
       "tags": [
         "agent",
@@ -69857,7 +69961,7 @@
       "id": "degoya.rCommander",
       "name": "rCommander",
       "publisher": "DEGOYA.digital",
-      "version": "0.33.0",
+      "version": "0.35.0",
       "description": "Two-panel file manager with terminals, SSH and SFTP",
       "tags": [
         "file-manager",
@@ -69879,7 +69983,7 @@
       "id": "degoya.rDownloader",
       "name": "rDownloader",
       "publisher": "DEGOYA.digital",
-      "version": "1.53.0",
+      "version": "1.54.0",
       "description": "Local-first download manager with a web interface",
       "tags": [
         "download-manager",
@@ -70778,6 +70882,31 @@
       "icon": {
         "monogram": "CI",
         "background": "#4338CA",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "Der_Floh.VectorToCursor",
+      "name": "VectorToCursor",
+      "publisher": "Der_Floh",
+      "version": "1.0.0",
+      "description": "Convert SVG files into Windows cursors (.cur) and animated cursors (.ani).",
+      "tags": [
+        "ani",
+        "animated-cursor",
+        "cli",
+        "converter",
+        "cur",
+        "cursor",
+        "cursor-theme",
+        "cursors",
+        "svg",
+        "svg-converter"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "VE",
+        "background": "#2563EB",
         "foreground": "#FFFFFF"
       }
     },
@@ -72036,7 +72165,7 @@
       "id": "Devolutions.Cloud.Services",
       "name": "Devolutions Cloud Services",
       "publisher": "Devolutions inc.",
-      "version": "2026.3.3.5",
+      "version": "2027.1.1.9",
       "description": "Companion services enabling Devolutions Cloud to communicate with local resources.",
       "tags": [
         "devolutions",
@@ -72291,7 +72420,7 @@
       "id": "devonmochi.ByeType",
       "name": "ByeType",
       "publisher": "devonmochi",
-      "version": "1.23.12",
+      "version": "1.23.14",
       "description": "A Markdown-driven AI voice input tool that uses multimodal large models to process raw audio directly.",
       "tags": [
         "dictate",
@@ -72969,7 +73098,7 @@
       "id": "DifferentAI.OpenWork",
       "name": "OpenWork",
       "publisher": "differentai",
-      "version": "0.18.76",
+      "version": "0.18.78",
       "description": "An open-source alternative to Claude Cowork, powered by OpenCode",
       "tags": [
         "agent",
@@ -74342,7 +74471,7 @@
       "id": "Discord.Discord.Canary",
       "name": "Discord Canary",
       "publisher": "Discord Inc.",
-      "version": "1.0.1399",
+      "version": "1.0.1413",
       "description": "Your Place to Talk and Hang Out",
       "tags": [
         "chat",
@@ -74365,7 +74494,7 @@
       "id": "Discord.Discord.Canary.arm64",
       "name": "Discord Canary (arm64)",
       "publisher": "Discord Inc.",
-      "version": "1.0.736",
+      "version": "1.0.751",
       "description": "Your Place to Talk and Hang Out",
       "tags": [
         "chat",
@@ -74411,7 +74540,7 @@
       "id": "Discord.Discord.Development",
       "name": "Discord Development",
       "publisher": "Discord Inc.",
-      "version": "1.0.1056",
+      "version": "1.0.1059",
       "description": "Your Place to Talk and Hang Out",
       "tags": [
         "chat",
@@ -74434,7 +74563,7 @@
       "id": "Discord.Discord.Development.arm64",
       "name": "Discord Development (arm64)",
       "publisher": "Discord Inc.",
-      "version": "1.0.1038",
+      "version": "1.0.1041",
       "description": "Your Place to Talk and Hang Out",
       "tags": [
         "chat",
@@ -74480,7 +74609,7 @@
       "id": "Discord.Discord.PTB",
       "name": "Discord PTB",
       "publisher": "Discord Inc.",
-      "version": "1.0.1236",
+      "version": "1.0.1237",
       "description": "Your Place to Talk and Hang Out",
       "tags": [
         "chat",
@@ -74503,7 +74632,7 @@
       "id": "Discord.Discord.PTB.arm64",
       "name": "Discord PTB (arm64)",
       "publisher": "Discord Inc.",
-      "version": "1.0.1235",
+      "version": "1.0.1236",
       "description": "Your Place to Talk and Hang Out",
       "tags": [
         "chat",
@@ -75349,7 +75478,7 @@
       "id": "DitoTechnologies.BCue",
       "name": "BCue",
       "publisher": "Dito Technologies LLC",
-      "version": "1.4.21",
+      "version": "1.4.22",
       "description": "BCue validates, runs, and documents BrushCue Script projects.",
       "tags": [
         "creative-coding",
@@ -76458,7 +76587,7 @@
       "id": "dnGrep.dnGrep",
       "name": "dnGREP",
       "publisher": "dnGrep Community Contributors",
-      "version": "5.0.80.0",
+      "version": "5.1.15.0",
       "description": "dnGrep allows you to search across files with easy-to-read results.",
       "tags": [
         "grep",
@@ -77703,7 +77832,7 @@
       "id": "dotPDN.PaintDotNet",
       "name": "paint.net",
       "publisher": "dotPDN LLC",
-      "version": "5.2",
+      "version": "5.2.1",
       "description": "An image and photo editing software for PCs that run Windows.",
       "tags": [
         "9nbhcs1lx4r0",
@@ -78234,7 +78363,7 @@
       "id": "dreamlonglll.Mini-Term",
       "name": "Mini-Term",
       "publisher": "dreamlonglll",
-      "version": "1.14.18",
+      "version": "1.14.20",
       "description": "Desktop Terminal Manager Built for the AI Era",
       "tags": [],
       "category": "Others",
@@ -78476,7 +78605,7 @@
       "id": "dRofus.dRofus.EXE",
       "name": "dRofus (EXE)",
       "publisher": "dRofus AS",
-      "version": "2.19.15",
+      "version": "2.19.16",
       "description": "The leading planning and data management tool for the global building industry",
       "tags": [
         "bim"
@@ -79262,7 +79391,7 @@
       "id": "DuckDuckGo.DesktopBrowser.Preview",
       "name": "DuckDuckGo Preview",
       "publisher": "DuckDuckGo",
-      "version": "0.184.0.0",
+      "version": "0.184.1.0",
       "description": "Help Test and Improve New Features with DuckDuckGo Preview for Windows",
       "tags": [
         "browser",
@@ -79696,7 +79825,7 @@
       "id": "DuoSecurity.DuoDesktop",
       "name": "Duo Desktop",
       "publisher": "Duo Security",
-      "version": "7.23.0",
+      "version": "7.24.0",
       "description": "Duo Desktop helps enforce security posture requirements for endpoints by performing health checks before granting access to Duo-protected applications.",
       "tags": [],
       "category": "Security & Privacy",
@@ -82840,7 +82969,7 @@
       "id": "EDILabs.Sagt",
       "name": "Sagt.ai",
       "publisher": "EDI Labs AB",
-      "version": "0.12.5",
+      "version": "0.12.7",
       "description": "Swedish speech-to-text that runs locally on your PC",
       "tags": [
         "dictation",
@@ -84342,7 +84471,7 @@
       "id": "EKKOLearnAI.EkkoStudio",
       "name": "EkkoStudio",
       "publisher": "EKKOLearnAI",
-      "version": "0.8.39",
+      "version": "0.8.40",
       "description": "A local-first AI workspace for multi-agent chat, coding, and visual workflows.",
       "tags": [
         "agent",
@@ -84851,7 +84980,7 @@
       "id": "Elcomsoft.SagePassword",
       "name": "Advanced Sage Password Recovery",
       "publisher": "Elcomsoft Co. Ltd.",
-      "version": "2.78.2530.7105",
+      "version": "2.79.2542.8210",
       "description": "View user and Admin passwords in Sage 50 (Peachtree) Accounting and get instant access to password-protected ACT!",
       "tags": [],
       "category": "Others",
@@ -85628,7 +85757,7 @@
       "id": "EligianLabs.PIICrawlerCLI",
       "name": "PIICrawler CLI",
       "publisher": "Eligian Labs LLC",
-      "version": "26.1207.2010",
+      "version": "26.1208.1737",
       "description": "PII Crawler scans your files, network shares, and databases on your own hardware. Surface the SSNs, addresses, names, and emails hiding where SaaS tools can’t reach. Nothing ever leaves your network.",
       "tags": [
         "pii",
@@ -89054,7 +89183,7 @@
       "id": "ESET.EndpointSecurity",
       "name": "ESET Endpoint Security",
       "publisher": "ESET, spol. s r.o.",
-      "version": "13.1.2036.0",
+      "version": "13.1.2047.0",
       "description": "Powerful multilayered protection for desktops, laptops and smartphones",
       "tags": [
         "anti-malware",
@@ -89546,7 +89675,7 @@
       "id": "EthanYoQ.Pagekin",
       "name": "Pagekin",
       "publisher": "EthanYoQ",
-      "version": "1.5.4",
+      "version": "1.5.5",
       "description": "A local-first AI studio for long-form fiction.",
       "tags": [
         "ai",
@@ -90267,7 +90396,7 @@
       "id": "EvercraftLabs.Maestri",
       "name": "Maestri",
       "publisher": "Evercraft Labs",
-      "version": "0.32.6",
+      "version": "0.32.7",
       "description": "The infinite canvas for orchestrating AI agents.",
       "tags": [
         "agent",
@@ -91519,6 +91648,26 @@
       }
     },
     {
+      "id": "eyling.CarbonPaper",
+      "name": "CarbonPaper",
+      "publisher": "eyling",
+      "version": "0.9.2",
+      "description": "An open-source screen history app for Windows. Find what you've seen on your screen.",
+      "tags": [
+        "ai",
+        "ocr",
+        "screen-history",
+        "screenshot",
+        "timeline"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "CA",
+        "background": "#2563EB",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "ez3689.Breakout",
       "name": "Breakout",
       "publisher": "ez3689",
@@ -91730,7 +91879,7 @@
       "id": "f4exb.sdrangel",
       "name": "SDRangel",
       "publisher": "f4exb",
-      "version": "8.0.0",
+      "version": "8.3.0",
       "description": "SDR Rx/Tx software for Airspy, Airspy HF+, BladeRF, HackRF, LimeSDR, PlutoSDR, RTL-SDR, SDRplay RSP1 and FunCube",
       "tags": [
         "airspy",
@@ -91929,7 +92078,7 @@
       "id": "FACEITLTD.FACEITClient",
       "name": "FACEIT",
       "publisher": "FACEIT Ltd.",
-      "version": "2.11.4",
+      "version": "2.11.5",
       "description": "FACEIT is the leading independent competitive gaming platform for online multiplayer PvP gamers.",
       "tags": [
         "competitive",
@@ -91997,7 +92146,7 @@
       "id": "FactoryAI.Factory",
       "name": "Factory",
       "publisher": "Factory AI",
-      "version": "1.29.0",
+      "version": "1.30.0",
       "description": "Agent-Native Software Development",
       "tags": [
         "agent",
@@ -92116,7 +92265,7 @@
       "id": "FahrenheitResearch.ArWen",
       "name": "ArWen",
       "publisher": "Fahrenheit Research",
-      "version": "3.0.12",
+      "version": "3.0.14",
       "description": "ArWen: GPU-native WRF-ARW-class regional weather model, verified against WRF v4.6.1",
       "tags": [],
       "category": "Others",
@@ -93414,7 +93563,7 @@
       "id": "Fei2411.DS-Bot",
       "name": "DS Bot",
       "publisher": "Fei2411",
-      "version": "0.4.7",
+      "version": "0.4.9",
       "description": "A team of long-lived bots for DeepSeek Harness.",
       "tags": [
         "agent",
@@ -94699,7 +94848,7 @@
       "id": "filips.FirefoxPWA",
       "name": "PWAsForFirefox",
       "publisher": "filips",
-      "version": "2.20.1",
+      "version": "2.21.0",
       "description": "A tool to install, manage and use Progressive Web Apps (PWAs) in Mozilla Firefox (native component)",
       "tags": [
         "firefox",
@@ -97008,7 +97157,7 @@
       "id": "Floweb.Floweb",
       "name": "Floweb",
       "publisher": "floweb",
-      "version": "2.1.3",
+      "version": "2.1.4",
       "description": "A powerful ultra-lightweight floating browser.",
       "tags": [
         "browser",
@@ -97448,7 +97597,7 @@
       "id": "Fly-io.flyctl",
       "name": "flyctl",
       "publisher": "Fly.io",
-      "version": "0.5.28",
+      "version": "0.5.29",
       "description": "Command line tools for fly.io services",
       "tags": [
         "cli",
@@ -100601,7 +100750,7 @@
       "id": "fwilhe2.Grind",
       "name": "grind",
       "publisher": "Florian Wilhelm",
-      "version": "0.5.1",
+      "version": "0.6.0",
       "description": "An ODF-native office suite with native clients for Windows, macOS, GTK, the browser, the terminal and the command line.",
       "tags": [
         "docs",
@@ -101468,7 +101617,7 @@
       "id": "GAM-Team.gam.Portable",
       "name": "gam.portable",
       "publisher": "GAM Team - google-apps-manager@googlegroups.com",
-      "version": "7.55.00",
+      "version": "7.56.00",
       "description": "command line management for Google Workspace",
       "tags": [
         "gam",
@@ -101626,7 +101775,7 @@
       "id": "GamePP.GamePPLite",
       "name": "游戏加加轻量版",
       "publisher": "成都游加佳科技有限公司",
-      "version": "6.1.282.1016",
+      "version": "6.1.326.1208",
       "description": "游戏加加为您提供实时硬件监控、深度性能评测与AI智能游戏画质,带给您全新电脑性能和游戏体验",
       "tags": [
         "硬件监控"
@@ -102288,7 +102437,7 @@
       "id": "Gather.Gather",
       "name": "Gather",
       "publisher": "Gather Presence",
-      "version": "1.43.3",
+      "version": "1.44.2",
       "description": "Centered around fully customizable spaces, Gather makes spending time with your communities just as easy as real life.",
       "tags": [],
       "category": "Others",
@@ -103858,7 +104007,7 @@
       "id": "gg.ai.ggcode-desktop",
       "name": "GGCode Desktop",
       "publisher": "GG AI Studio",
-      "version": "1.3.303",
+      "version": "1.3.304",
       "description": "AI coding agent with a native desktop interface.",
       "tags": [
         "ai",
@@ -103879,7 +104028,7 @@
       "id": "ggml.llamacpp",
       "name": "llama.cpp",
       "publisher": "ggml",
-      "version": "b13059",
+      "version": "b13095",
       "description": "LLM inference in C/C++",
       "tags": [
         "ggml",
@@ -105216,7 +105365,7 @@
       "id": "GitHub.Copilot",
       "name": "GitHub Copilot CLI",
       "publisher": "GitHub, Inc.",
-      "version": "1.0.122",
+      "version": "1.0.123",
       "description": "GitHub Copilot CLI brings the power of Copilot coding agent directly to your terminal.",
       "tags": [
         "cli",
@@ -105974,7 +106123,7 @@
       "id": "GLab.GLab",
       "name": "GLab",
       "publisher": "GitLab",
-      "version": "1.136.0",
+      "version": "1.137.0",
       "description": "An open-source GitLab command line tool bringing GitLabs cool features to your command line",
       "tags": [
         "cli",
@@ -106460,7 +106609,7 @@
       "id": "Glodon.CADReader.CN",
       "name": "CAD快速看图",
       "publisher": "广联达科技股份有限公司",
-      "version": "6.5.3.105",
+      "version": "6.5.4.106",
       "description": "A fast DWG/DXF viewer and measurement tool",
       "tags": [
         "blueprint",
@@ -108421,7 +108570,7 @@
       "id": "Google.Antigravity",
       "name": "Antigravity",
       "publisher": "Google",
-      "version": "2.38.0",
+      "version": "2.39.0",
       "description": "Experience liftoff with the next-gen agent platform.",
       "tags": [
         "agent",
@@ -108448,7 +108597,7 @@
       "id": "Google.AntigravityCLI",
       "name": "Antigravity CLI",
       "publisher": "Google",
-      "version": "1.5.26",
+      "version": "1.5.27",
       "description": "Work with Antigravity directly in your codebase. Build, debug, and ship from your terminal. Describe what you need, and Antigravity handles the rest.",
       "tags": [
         "agent",
@@ -108578,7 +108727,7 @@
       "id": "Google.Chrome.Canary",
       "name": "Google Chrome Canary",
       "publisher": "Google LLC",
-      "version": "161.0.8208.0",
+      "version": "161.0.8209.0",
       "description": "Nightly build for developers",
       "tags": [
         "browser",
@@ -108642,7 +108791,7 @@
       "id": "Google.Chrome.EXE",
       "name": "Google Chrome (EXE)",
       "publisher": "Google LLC",
-      "version": "158.0.8127.108",
+      "version": "159.0.8154.59",
       "description": "The browser built by Google",
       "tags": [
         "browser",
@@ -108846,7 +108995,7 @@
       "id": "Google.GeminiAPICLI",
       "name": "Gemini API CLI",
       "publisher": "Google",
-      "version": "0.6.0",
+      "version": "0.7.0",
       "description": "Call Gemini models and managed agents from any shell with a stateless command-line client.",
       "tags": [
         "agent",
@@ -108872,7 +109021,7 @@
       "id": "Google.GeminiDesktop",
       "name": "Gemini",
       "publisher": "Google LLC",
-      "version": "1.24.1",
+      "version": "1.26.0",
       "description": "A native AI assistant with global shortcuts and automation to help you research, write and summarise files.",
       "tags": [
         "ai",
@@ -108895,7 +109044,7 @@
       "id": "Google.GoogleAppForDesktop",
       "name": "Google",
       "publisher": "Google",
-      "version": "1.0.27.0",
+      "version": "1.0.28.0",
       "description": "The Google app for desktop",
       "tags": [
         "ai",
@@ -110943,7 +111092,7 @@
       "id": "Gravitational.TeleportConnect",
       "name": "Teleport Connect",
       "publisher": "Gravitational, Inc.",
-      "version": "19.0.2",
+      "version": "19.0.3",
       "description": "Teleport Connect provides easy and secure access to SSH servers, databases, applications, Windows desktops, and Kubernetes clusters.",
       "tags": [],
       "category": "Others",
@@ -111392,6 +111541,28 @@
       }
     },
     {
+      "id": "GREG13-PRO.Pilaster",
+      "name": "Pilaster",
+      "publisher": "GREG13-PRO",
+      "version": "1.2.1",
+      "description": "A fast, modern file manager for Windows 11 with tabs, dual panes, tags and column view.",
+      "tags": [
+        "dual-pane",
+        "explorer",
+        "file-explorer",
+        "file-manager",
+        "files",
+        "tabs",
+        "windows-11"
+      ],
+      "category": "Utilities",
+      "icon": {
+        "monogram": "PI",
+        "background": "#7C3AED",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "GregGalloway.OLAPPivotTableExtensions",
       "name": "OLAP PivotTable Extensions",
       "publisher": "OLAP PivotTable Extensions",
@@ -111455,6 +111626,36 @@
       "icon": {
         "monogram": "LC",
         "background": "#2563EB",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "GregorKrebs.NeoSSHWinManager",
+      "name": "NeoSSHWinManager",
+      "publisher": "Gregor Krebs",
+      "version": "1.7.2",
+      "description": "Free SSH manager for Windows that mounts remote folders as drive letters via SSHFS, with a terminal and an SFTP/FTP file browser.",
+      "tags": [
+        "drive",
+        "filezilla-alternative",
+        "ftp",
+        "ftp-client",
+        "mount",
+        "putty-alternative",
+        "sftp",
+        "sftp-client",
+        "ssh",
+        "ssh-client",
+        "sshfs",
+        "sshfs-gui",
+        "sshfs-win",
+        "terminal",
+        "winscp-alternative"
+      ],
+      "category": "Browsers",
+      "icon": {
+        "monogram": "NE",
+        "background": "#C2410C",
         "foreground": "#FFFFFF"
       }
     },
@@ -113556,7 +113757,7 @@
       "id": "hamidfzm.Glyph",
       "name": "Glyph",
       "publisher": "hamidfzm",
-      "version": "0.28.0",
+      "version": "0.29.0",
       "description": "Cross-platform markdown viewer",
       "tags": [
         "cross-platform",
@@ -114597,7 +114798,7 @@
       "id": "Hashicorp.Terraform",
       "name": "HashiCorp Terraform",
       "publisher": "HashiCorp",
-      "version": "1.17.2",
+      "version": "1.17.3",
       "description": "A tool for building, changing, and versioning infrastructure safely and efficiently.",
       "tags": [],
       "category": "Others",
@@ -114863,7 +115064,7 @@
       "id": "Havysoft.InnoExtractor",
       "name": "InnoExtractor",
       "publisher": "Havy Alegria",
-      "version": "12.2.0.187",
+      "version": "12.3.0.190",
       "description": "A powerful unpacker and forensic app for Inno Setup-based installers. It allows you to open, examine, inspect, extract and more the files and internal content of installers.",
       "tags": [
         "exe-explorer",
@@ -116356,7 +116557,7 @@
       "id": "HenryXiaoYang.realtime-tex",
       "name": "realtime-tex",
       "publisher": "Henry Yang",
-      "version": "0.0.8",
+      "version": "0.0.11",
       "description": "Re-typesets only the LaTeX paragraph you are editing in about a millisecond with an unmodified LuaTeX.",
       "tags": [
         "latex",
@@ -118961,7 +119162,7 @@
       "id": "holland-built.Bloxsmith",
       "name": "Bloxsmith",
       "publisher": "holland-built",
-      "version": "3.212.0",
+      "version": "3.216.0",
       "description": "Self-contained Infoblox BloxOne NOC dashboard.",
       "tags": [],
       "category": "Others",
@@ -119150,7 +119351,7 @@
       "id": "hongfaqiu.StrataManager",
       "name": "Strata Manager",
       "publisher": "strata",
-      "version": "0.2.60",
+      "version": "0.2.61",
       "description": "A desktop workspace for local inference with Strata: prepare the runtime, manage models and services, and monitor your local API.",
       "tags": [
         "ai",
@@ -120876,7 +121077,7 @@
       "id": "Hugo.Hugo",
       "name": "Hugo",
       "publisher": "The Hugo Authors",
-      "version": "0.171.2",
+      "version": "0.172.0",
       "description": "The world’s fastest framework for building websites",
       "tags": [
         "blog",
@@ -124442,6 +124643,29 @@
       }
     },
     {
+      "id": "IFOKNR.FastbootStudio",
+      "name": "Fastboot Studio",
+      "publisher": "IFOKNR",
+      "version": "2.3.0",
+      "description": "The Android toolbox for Windows - fastboot, OTA flashing, payload dumper, super images and backups.",
+      "tags": [
+        "adb",
+        "android",
+        "backup",
+        "fastboot",
+        "flashing",
+        "payload-dumper",
+        "rom",
+        "super-image"
+      ],
+      "category": "Cloud & Storage",
+      "icon": {
+        "monogram": "FS",
+        "background": "#7C3AED",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "iFrosty-tech.Anthra",
       "name": "Anthra",
       "publisher": "iFrosty-tech",
@@ -127591,7 +127815,7 @@
       "id": "InternetData.CLI",
       "name": "InternetData CLI",
       "publisher": "InternetData",
-      "version": "2.2.1",
+      "version": "2.2.2",
       "description": "Official CLI for the InternetData API",
       "tags": [
         "asn",
@@ -129328,7 +129552,7 @@
       "id": "ishiimasaki646.gyazo-mcp-server",
       "name": "Gyazo MCP Server",
       "publisher": "ishii-masaki-646",
-      "version": "0.8.0",
+      "version": "0.9.0",
       "description": "Local MCP server for Gyazo with HTTP and stdio transport support",
       "tags": [
         "ai",
@@ -131132,7 +131356,7 @@
       "id": "Jackett.Jackett",
       "name": "Jackett",
       "publisher": "Jackett",
-      "version": "0.25.112",
+      "version": "0.25.118",
       "description": "API Support for your favorite torrent trackers.",
       "tags": [
         "indexer",
@@ -132579,6 +132803,27 @@
       }
     },
     {
+      "id": "JanOdegard.Folkomaten",
+      "name": "Folkomaten",
+      "publisher": "Jan Ødegård",
+      "version": "1.0.0",
+      "description": "System tray app that copies the ID number of a synthetic Norwegian test person with one click",
+      "tags": [
+        "developer-tools",
+        "norway",
+        "test-data",
+        "test-users",
+        "testing",
+        "tray"
+      ],
+      "category": "Development",
+      "icon": {
+        "monogram": "FO",
+        "background": "#BE123C",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "JanOdegard.TinyClips",
       "name": "TinyClips",
       "publisher": "Jan Ødegård",
@@ -133829,7 +134074,7 @@
       "id": "JasperDevs.OddSnap",
       "name": "OddSnap",
       "publisher": "JasperDevs",
-      "version": "0.10.3",
+      "version": "0.10.4",
       "description": "Screenshot, annotation, OCR, sticker, and recording tool for Windows",
       "tags": [
         "annotation",
@@ -134301,7 +134546,7 @@
       "id": "JDE-Projects.SimpleAccountBalancer",
       "name": "Simple Account Balancer",
       "publisher": "JDE-Projects",
-      "version": "1.11.1",
+      "version": "1.12.0",
       "description": "Log every debit and credit as it happens to keep an always-current account balance.",
       "tags": [
         "balance",
@@ -134425,6 +134670,29 @@
       }
     },
     {
+      "id": "jdkuk.AirGlass",
+      "name": "AirGlass",
+      "publisher": "AirGlass",
+      "version": "1.0.6",
+      "description": "AirPlay receiver for Windows: mirror iPhone, iPad and Mac, and play AirPlay music in lossless quality.",
+      "tags": [
+        "airplay",
+        "airplay-receiver",
+        "alac",
+        "ipad",
+        "iphone",
+        "mac",
+        "mirroring",
+        "screen-mirroring"
+      ],
+      "category": "Multimedia",
+      "icon": {
+        "monogram": "AI",
+        "background": "#BE123C",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "jdx.mise",
       "name": "mise-en-place",
       "publisher": "jdx",
@@ -134465,7 +134733,7 @@
       "id": "jedisct1.minisign",
       "name": "Minisign",
       "publisher": "Frank Denis",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "description": "A dead-simple tool to sign files and verify digital signatures.",
       "tags": [
         "cryptography",
@@ -136138,7 +136406,7 @@
       "id": "JetBrains.RustRover",
       "name": "RustRover",
       "publisher": "JetBrains s.r.o.",
-      "version": "2026.3.1.1",
+      "version": "2026.3.2",
       "description": "A powerhouse IDE for Rust developers",
       "tags": [
         "code",
@@ -140703,7 +140971,7 @@
       "id": "Juwan.Zephyr",
       "name": "Zephyr",
       "publisher": "zephyr",
-      "version": "2.6.1",
+      "version": "2.6.2",
       "description": "A modern, lightweight Mihomo GUI client built with Rust and Tauri v2.",
       "tags": [
         "clash",
@@ -141901,7 +142169,7 @@
       "id": "kangfenmao.CherryStudio",
       "name": "Cherry Studio",
       "publisher": "support@cherry-ai.com",
-      "version": "2.2.6",
+      "version": "2.2.7",
       "description": "A desktop client that supports for multiple LLM providers",
       "tags": [
         "ai",
@@ -142189,7 +142457,7 @@
       "id": "KaringX.ClashMi",
       "name": "ClashMi",
       "publisher": "Supernova Nebula LLC",
-      "version": "1.0.33+1905",
+      "version": "1.0.34+2003",
       "description": "A proxy tool with a built-in Clash Mihomo core. Open-source and completely free.",
       "tags": [
         "clash",
@@ -142536,7 +142804,7 @@
       "id": "kawayiYokami.P-ai",
       "name": "P-ai",
       "publisher": "yokami",
-      "version": "0.99.9",
+      "version": "0.99.10",
       "description": "A ready-to-use self-growing desktop AI assistant for long-running tasks, memory, agents, tool reviews, MCP, and high-concurrency workspace automation.",
       "tags": [
         "agent",
@@ -144918,7 +145186,7 @@
       "id": "Keboola.KeboolaCLI2",
       "name": "Keboola CLI",
       "publisher": "Keboola",
-      "version": "1.4.4",
+      "version": "1.4.5",
       "description": "AI-friendly CLI for managing Keboola projects.",
       "tags": [
         "cli",
@@ -146716,7 +146984,7 @@
       "id": "Kingsoft.Lingxi",
       "name": "Lingxi",
       "publisher": "Kingsoft",
-      "version": "1.3.59",
+      "version": "1.3.62",
       "description": "Start working, anytime and anywhere, to deliver results.",
       "tags": [
         "agent",
@@ -147865,7 +148133,7 @@
       "id": "KnifeLemon.Filee",
       "name": "Filee",
       "publisher": "Filee contributors",
-      "version": "2.5.0",
+      "version": "2.6.0",
       "description": "Free, open-source file converter. Hold a key, drag files and drop them on a format to convert them offline.",
       "tags": [
         "batch-conversion",
@@ -149475,7 +149743,7 @@
       "id": "Kubernetes.clusterctl",
       "name": "clusterctl",
       "publisher": "Kubernetes SIGs",
-      "version": "1.14.4",
+      "version": "1.15.0",
       "description": "The clusterctl CLI tool handles the lifecycle of a Cluster API management cluster.",
       "tags": [
         "cluster",
@@ -149574,7 +149842,7 @@
       "id": "Kubernetes.kubectl",
       "name": "Kubernetes CLI",
       "publisher": "The Kubernetes Authors",
-      "version": "1.37.3",
+      "version": "1.37.4",
       "description": "A command line tool for communicating with a Kubernetes cluster's control plane, using the Kubernetes API",
       "tags": [
         "cluster",
@@ -150913,7 +151181,7 @@
       "id": "LAIJiangFeng.Fynvra",
       "name": "Fynvra",
       "publisher": "LAIJiangFeng",
-      "version": "0.1.50",
+      "version": "0.1.52",
       "description": "Fynvra is an open-source, Pi-powered AI coding workspace featuring parallel multi-agent execution, customizable roles, MCP, Skills, and prompts.",
       "tags": [
         "agent",
@@ -151744,7 +152012,7 @@
       "id": "laurentiu021.SysManager",
       "name": "SysManager",
       "publisher": "laurentiu021",
-      "version": "1.137.9",
+      "version": "1.137.10",
       "description": "Modern Windows system toolkit — network monitor, performance tuning, cleanup, battery health, process manager, and more.",
       "tags": [
         "battery",
@@ -152403,7 +152671,7 @@
       "id": "LedgerHQ.LedgerLive",
       "name": "Ledger Live",
       "publisher": "Ledger Live Team",
-      "version": "4.30.0",
+      "version": "4.32.0",
       "description": "A crypto wallet app and Web3 gateway",
       "tags": [
         "blockchain",
@@ -153028,7 +153296,7 @@
       "id": "LeNgocKhoa.Laragon",
       "name": "Laragon",
       "publisher": "leokhoa",
-      "version": "8.9.0",
+      "version": "8.10.0",
       "description": "Laragon - fast & powerful local development environment",
       "tags": [
         "apache",
@@ -154566,7 +154834,7 @@
       "id": "lidge-jun.OpenCodex",
       "name": "OpenCodex",
       "publisher": "opencodex",
-      "version": "2.100.16",
+      "version": "2.100.17",
       "description": "Universal provider proxy for OpenAI Codex and Claude Code.",
       "tags": [
         "agent",
@@ -155398,7 +155666,7 @@
       "id": "LingCore.WinShun",
       "name": "WinShun",
       "publisher": "LingCore",
-      "version": "0.76.0",
+      "version": "0.77.0",
       "description": "Windows search launcher with pinyin file search, document full-text search, clipboard history and an MCP server.",
       "tags": [
         "clipboard-history",
@@ -155441,7 +155709,7 @@
       "id": "lingkongran.Pisper",
       "name": "Pisper",
       "publisher": "lingkongran",
-      "version": "0.6.47",
+      "version": "0.6.48",
       "description": "A desktop and terminal workbench for running several AI coding agents in parallel, with sessions grouped by who needs you, who is running and who is done.",
       "tags": [
         "agent",
@@ -156507,7 +156775,7 @@
       "id": "LiveKit.LiveKitCLI",
       "name": "LiveKit CLI",
       "publisher": "LiveKit",
-      "version": "2.20.2",
+      "version": "3.0.0",
       "description": "Command line interface to LiveKit",
       "tags": [],
       "category": "Others",
@@ -156804,7 +157072,7 @@
       "id": "LMCP.LocalMCP",
       "name": "LMCP",
       "publisher": "LMCP",
-      "version": "3.0.454",
+      "version": "3.0.455",
       "description": "Local tools that let your AI use Mail, Calendar, Contacts, Teams, WhatsApp, Telegram, OneDrive, Google Drive, SharePoint, Outlook and Office files on Windows. Runs on your computer.",
       "tags": [
         "ai",
@@ -158953,7 +159221,7 @@
       "id": "LoxSmoke.OpenLogiNet",
       "name": "OpenLogiNet",
       "publisher": "LoxSmoke",
-      "version": "0.29.0",
+      "version": "0.30.0",
       "description": "OpenLogiNet Setup",
       "tags": [
         "avalonia",
@@ -159731,7 +159999,7 @@
       "id": "Lucanepa.OpenVolley",
       "name": "OpenVolley eScoresheet",
       "publisher": "OpenVolley",
-      "version": "26.12.0",
+      "version": "26.12.3",
       "description": "Open Source Volleyball eScoresheet",
       "tags": [
         "escoresheet",
@@ -160428,7 +160696,7 @@
       "id": "LunarWerxs.SageThumbs2K",
       "name": "SageThumbs 2K",
       "publisher": "LunarWerx",
-      "version": "5.6.0",
+      "version": "5.7.0",
       "description": "Explorer thumbnails for 435 file types Windows can't read, plus a right-click image toolkit.",
       "tags": [
         "converter",
@@ -162232,7 +162500,7 @@
       "id": "MahanImanian.TunRay",
       "name": "TunRay",
       "publisher": "Mahan Imanian",
-      "version": "0.2.9",
+      "version": "0.2.10",
       "description": "A fast Windows client for your own Xray and OpenVPN servers.",
       "tags": [
         "hysteria2",
@@ -164674,7 +164942,7 @@
       "id": "Martchus.syncthingctl",
       "name": "syncthingctl",
       "publisher": "Martchus",
-      "version": "2.1.9",
+      "version": "2.1.10",
       "description": "Syncthing for ctl",
       "tags": [
         "synchronization",
@@ -164691,7 +164959,7 @@
       "id": "Martchus.syncthingtray",
       "name": "Syncthing Tray",
       "publisher": "Martchus",
-      "version": "2.1.9",
+      "version": "2.1.10",
       "description": "Tray application for Syncthing",
       "tags": [
         "dolphin",
@@ -165493,7 +165761,7 @@
       "id": "matchmycolor.ColibriAlpha",
       "name": "Colibri Alpha",
       "publisher": "matchmycolor",
-      "version": "26.4.0.99",
+      "version": "26.4.0.104",
       "description": "Colibri color management systems help brand owners, brand management companies, designers, and material manufacturers and suppliers to specify, manage, produce and communicate color.",
       "tags": [],
       "category": "Others",
@@ -165507,7 +165775,7 @@
       "id": "matchmycolor.ColibriBeta",
       "name": "Colibri Beta",
       "publisher": "matchmycolor",
-      "version": "26.3.0.3904",
+      "version": "26.3.0.3905",
       "description": "Colibri color management systems help brand owners, brand management companies, designers, and material manufacturers and suppliers to specify, manage, produce and communicate color.",
       "tags": [],
       "category": "Others",
@@ -165724,7 +165992,7 @@
       "id": "MatrixAxon.Axon",
       "name": "Axon",
       "publisher": "matrixaxon",
-      "version": "0.3.1",
+      "version": "0.3.2",
       "description": "Axon Matrix client",
       "tags": [
         "chat",
@@ -165742,7 +166010,7 @@
       "id": "MatrixAxon.AxonServer",
       "name": "Axon Server",
       "publisher": "matrixaxon",
-      "version": "0.3.1",
+      "version": "0.3.2",
       "description": "Self-hosted Matrix client server (Axon)",
       "tags": [
         "chat",
@@ -165761,7 +166029,7 @@
       "id": "MatrixAxon.AxonTui",
       "name": "Axon TUI",
       "publisher": "matrixaxon",
-      "version": "0.3.1",
+      "version": "0.3.2",
       "description": "Terminal client for an Axon server",
       "tags": [
         "chat",
@@ -166821,7 +167089,7 @@
       "id": "mayocream.koharu",
       "name": "Koharu",
       "publisher": "mayocream",
-      "version": "0.117.0",
+      "version": "0.117.2",
       "description": "ML-powered manga translator, written in Rust.",
       "tags": [
         "computer-vision",
@@ -167674,7 +167942,7 @@
       "id": "MediaTriple.cdnctl",
       "name": "cdnctl",
       "publisher": "MediaTriple",
-      "version": "0.39.0",
+      "version": "0.41.1",
       "description": "Command line client for cdn.com.tr",
       "tags": [
         "cdn",
@@ -168018,7 +168286,7 @@
       "id": "megamega39.karikari",
       "name": "karikari",
       "publisher": "megamega39",
-      "version": "1.6.0",
+      "version": "1.7.0",
       "description": "Image, video, audio and comic viewer for Windows with archive and PDF support",
       "tags": [
         "archive",
@@ -169378,6 +169646,28 @@
       }
     },
     {
+      "id": "metinata.caffeinate",
+      "name": "caffeinate",
+      "publisher": "Metin Ata YETER",
+      "version": "0.1.0",
+      "description": "The macOS caffeinate command for Windows. Keep the PC awake, and the display on, from the command line.",
+      "tags": [
+        "awake",
+        "caffeinate",
+        "cli",
+        "display",
+        "keep-awake",
+        "power",
+        "sleep"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "CA",
+        "background": "#7C3AED",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "MevLyshkin.uec",
       "name": "uec",
       "publisher": "MevLyshkin",
@@ -169486,7 +169776,7 @@
       "id": "mg-chao.snow-shot",
       "name": "Snow Shot",
       "publisher": "Snow Apps",
-      "version": "1.8.0",
+      "version": "1.8.1",
       "description": "A screenshot utility for capturing, annotating, pinning, and recognizing screen content.",
       "tags": [
         "annotation",
@@ -170536,7 +170826,7 @@
       "id": "Microsoft.AdvertisingEditor",
       "name": "Microsoft Advertising Editor",
       "publisher": "Microsoft Corporation",
-      "version": "11.31.23043.64768",
+      "version": "11.31.23056.6395",
       "description": "Manage Microsoft Advertising campaigns in bulk from a desktop app, online or offline",
       "tags": [
         "advertising",
@@ -171833,7 +172123,7 @@
       "id": "Microsoft.devtunnel",
       "name": "devtunnel",
       "publisher": "Microsoft",
-      "version": "1.0.2115+e16833f284",
+      "version": "1.0.2214+1f0bfebb14",
       "description": "Dev tunnels allow developers to securely share local web services across the internet.",
       "tags": [],
       "category": "Microsoft Tools",
@@ -172159,7 +172449,7 @@
       "id": "Microsoft.DotNet.AspNetCore.11",
       "name": "Microsoft ASP.NET Core Runtime 11.0",
       "publisher": "Microsoft Corporation",
-      "version": "11.0.0",
+      "version": "11.0.1",
       "description": ".NET is a free, cross-platform, open-source developer platform for building many different types of applications.",
       "tags": [
         ".NET",
@@ -172468,7 +172758,7 @@
       "id": "Microsoft.DotNet.DesktopRuntime.10",
       "name": "Microsoft .NET Windows Desktop Runtime 10.0",
       "publisher": "Microsoft Corporation",
-      "version": "10.0.15",
+      "version": "10.0.16",
       "description": ".NET is a free, cross-platform, open-source developer platform for building many different types of applications.",
       "tags": [
         ".NET",
@@ -172496,7 +172786,7 @@
       "id": "Microsoft.DotNet.DesktopRuntime.11",
       "name": "Microsoft .NET Windows Desktop Runtime 11.0",
       "publisher": "Microsoft Corporation",
-      "version": "11.0.0",
+      "version": "11.0.1",
       "description": ".NET is a free, cross-platform, open-source developer platform for building many different types of applications.",
       "tags": [
         ".NET",
@@ -173001,7 +173291,7 @@
       "id": "Microsoft.DotNet.HostingBundle.10",
       "name": "Microsoft ASP.NET Core Hosting Bundle 10.0",
       "publisher": "Microsoft Corporation",
-      "version": "10.0.15",
+      "version": "10.0.16",
       "description": ".NET is a free, cross-platform, open-source developer platform for building many different types of applications.",
       "tags": [
         ".NET",
@@ -173032,7 +173322,7 @@
       "id": "Microsoft.DotNet.HostingBundle.11",
       "name": "Microsoft ASP.NET Core Hosting Bundle 11.0",
       "publisher": "Microsoft Corporation",
-      "version": "11.0.0",
+      "version": "11.0.1",
       "description": ".NET is a free, cross-platform, open-source developer platform for building many different types of applications.",
       "tags": [
         ".NET",
@@ -173317,7 +173607,7 @@
       "id": "Microsoft.DotNet.Runtime.10",
       "name": "Microsoft .NET Runtime 10.0",
       "publisher": "Microsoft Corporation",
-      "version": "10.0.15",
+      "version": "10.0.16",
       "description": ".NET is a free, cross-platform, open-source developer platform for building many different types of applications.",
       "tags": [
         ".NET",
@@ -173343,7 +173633,7 @@
       "id": "Microsoft.DotNet.Runtime.11",
       "name": "Microsoft .NET Runtime 11.0",
       "publisher": "Microsoft Corporation",
-      "version": "11.0.0",
+      "version": "11.0.1",
       "description": ".NET is a free, cross-platform, open-source developer platform for building many different types of applications.",
       "tags": [
         ".NET",
@@ -173572,7 +173862,7 @@
       "id": "Microsoft.DotNet.SDK.10",
       "name": "Microsoft .NET SDK 10.0",
       "publisher": "Microsoft Corporation",
-      "version": "10.0.404",
+      "version": "10.0.405",
       "description": ".NET is a free, cross-platform, open-source developer platform for building many different types of applications.",
       "tags": [
         ".NET",
@@ -173598,7 +173888,7 @@
       "id": "Microsoft.DotNet.SDK.11",
       "name": "Microsoft .NET SDK 11.0",
       "publisher": "Microsoft Corporation",
-      "version": "11.0.100",
+      "version": "11.0.101",
       "description": ".NET is a free, cross-platform, open-source developer platform for building many different types of applications.",
       "tags": [
         ".NET",
@@ -173942,7 +174232,7 @@
       "id": "Microsoft.Edge.Beta",
       "name": "Microsoft Edge Beta",
       "publisher": "Microsoft Corporation",
-      "version": "159.0.4402.48",
+      "version": "160.0.4443.8",
       "description": "Microsoft Edge is a cross-platform web browser built for modern life.",
       "tags": [
         "browser",
@@ -174020,7 +174310,7 @@
       "id": "Microsoft.EdgeWebView2Runtime",
       "name": "Microsoft Edge WebView2 Runtime",
       "publisher": "Microsoft Corporation",
-      "version": "158.0.4370.33",
+      "version": "158.0.4370.45",
       "description": "Embed web content (HTML, CSS, and JavaScript) in your native applications with Microsoft Edge WebView2.",
       "tags": [
         "webview"
@@ -174428,7 +174718,7 @@
       "id": "Microsoft.Gaming.XboxLiveDeveloperTools",
       "name": "Xbox Live Developer Tools",
       "publisher": "Microsoft Corporation",
-      "version": "1.2610.1",
+      "version": "1.2610.2",
       "description": "Tools to help develop and test games that interact with Xbox services.",
       "tags": [
         "game-development",
@@ -174525,10 +174815,10 @@
       "id": "Microsoft.GlobalSecureAccessClient",
       "name": "Global Secure Access Client",
       "publisher": "Microsoft Corporation",
-      "version": "2.28.96",
-      "description": "Windows client for Microsoft Entra Global Secure Access that acquires and forwards selected device traffic to Microsoft’s Security Service Edge (Entra Internet Access / Private Access) based on configured forwarding profiles.",
+      "version": "2.34.222",
+      "description": "Windows client for Microsoft Entra Global Secure Access.",
       "tags": [],
-      "category": "Security & Privacy",
+      "category": "Microsoft Tools",
       "icon": {
         "monogram": "GS",
         "background": "#7C3AED",
@@ -174970,7 +175260,7 @@
       "id": "Microsoft.MaliciousSoftwareRemovalTool",
       "name": "Malicious Software Removal Tool",
       "publisher": "Microsoft",
-      "version": "5.147",
+      "version": "5.148",
       "description": "Tool to manually run Windows' monthly update checks for malicious software.",
       "tags": [
         "antimalware",
@@ -175519,7 +175809,7 @@
       "id": "Microsoft.NuGet",
       "name": "NuGet",
       "publisher": "Microsoft Corporation",
-      "version": "8.0.0",
+      "version": "8.0.1",
       "description": "The package manager for .NET",
       "tags": [
         ".net",
@@ -176022,7 +176312,7 @@
       "id": "Microsoft.PowerBI",
       "name": "Microsoft PowerBI Desktop",
       "publisher": "Microsoft Corporation",
-      "version": "2.160.1151.0",
+      "version": "2.160.1233.0",
       "description": "Visualize any data and integrate the visuals into the apps you use every day with Power BI, a unified platform for self-service and business intelligence.",
       "tags": [
         "9ntxr16hnw1t",
@@ -176085,8 +176375,8 @@
       "id": "Microsoft.PowerShell",
       "name": "PowerShell",
       "publisher": "Microsoft Corporation",
-      "version": "7.7.0.0",
-      "description": "PowerShell is a cross-platform task automation solution made up of a command-line shell, a scripting language, and a configuration management framework. PowerShell runs on Windows, Linux, and macOS.",
+      "version": "7.7.1.0",
+      "description": "PowerShell is a cross-platform task automation solution made up of a command-line shell, a scripting language, and a configuration management framework.",
       "tags": [
         "command-line",
         "cross-platform",
@@ -176976,7 +177266,7 @@
       "id": "Microsoft.SQLServerManagementStudio.22",
       "name": "Microsoft SQL Server Management Studio 22",
       "publisher": "Microsoft Corporation",
-      "version": "22.12.1",
+      "version": "22.13.0",
       "description": "SQL Server Management Studio (SSMS) is an integrated environment for managing any SQL infrastructure",
       "tags": [
         "management-studio",
@@ -177605,7 +177895,7 @@
       "id": "Microsoft.Teams",
       "name": "Microsoft Teams",
       "publisher": "Microsoft Corporation",
-      "version": "26304.1207.5384.858",
+      "version": "26304.1215.5447.8183",
       "description": "Collaborate more effectively with a faster, simpler, smarter, and more flexible Teams.",
       "tags": [
         "call",
@@ -178360,7 +178650,7 @@
       "id": "Microsoft.VisualStudio.2019.BuildTools",
       "name": "Visual Studio BuildTools 2019",
       "publisher": "Microsoft Corporation",
-      "version": "16.11.63",
+      "version": "16.11.64",
       "description": "These Build Tools allow you to build Visual Studio projects from a command-line interface.",
       "tags": [
         "c#",
@@ -178378,7 +178668,7 @@
       "id": "Microsoft.VisualStudio.2019.Enterprise",
       "name": "Visual Studio Enterprise 2019",
       "publisher": "Microsoft Corporation",
-      "version": "16.11.63",
+      "version": "16.11.64",
       "description": "Built for scale, security, and speed - the IDE for complex, high-impact development.",
       "tags": [
         "c#",
@@ -178396,7 +178686,7 @@
       "id": "Microsoft.VisualStudio.2019.Professional",
       "name": "Visual Studio Professional 2019",
       "publisher": "Microsoft Corporation",
-      "version": "16.11.63",
+      "version": "16.11.64",
       "description": "The trusted IDE for professional developers - from desktop to cloud.",
       "tags": [
         "c#",
@@ -178414,7 +178704,7 @@
       "id": "Microsoft.VisualStudio.2022.BuildTools",
       "name": "Visual Studio BuildTools 2022",
       "publisher": "Microsoft Corporation",
-      "version": "17.14.45",
+      "version": "17.14.46",
       "description": "These Build Tools allow you to build Visual Studio projects from a command-line interface.",
       "tags": [
         "c#",
@@ -178432,7 +178722,7 @@
       "id": "Microsoft.VisualStudio.2022.Community",
       "name": "Visual Studio Community 2022",
       "publisher": "Microsoft Corporation",
-      "version": "17.14.45",
+      "version": "17.14.46",
       "description": "Everything you need to build modern apps - free for you, built for impact.",
       "tags": [
         "c#",
@@ -178450,7 +178740,7 @@
       "id": "Microsoft.VisualStudio.2022.Enterprise",
       "name": "Visual Studio Enterprise 2022",
       "publisher": "Microsoft Corporation",
-      "version": "17.14.45",
+      "version": "17.14.46",
       "description": "Built for scale, security, and speed - the IDE for complex, high-impact development.",
       "tags": [
         "c#",
@@ -178486,7 +178776,7 @@
       "id": "Microsoft.VisualStudio.2022.Professional",
       "name": "Visual Studio Professional 2022",
       "publisher": "Microsoft Corporation",
-      "version": "17.14.45",
+      "version": "17.14.46",
       "description": "The trusted IDE for professional developers - from desktop to cloud.",
       "tags": [
         "c#",
@@ -178522,7 +178812,7 @@
       "id": "Microsoft.VisualStudio.BuildTools",
       "name": "Visual Studio BuildTools 2026",
       "publisher": "Microsoft Corporation",
-      "version": "18.12.1",
+      "version": "18.13.0",
       "description": "These Build Tools allow you to build Visual Studio projects from a command-line interface.",
       "tags": [
         "c#",
@@ -178540,7 +178830,7 @@
       "id": "Microsoft.VisualStudio.Community",
       "name": "Visual Studio Community 2026",
       "publisher": "Microsoft Corporation",
-      "version": "18.12.1",
+      "version": "18.13.0",
       "description": "Everything you need to build modern apps - free for you, built for impact.",
       "tags": [
         "c#",
@@ -178558,7 +178848,7 @@
       "id": "Microsoft.VisualStudio.Community.Insiders",
       "name": "Visual Studio Community 2026 Insiders",
       "publisher": "Microsoft Corporation",
-      "version": "18.13.12412.241",
+      "version": "18.14.12504.191",
       "description": "Everything you need to build modern apps - free for you, built for impact.",
       "tags": [
         "c#",
@@ -178590,7 +178880,7 @@
       "id": "Microsoft.VisualStudio.Enterprise",
       "name": "Visual Studio Enterprise 2026",
       "publisher": "Microsoft Corporation",
-      "version": "18.12.1",
+      "version": "18.13.0",
       "description": "Built for scale, security, and speed - the IDE for complex, high-impact development.",
       "tags": [
         "c#",
@@ -178608,7 +178898,7 @@
       "id": "Microsoft.VisualStudio.Enterprise.Insiders",
       "name": "Visual Studio Enterprise 2026 Insiders",
       "publisher": "Microsoft Corporation",
-      "version": "18.13.12412.241",
+      "version": "18.14.12504.191",
       "description": "Built for scale, security, and speed - the IDE for complex, high-impact development.",
       "tags": [
         "c#",
@@ -178659,7 +178949,7 @@
       "id": "Microsoft.VisualStudio.OnecoreMsvsmon",
       "name": "Visual Studio 2026 Remote Debugger for Devices",
       "publisher": "Microsoft Corporation",
-      "version": "18.12.0",
+      "version": "18.13.0",
       "description": "Visual Studio 2026 Remote Debugger for devices allows remote debugging on Windows (non-Desktop) devices.",
       "tags": [
         "ext",
@@ -178677,7 +178967,7 @@
       "id": "Microsoft.VisualStudio.Professional",
       "name": "Visual Studio Professional 2026",
       "publisher": "Microsoft Corporation",
-      "version": "18.12.1",
+      "version": "18.13.0",
       "description": "The trusted IDE for professional developers - from desktop to cloud.",
       "tags": [
         "c#",
@@ -178695,7 +178985,7 @@
       "id": "Microsoft.VisualStudio.Professional.Insiders",
       "name": "Visual Studio Professional 2026 Insiders",
       "publisher": "Microsoft Corporation",
-      "version": "18.13.12412.241",
+      "version": "18.14.12504.191",
       "description": "The trusted IDE for professional developers - from desktop to cloud.",
       "tags": [
         "c#",
@@ -181271,7 +181561,7 @@
       "id": "mintfog.Sniffy",
       "name": "Sniffy",
       "publisher": "mintfog",
-      "version": "0.1.0-beta.7",
+      "version": "1.0.0",
       "description": "Open-source cross-platform packet capture and debugging proxy.",
       "tags": [
         "api-debugging",
@@ -184099,7 +184389,7 @@
       "id": "MongoDB.Server",
       "name": "MongoDB",
       "publisher": "MongoDB Inc.",
-      "version": "9.0.8",
+      "version": "9.0.9",
       "description": "MongoDB is a general purpose, document-based, distributed database built for modern application developers and for the cloud era.",
       "tags": [
         "database",
@@ -185284,7 +185574,7 @@
       "id": "Mouseww.Prometheus",
       "name": "Prometheus",
       "publisher": "Mouseww",
-      "version": "0.43.3",
+      "version": "0.43.7",
       "description": "An open-source, fork-friendly AI agent workbench.",
       "tags": [
         "agent",
@@ -189790,7 +190080,7 @@
       "id": "Mozilla.Firefox.ESR.hsb",
       "name": "Mozilla Firefox ESR (hsb)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "Get the Firefox Extended Support Release or Rapid Release browser for comprehensive data security and data protection.",
       "tags": [
         "browser",
@@ -190250,7 +190540,7 @@
       "id": "Mozilla.Firefox.ESR.MSIX",
       "name": "Mozilla Firefox ESR (MSIX)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "Get the Firefox Extended Support Release or Rapid Release browser for comprehensive data security and data protection.",
       "tags": [
         "browser",
@@ -191998,7 +192288,7 @@
       "id": "Mozilla.Firefox.MSIX",
       "name": "Mozilla Firefox (MSIX)",
       "publisher": "Mozilla",
-      "version": "161.0.1",
+      "version": "162.0",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "9nzvdkpmr9rd",
@@ -192896,7 +193186,7 @@
       "id": "Mozilla.Firefox.zh-TW",
       "name": "Mozilla Firefox (zh-TW)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "161.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -193147,7 +193437,7 @@
       "id": "Mozilla.Thunderbird",
       "name": "Mozilla Thunderbird (en-US)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -193164,7 +193454,7 @@
       "id": "Mozilla.Thunderbird.af",
       "name": "Mozilla Thunderbird (af)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -193181,7 +193471,7 @@
       "id": "Mozilla.Thunderbird.ar",
       "name": "Mozilla Thunderbird (ar)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -193198,7 +193488,7 @@
       "id": "Mozilla.Thunderbird.ast",
       "name": "Mozilla Thunderbird (ast)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -193215,7 +193505,7 @@
       "id": "Mozilla.Thunderbird.be",
       "name": "Mozilla Thunderbird (be)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -193259,7 +193549,7 @@
       "id": "Mozilla.Thunderbird.bg",
       "name": "Mozilla Thunderbird (bg)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -193276,7 +193566,7 @@
       "id": "Mozilla.Thunderbird.br",
       "name": "Mozilla Thunderbird (br)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -193293,7 +193583,7 @@
       "id": "Mozilla.Thunderbird.ca",
       "name": "Mozilla Thunderbird (ca)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -193310,7 +193600,7 @@
       "id": "Mozilla.Thunderbird.cak",
       "name": "Mozilla Thunderbird (cak)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -193327,7 +193617,7 @@
       "id": "Mozilla.Thunderbird.cs",
       "name": "Mozilla Thunderbird (cs)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -193344,7 +193634,7 @@
       "id": "Mozilla.Thunderbird.cy",
       "name": "Mozilla Thunderbird (cy)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -193361,7 +193651,7 @@
       "id": "Mozilla.Thunderbird.da",
       "name": "Mozilla Thunderbird (da)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -193378,7 +193668,7 @@
       "id": "Mozilla.Thunderbird.de",
       "name": "Mozilla Thunderbird (de)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -193395,7 +193685,7 @@
       "id": "Mozilla.Thunderbird.dsb",
       "name": "Mozilla Thunderbird (dsb)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -193412,7 +193702,7 @@
       "id": "Mozilla.Thunderbird.el",
       "name": "Mozilla Thunderbird (el)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -193429,7 +193719,7 @@
       "id": "Mozilla.Thunderbird.en-CA",
       "name": "Mozilla Thunderbird (en-CA)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -193446,7 +193736,7 @@
       "id": "Mozilla.Thunderbird.en-GB",
       "name": "Mozilla Thunderbird (en-GB)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "A free email application that is easy to set up and customise - and it's loaded with great features!",
       "tags": [
         "calendar",
@@ -193465,7 +193755,7 @@
       "id": "Mozilla.Thunderbird.es-AR",
       "name": "Mozilla Thunderbird (es-AR)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -193482,7 +193772,7 @@
       "id": "Mozilla.Thunderbird.es-ES",
       "name": "Mozilla Thunderbird (es-ES)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -193499,7 +193789,7 @@
       "id": "Mozilla.Thunderbird.es-MX",
       "name": "Mozilla Thunderbird (es-MX)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -193516,7 +193806,7 @@
       "id": "Mozilla.Thunderbird.ESR",
       "name": "Mozilla Thunderbird ESR (en-US)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -193533,7 +193823,7 @@
       "id": "Mozilla.Thunderbird.ESR.af",
       "name": "Mozilla Thunderbird ESR (af)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -193550,7 +193840,7 @@
       "id": "Mozilla.Thunderbird.ESR.ar",
       "name": "Mozilla Thunderbird ESR (ar)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -193567,7 +193857,7 @@
       "id": "Mozilla.Thunderbird.ESR.ast",
       "name": "Mozilla Thunderbird ESR (ast)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -193584,7 +193874,7 @@
       "id": "Mozilla.Thunderbird.ESR.be",
       "name": "Mozilla Thunderbird ESR (be)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -193601,7 +193891,7 @@
       "id": "Mozilla.Thunderbird.ESR.bg",
       "name": "Mozilla Thunderbird ESR (bg)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -193618,7 +193908,7 @@
       "id": "Mozilla.Thunderbird.ESR.br",
       "name": "Mozilla Thunderbird ESR (br)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -193635,7 +193925,7 @@
       "id": "Mozilla.Thunderbird.ESR.ca",
       "name": "Mozilla Thunderbird ESR (ca)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -193652,7 +193942,7 @@
       "id": "Mozilla.Thunderbird.ESR.cak",
       "name": "Mozilla Thunderbird ESR (cak)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -193669,7 +193959,7 @@
       "id": "Mozilla.Thunderbird.ESR.cs",
       "name": "Mozilla Thunderbird ESR (cs)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -193686,7 +193976,7 @@
       "id": "Mozilla.Thunderbird.ESR.cy",
       "name": "Mozilla Thunderbird ESR (cy)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -193703,7 +193993,7 @@
       "id": "Mozilla.Thunderbird.ESR.da",
       "name": "Mozilla Thunderbird ESR (da)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -193720,7 +194010,7 @@
       "id": "Mozilla.Thunderbird.ESR.de",
       "name": "Mozilla Thunderbird ESR (de)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -193737,7 +194027,7 @@
       "id": "Mozilla.Thunderbird.ESR.dsb",
       "name": "Mozilla Thunderbird ESR (dsb)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -193754,7 +194044,7 @@
       "id": "Mozilla.Thunderbird.ESR.el",
       "name": "Mozilla Thunderbird ESR (el)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -193771,7 +194061,7 @@
       "id": "Mozilla.Thunderbird.ESR.en-CA",
       "name": "Mozilla Thunderbird ESR (en-CA)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -193788,7 +194078,7 @@
       "id": "Mozilla.Thunderbird.ESR.en-GB",
       "name": "Mozilla Thunderbird ESR (en-GB)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -193805,7 +194095,7 @@
       "id": "Mozilla.Thunderbird.ESR.es-AR",
       "name": "Mozilla Thunderbird ESR (es-AR)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -193822,7 +194112,7 @@
       "id": "Mozilla.Thunderbird.ESR.es-ES",
       "name": "Mozilla Thunderbird ESR (es-ES)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -193839,7 +194129,7 @@
       "id": "Mozilla.Thunderbird.ESR.es-MX",
       "name": "Mozilla Thunderbird ESR (es-MX)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -193856,7 +194146,7 @@
       "id": "Mozilla.Thunderbird.ESR.et",
       "name": "Mozilla Thunderbird ESR (et)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -193873,7 +194163,7 @@
       "id": "Mozilla.Thunderbird.ESR.eu",
       "name": "Mozilla Thunderbird ESR (eu)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -193890,7 +194180,7 @@
       "id": "Mozilla.Thunderbird.ESR.fi",
       "name": "Mozilla Thunderbird ESR (fi)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -193907,7 +194197,7 @@
       "id": "Mozilla.Thunderbird.ESR.fr",
       "name": "Mozilla Thunderbird ESR (fr)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -193924,7 +194214,7 @@
       "id": "Mozilla.Thunderbird.ESR.fy-NL",
       "name": "Mozilla Thunderbird ESR (fy-NL)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -193941,7 +194231,7 @@
       "id": "Mozilla.Thunderbird.ESR.ga-IE",
       "name": "Mozilla Thunderbird ESR (ga-IE)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -193958,7 +194248,7 @@
       "id": "Mozilla.Thunderbird.ESR.gd",
       "name": "Mozilla Thunderbird ESR (gd)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -193975,7 +194265,7 @@
       "id": "Mozilla.Thunderbird.ESR.gl",
       "name": "Mozilla Thunderbird ESR (gl)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -193992,7 +194282,7 @@
       "id": "Mozilla.Thunderbird.ESR.he",
       "name": "Mozilla Thunderbird ESR (he)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -194009,7 +194299,7 @@
       "id": "Mozilla.Thunderbird.ESR.hr",
       "name": "Mozilla Thunderbird ESR (hr)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -194026,7 +194316,7 @@
       "id": "Mozilla.Thunderbird.ESR.hsb",
       "name": "Mozilla Thunderbird ESR (hsb)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -194043,7 +194333,7 @@
       "id": "Mozilla.Thunderbird.ESR.hu",
       "name": "Mozilla Thunderbird ESR (hu)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -194060,7 +194350,7 @@
       "id": "Mozilla.Thunderbird.ESR.hy-AM",
       "name": "Mozilla Thunderbird ESR (hy-AM)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -194077,7 +194367,7 @@
       "id": "Mozilla.Thunderbird.ESR.id",
       "name": "Mozilla Thunderbird ESR (id)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -194094,7 +194384,7 @@
       "id": "Mozilla.Thunderbird.ESR.is",
       "name": "Mozilla Thunderbird ESR (is)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -194111,7 +194401,7 @@
       "id": "Mozilla.Thunderbird.ESR.it",
       "name": "Mozilla Thunderbird ESR (it)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -194128,7 +194418,7 @@
       "id": "Mozilla.Thunderbird.ESR.ja",
       "name": "Mozilla Thunderbird ESR (ja)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -194145,7 +194435,7 @@
       "id": "Mozilla.Thunderbird.ESR.ka",
       "name": "Mozilla Thunderbird ESR (ka)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -194162,7 +194452,7 @@
       "id": "Mozilla.Thunderbird.ESR.kab",
       "name": "Mozilla Thunderbird ESR (kab)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -194179,7 +194469,7 @@
       "id": "Mozilla.Thunderbird.ESR.kk",
       "name": "Mozilla Thunderbird ESR (kk)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -194196,7 +194486,7 @@
       "id": "Mozilla.Thunderbird.ESR.ko",
       "name": "Mozilla Thunderbird ESR (ko)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -194213,7 +194503,7 @@
       "id": "Mozilla.Thunderbird.ESR.lt",
       "name": "Mozilla Thunderbird ESR (lt)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -194230,7 +194520,7 @@
       "id": "Mozilla.Thunderbird.ESR.lv",
       "name": "Mozilla Thunderbird ESR (lv)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -194247,7 +194537,7 @@
       "id": "Mozilla.Thunderbird.ESR.ms",
       "name": "Mozilla Thunderbird ESR (ms)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -194264,7 +194554,7 @@
       "id": "Mozilla.Thunderbird.ESR.MSIX",
       "name": "Mozilla Thunderbird ESR (MSIX)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "9pm5vm1s3vmq",
@@ -194291,7 +194581,7 @@
       "id": "Mozilla.Thunderbird.ESR.nb-NO",
       "name": "Mozilla Thunderbird ESR (nb-NO)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -194308,7 +194598,7 @@
       "id": "Mozilla.Thunderbird.ESR.nl",
       "name": "Mozilla Thunderbird ESR (nl)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -194325,7 +194615,7 @@
       "id": "Mozilla.Thunderbird.ESR.nn-NO",
       "name": "Mozilla Thunderbird ESR (nn-NO)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -194342,7 +194632,7 @@
       "id": "Mozilla.Thunderbird.ESR.pa-IN",
       "name": "Mozilla Thunderbird ESR (pa-IN)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -194359,7 +194649,7 @@
       "id": "Mozilla.Thunderbird.ESR.pl",
       "name": "Mozilla Thunderbird ESR (pl)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -194376,7 +194666,7 @@
       "id": "Mozilla.Thunderbird.ESR.pt-BR",
       "name": "Mozilla Thunderbird ESR (pt-BR)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -194393,7 +194683,7 @@
       "id": "Mozilla.Thunderbird.ESR.pt-PT",
       "name": "Mozilla Thunderbird ESR (pt-PT)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -194410,7 +194700,7 @@
       "id": "Mozilla.Thunderbird.ESR.rm",
       "name": "Mozilla Thunderbird ESR (rm)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -194427,7 +194717,7 @@
       "id": "Mozilla.Thunderbird.ESR.ro",
       "name": "Mozilla Thunderbird ESR (ro)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -194444,7 +194734,7 @@
       "id": "Mozilla.Thunderbird.ESR.ru",
       "name": "Mozilla Thunderbird ESR (ru)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -194461,7 +194751,7 @@
       "id": "Mozilla.Thunderbird.ESR.sk",
       "name": "Mozilla Thunderbird ESR (sk)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -194478,7 +194768,7 @@
       "id": "Mozilla.Thunderbird.ESR.sl",
       "name": "Mozilla Thunderbird ESR (sl)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -194495,7 +194785,7 @@
       "id": "Mozilla.Thunderbird.ESR.sq",
       "name": "Mozilla Thunderbird ESR (sq)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -194512,7 +194802,7 @@
       "id": "Mozilla.Thunderbird.ESR.sr",
       "name": "Mozilla Thunderbird ESR (sr)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -194529,7 +194819,7 @@
       "id": "Mozilla.Thunderbird.ESR.sv-SE",
       "name": "Mozilla Thunderbird ESR (sv-SE)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -194546,7 +194836,7 @@
       "id": "Mozilla.Thunderbird.ESR.th",
       "name": "Mozilla Thunderbird ESR (th)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -194563,7 +194853,7 @@
       "id": "Mozilla.Thunderbird.ESR.tr",
       "name": "Mozilla Thunderbird ESR (tr)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -194580,7 +194870,7 @@
       "id": "Mozilla.Thunderbird.ESR.uk",
       "name": "Mozilla Thunderbird ESR (uk)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -194597,7 +194887,7 @@
       "id": "Mozilla.Thunderbird.ESR.uz",
       "name": "Mozilla Thunderbird ESR (uz)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -194614,7 +194904,7 @@
       "id": "Mozilla.Thunderbird.ESR.vi",
       "name": "Mozilla Thunderbird ESR (vi)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -194631,7 +194921,7 @@
       "id": "Mozilla.Thunderbird.ESR.zh-CN",
       "name": "Mozilla Thunderbird ESR (zh-CN)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "Thunderbird 官方年度延长支持版,面向希望按年获取所有新功能、按月获取稳定性/安全性修复的用户。",
       "tags": [
         "email",
@@ -194648,7 +194938,7 @@
       "id": "Mozilla.Thunderbird.ESR.zh-TW",
       "name": "Mozilla Thunderbird ESR (zh-TW)",
       "publisher": "Mozilla",
-      "version": "153.8.0",
+      "version": "153.9.0",
       "description": "The official annual extended support release of Thunderbird intended for users who want all available new features on an annual basis and stability/security fixes on a monthly basis.",
       "tags": [
         "email",
@@ -194665,7 +194955,7 @@
       "id": "Mozilla.Thunderbird.et",
       "name": "Mozilla Thunderbird (et)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -194682,7 +194972,7 @@
       "id": "Mozilla.Thunderbird.eu",
       "name": "Mozilla Thunderbird (eu)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -194699,7 +194989,7 @@
       "id": "Mozilla.Thunderbird.fi",
       "name": "Mozilla Thunderbird (fi)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -194716,7 +195006,7 @@
       "id": "Mozilla.Thunderbird.fr",
       "name": "Mozilla Thunderbird (fr)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -194733,7 +195023,7 @@
       "id": "Mozilla.Thunderbird.fy-NL",
       "name": "Mozilla Thunderbird (fy-NL)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -194750,7 +195040,7 @@
       "id": "Mozilla.Thunderbird.ga-IE",
       "name": "Mozilla Thunderbird (ga-IE)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -194767,7 +195057,7 @@
       "id": "Mozilla.Thunderbird.gd",
       "name": "Mozilla Thunderbird (gd)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -194784,7 +195074,7 @@
       "id": "Mozilla.Thunderbird.gl",
       "name": "Mozilla Thunderbird (gl)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -194801,7 +195091,7 @@
       "id": "Mozilla.Thunderbird.he",
       "name": "Mozilla Thunderbird (he)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -194818,7 +195108,7 @@
       "id": "Mozilla.Thunderbird.hr",
       "name": "Mozilla Thunderbird (hr)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -194835,7 +195125,7 @@
       "id": "Mozilla.Thunderbird.hsb",
       "name": "Mozilla Thunderbird (hsb)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -194852,7 +195142,7 @@
       "id": "Mozilla.Thunderbird.hu",
       "name": "Mozilla Thunderbird (hu)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -194869,7 +195159,7 @@
       "id": "Mozilla.Thunderbird.hy-AM",
       "name": "Mozilla Thunderbird (hy-AM)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -194886,7 +195176,7 @@
       "id": "Mozilla.Thunderbird.id",
       "name": "Mozilla Thunderbird (id)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -194903,7 +195193,7 @@
       "id": "Mozilla.Thunderbird.is",
       "name": "Mozilla Thunderbird (is)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -194920,7 +195210,7 @@
       "id": "Mozilla.Thunderbird.it",
       "name": "Mozilla Thunderbird (it)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -194937,7 +195227,7 @@
       "id": "Mozilla.Thunderbird.ja",
       "name": "Mozilla Thunderbird (ja)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -194954,7 +195244,7 @@
       "id": "Mozilla.Thunderbird.ka",
       "name": "Mozilla Thunderbird (ka)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -194971,7 +195261,7 @@
       "id": "Mozilla.Thunderbird.kab",
       "name": "Mozilla Thunderbird (kab)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -194988,7 +195278,7 @@
       "id": "Mozilla.Thunderbird.kk",
       "name": "Mozilla Thunderbird (kk)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -195005,7 +195295,7 @@
       "id": "Mozilla.Thunderbird.ko",
       "name": "Mozilla Thunderbird (ko)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -195022,7 +195312,7 @@
       "id": "Mozilla.Thunderbird.lt",
       "name": "Mozilla Thunderbird (lt)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -195039,7 +195329,7 @@
       "id": "Mozilla.Thunderbird.lv",
       "name": "Mozilla Thunderbird (lv)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -195056,7 +195346,7 @@
       "id": "Mozilla.Thunderbird.ms",
       "name": "Mozilla Thunderbird (ms)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -195100,7 +195390,7 @@
       "id": "Mozilla.Thunderbird.nb-NO",
       "name": "Mozilla Thunderbird (nb-NO)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -195117,7 +195407,7 @@
       "id": "Mozilla.Thunderbird.nl",
       "name": "Mozilla Thunderbird (nl)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -195134,7 +195424,7 @@
       "id": "Mozilla.Thunderbird.nn-NO",
       "name": "Mozilla Thunderbird (nn-NO)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -195151,7 +195441,7 @@
       "id": "Mozilla.Thunderbird.pa-IN",
       "name": "Mozilla Thunderbird (pa-IN)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -195168,7 +195458,7 @@
       "id": "Mozilla.Thunderbird.pl",
       "name": "Mozilla Thunderbird (pl)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -195185,7 +195475,7 @@
       "id": "Mozilla.Thunderbird.pt-BR",
       "name": "Mozilla Thunderbird (pt-BR)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -195202,7 +195492,7 @@
       "id": "Mozilla.Thunderbird.pt-PT",
       "name": "Mozilla Thunderbird (pt-PT)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -195219,7 +195509,7 @@
       "id": "Mozilla.Thunderbird.rm",
       "name": "Mozilla Thunderbird (rm)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -195236,7 +195526,7 @@
       "id": "Mozilla.Thunderbird.ro",
       "name": "Mozilla Thunderbird (ro)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -195253,7 +195543,7 @@
       "id": "Mozilla.Thunderbird.ru",
       "name": "Mozilla Thunderbird (ru)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -195270,7 +195560,7 @@
       "id": "Mozilla.Thunderbird.sk",
       "name": "Mozilla Thunderbird (sk)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -195287,7 +195577,7 @@
       "id": "Mozilla.Thunderbird.sl",
       "name": "Mozilla Thunderbird (sl)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -195304,7 +195594,7 @@
       "id": "Mozilla.Thunderbird.sq",
       "name": "Mozilla Thunderbird (sq)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -195321,7 +195611,7 @@
       "id": "Mozilla.Thunderbird.sr",
       "name": "Mozilla Thunderbird (sr)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -195338,7 +195628,7 @@
       "id": "Mozilla.Thunderbird.sv-SE",
       "name": "Mozilla Thunderbird (sv-SE)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -195372,7 +195662,7 @@
       "id": "Mozilla.Thunderbird.tr",
       "name": "Mozilla Thunderbird (tr)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -195389,7 +195679,7 @@
       "id": "Mozilla.Thunderbird.uk",
       "name": "Mozilla Thunderbird (uk)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -195406,7 +195696,7 @@
       "id": "Mozilla.Thunderbird.uz",
       "name": "Mozilla Thunderbird (uz)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -195423,7 +195713,7 @@
       "id": "Mozilla.Thunderbird.vi",
       "name": "Mozilla Thunderbird (vi)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -195440,7 +195730,7 @@
       "id": "Mozilla.Thunderbird.zh-CN",
       "name": "Mozilla Thunderbird (zh-CN)",
       "publisher": "Mozilla",
-      "version": "161.0",
+      "version": "162.0",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "tags": [
         "email",
@@ -201409,7 +201699,7 @@
       "id": "NetDocuments.ndOffice",
       "name": "NetDocuments ndOffice",
       "publisher": "NetDocuments",
-      "version": "4.3.1.21397",
+      "version": "4.4.0.21773",
       "description": "NetDocuments is a cloud-based document, email, and records management service. NdOffice is used for integration with Microsoft Office applications.",
       "tags": [],
       "category": "Productivity",
@@ -201463,7 +201753,7 @@
       "id": "NetEase.CloudMusic",
       "name": "网易云音乐",
       "publisher": "网易公司",
-      "version": "3.1.44.205670",
+      "version": "3.1.45.205680",
       "description": "A music product focused on discovery and sharing.",
       "tags": [
         "album",
@@ -202680,7 +202970,7 @@
       "id": "newdee.keepane",
       "name": "keepane",
       "publisher": "newdee",
-      "version": "1.8.0",
+      "version": "1.9.0",
       "description": "Persistent terminal panes, each with its own inbox: a terminal multiplexer with tmux's keys and commands.",
       "tags": [
         "agents",
@@ -202721,7 +203011,7 @@
       "id": "Newforma.Konekt.Addin.Autodesk",
       "name": "Newforma Konekt Add-ins for Autodesk products",
       "publisher": "Newforma",
-      "version": "1.166.0",
+      "version": "1.167.0",
       "description": "Newforma Konekt Add-ins for Autodesk products",
       "tags": [],
       "category": "Others",
@@ -207095,7 +207385,7 @@
       "id": "NordSecurity.NordLayerBrowser",
       "name": "NordLayer Browser",
       "publisher": "Nord Security",
-      "version": "1.7.2.1449",
+      "version": "1.7.3.1493",
       "description": "An enterprise browser with integrated NordLayer security controls.",
       "tags": [
         "browser",
@@ -207491,7 +207781,7 @@
       "id": "NotedeckDev.NoteDeck",
       "name": "NoteDeck",
       "publisher": "notedeck-dev",
-      "version": "1.111.2",
+      "version": "1.111.3",
       "description": "Misskey Pro — an integrated deck environment (IDE) for Misskey power users",
       "tags": [
         "deck",
@@ -208266,7 +208556,7 @@
       "id": "Nshpiter.Q-music",
       "name": "Q-music",
       "publisher": "Nshpiter",
-      "version": "0.4.46",
+      "version": "0.4.47",
       "description": "Cross-platform music player for Windows, Arch Linux, and Android with aggregated search, account-based recommendations, playlist sync, and immersive lyrics.",
       "tags": [
         "album",
@@ -210051,7 +210341,7 @@
       "id": "NyxiYT.YTDownloadManager",
       "name": "YT Download Manager",
       "publisher": "NyxiYT",
-      "version": "1.9.0",
+      "version": "1.11.0",
       "description": "Free YouTube downloader for Windows. Download videos in up to 8K quality, MP3, Shorts, thumbnails and subtitles.",
       "tags": [
         "8k",
@@ -210212,7 +210502,7 @@
       "id": "Oasys.LSDYNAEnvironment",
       "name": "Oasys LS-DYNA Environment",
       "publisher": "Arup Digital Products",
-      "version": "23.0",
+      "version": "23.1",
       "description": "A suite of pre- and post-processing tools for the LS-DYNA finite element solver.",
       "tags": [
         "d3plot",
@@ -210359,7 +210649,7 @@
       "id": "obot-platform.obot",
       "name": "obot",
       "publisher": "Acorn Labs, Inc",
-      "version": "v0.29.0",
+      "version": "v0.29.1",
       "description": "Obot is an open source enterprise agent platform.",
       "tags": [
         "ai",
@@ -213010,7 +213300,7 @@
       "id": "OnionAlien.OnionBoard",
       "name": "Onion Board",
       "publisher": "Onion Alien",
-      "version": "2.8.2",
+      "version": "2.12.0",
       "description": "Free soundboard for Discord and games, with a voice changer, text-to-speech and screen triggers.",
       "tags": [
         "discord",
@@ -214056,7 +214346,7 @@
       "id": "OpenChamber.OpenChamber",
       "name": "OpenChamber",
       "publisher": "OpenChamber",
-      "version": "2.9.0",
+      "version": "2.9.1",
       "description": "An agentic development environment for the OpenCode AI coding agent.",
       "tags": [
         "agent",
@@ -216596,7 +216886,7 @@
       "id": "OpenRunDev.OpenRun",
       "name": "OpenRun",
       "publisher": "OpenRunDev",
-      "version": "1.2612.71",
+      "version": "1.2612.81",
       "description": "Declarative web app deployment platform",
       "tags": [
         "cloud",
@@ -217691,7 +217981,7 @@
       "id": "OptiSigns.OptiSignsDigitalSignage",
       "name": "OptiSigns Digital Signage",
       "publisher": "OptiSigns",
-      "version": "5.6.33",
+      "version": "5.7.4",
       "description": "The Digital Signage Player for your OptiSigns device",
       "tags": [
         "signage"
@@ -219528,7 +219818,7 @@
       "id": "Outcasts.Fuseforks",
       "name": "Outcasts Fuseforks",
       "publisher": "Outcasts",
-      "version": "0.7.8",
+      "version": "0.7.9",
       "description": "Desktop multi-agent AI orchestration - connect agents into workflows, delegate tasks in parallel, and integrate MCP tools.",
       "tags": [
         "agent",
@@ -220012,7 +220302,7 @@
       "id": "owayo.depup",
       "name": "depup",
       "publisher": "owayo",
-      "version": "26.12.100",
+      "version": "26.12.102",
       "description": "Multi-language dependency updater CLI tool",
       "tags": [
         "cli",
@@ -224010,7 +224300,7 @@
       "id": "peng2132.WaftMail",
       "name": "Waft",
       "publisher": "waftmail",
-      "version": "0.3.14",
+      "version": "0.3.15",
       "description": "An open-source desktop email client for macOS, Windows, and Linux.",
       "tags": [
         "cross-platform",
@@ -226388,7 +226678,7 @@
       "id": "Pithflow.Pithflow",
       "name": "Pithflow",
       "publisher": "Pithflow",
-      "version": "1.47.0",
+      "version": "1.48.0",
       "description": "Windows-native AI voice dictation. Hold Ctrl+Space, speak, release - your words land as cleaned-up text in whatever Windows app you are already using.",
       "tags": [
         "accessibility",
@@ -226650,7 +226940,7 @@
       "id": "piyawaterrors.GaeKai",
       "name": "GaeKai",
       "publisher": "Piyawat Khemawiriyaanan",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "description": "Fix text typed with the wrong keyboard layout (Thai ⇄ English) with one hotkey.",
       "tags": [
         "converter",
@@ -227852,7 +228142,7 @@
       "id": "poco-ai.Agentero",
       "name": "Agentero",
       "publisher": "poco-ai",
-      "version": "0.20.0",
+      "version": "0.20.1",
       "description": "Agent-friendly reference management.",
       "tags": [
         "academics",
@@ -229190,7 +229480,7 @@
       "id": "Postman.Postman",
       "name": "Postman",
       "publisher": "Postman",
-      "version": "12.40.1",
+      "version": "12.40.2",
       "description": "The Collaboration Platform for API Development",
       "tags": [
         "api",
@@ -229215,7 +229505,7 @@
       "id": "Postman.Postman.arm64",
       "name": "Postman (arm64)",
       "publisher": "Postman",
-      "version": "12.40.1",
+      "version": "12.40.2",
       "description": "The Collaboration Platform for API Development",
       "tags": [
         "api",
@@ -229753,7 +230043,7 @@
       "id": "prasenjeet-symon.ogcode",
       "name": "ogcode",
       "publisher": "prasenjeet-symon",
-      "version": "0.60.0",
+      "version": "0.62.0",
       "description": "Agentic coding assistant with web UI",
       "tags": [
         "coding-assistant",
@@ -230659,7 +230949,7 @@
       "id": "prime-zt.pure-clash",
       "name": "pure-clash",
       "publisher": "prime-zt",
-      "version": "0.3.2",
+      "version": "0.3.3",
       "description": "A lightweight native Mihomo desktop client built with Rust and Zed GPUI",
       "tags": [
         "clash",
@@ -230713,7 +231003,7 @@
       "id": "PrimeBuild.TweakHub",
       "name": "TweakHub",
       "publisher": "PrimeBuild",
-      "version": "1.11.0",
+      "version": "1.12.0",
       "description": "Portable Windows 11 toolkit for performance tweaks, maintenance, automation, and system utilities.",
       "tags": [
         "maintenance",
@@ -232326,7 +232616,7 @@
       "id": "pseymour.MakeMeAdmin",
       "name": "Make Me Admin",
       "publisher": "Sinclair Community College",
-      "version": "2.4.1",
+      "version": "2.5.0",
       "description": "Make Me Admin is a simple application for Windows that allows standard user accounts to be elevated to administrator-level, on a temporary basis.",
       "tags": [
         "admin",
@@ -233124,7 +233414,7 @@
       "id": "Purple.PurplePlus",
       "name": "Purple+",
       "publisher": "Lets Go Purple",
-      "version": "7.2.0",
+      "version": "8.0.0",
       "description": "Purple+ is a customer-engagement platform delivering omnichannel contact-center functionality (voice, chat, email, SMS) natively built on Microsoft Teams and Azure Communication Services, with AI-powered routing, dashboards, and scalability.",
       "tags": [],
       "category": "Communications",
@@ -233458,7 +233748,7 @@
       "id": "pyfa.pyfa",
       "name": "pyfa",
       "publisher": "pyfa",
-      "version": "2.70.1",
+      "version": "2.71.0",
       "description": "Cross-platform fitting tool for EVE Online",
       "tags": [
         "eve-online"
@@ -234017,7 +234307,7 @@
       "id": "Python.PythonInstallManager",
       "name": "Python Install Manager",
       "publisher": "Python Software Foundation",
-      "version": "26.4.240.0",
+      "version": "26.5.240.0",
       "description": "Install, manage, and launch Python on Windows.",
       "tags": [
         "9nq7512cxl7t",
@@ -236143,7 +236433,7 @@
       "id": "quietseek.MarkGo",
       "name": "MarkGo",
       "publisher": "quietseek",
-      "version": "0.7.4",
+      "version": "0.7.5",
       "description": "A small and beautiful desktop Markdown app for writing and notes, with WYSIWYG layout and AI assistance.",
       "tags": [
         "ai",
@@ -236163,7 +236453,7 @@
       "id": "QuillNotes.Quill",
       "name": "Quill",
       "publisher": "Quill Team",
-      "version": "2.10.3",
+      "version": "2.10.11",
       "description": "Quill keeps you organized throughout your day — privately, accurately, and without bots. It takes notes, finds connections, and takes action so you can focus.",
       "tags": [
         "caption",
@@ -239100,7 +239390,7 @@
       "id": "Readdle.Spark",
       "name": "Spark Desktop",
       "publisher": "Spark Mail Limited",
-      "version": "3.33.2",
+      "version": "3.33.3",
       "description": "Smart. Focused. Email.",
       "tags": [
         "email",
@@ -240934,7 +241224,7 @@
       "id": "ReliantLabs.Reliant",
       "name": "Reliant",
       "publisher": "Reliant Labs, Inc.",
-      "version": "1.53.15",
+      "version": "1.54.0",
       "description": "A complete agentic environment with remote connections, workflow-based chats, and more.",
       "tags": [
         "agent",
@@ -241721,7 +242011,7 @@
       "id": "Reqable.Reqable",
       "name": "Reqable",
       "publisher": "Reqqable Inc.",
-      "version": "3.3.18",
+      "version": "3.3.19",
       "description": "Advanced API Debugging Proxy.",
       "tags": [
         "capture",
@@ -242662,7 +242952,7 @@
       "id": "rgdevment.Tisty",
       "name": "Tisty",
       "publisher": "rgdevment",
-      "version": "1.55.0",
+      "version": "1.56.0",
       "description": "Local memory and context for you and your AI agent: Markdown notes, documents and tasks on your disk, with an MCP server for GitHub Copilot, Claude Code, Codex and Cursor.",
       "tags": [
         "documents",
@@ -243497,7 +243787,7 @@
       "id": "RII7.Alarm",
       "name": "Alarm",
       "publisher": "RII7",
-      "version": "1.5",
+      "version": "1.6",
       "description": "Alert at a chosen time by an alarm sound with a notification message.",
       "tags": [
         "alarm-clock",
@@ -243827,7 +244117,7 @@
       "id": "RingCentral.RingCentralTeamsDesktopPlugin",
       "name": "RingCentral for Teams Desktop Plugin",
       "publisher": "RingCentral",
-      "version": "26.3.20-build.238",
+      "version": "26.4.20-build.247",
       "description": "Headless plugin that handles calls for the RingCentral for Teams embedded app.",
       "tags": [
         "facsimile",
@@ -244789,7 +245079,7 @@
       "id": "rizukirr.Muslimtify",
       "name": "Muslimtify",
       "publisher": "rizukirr",
-      "version": "0.5.0",
+      "version": "0.5.1",
       "description": "An Islamic prayer time notification daemon for Windows.",
       "tags": [
         "c-language",
@@ -248310,7 +248600,7 @@
       "id": "Rujax.LateNight",
       "name": "LateNight",
       "publisher": "Rujax",
-      "version": "0.0.1",
+      "version": "0.1.1",
       "description": "An app that can automatically execute tasks at late night.",
       "tags": [
         "shutdown",
@@ -248859,7 +249149,7 @@
       "id": "rvben.rumdl",
       "name": "rumdl",
       "publisher": "Ruben J. Jongejan",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "description": "A fast Markdown linter and formatter written in Rust.",
       "tags": [
         "cli",
@@ -249268,7 +249558,7 @@
       "id": "s1dashu.QuietMd",
       "name": "QuietMd",
       "publisher": "s1dashu",
-      "version": "0.2.3",
+      "version": "0.2.4",
       "description": "A fast, quiet, local-first notes app drawn natively with Rust and GPUI, compatible with Feishu (Lark) DocxXML.",
       "tags": [
         "docxml",
@@ -252749,7 +253039,7 @@
       "id": "sbt.sbt",
       "name": "sbt",
       "publisher": "Lightbend, Inc.",
-      "version": "2.1.1",
+      "version": "2.1.2",
       "description": "A build tool for Scala, Java, and more",
       "tags": [
         "admin",
@@ -253810,7 +254100,7 @@
       "id": "ScryerMedia.Weaver",
       "name": "Weaver",
       "publisher": "Scryer Media",
-      "version": "0.17.8",
+      "version": "0.17.9",
       "description": "High-performance Usenet binary downloader.",
       "tags": [
         "downloader",
@@ -253889,7 +254179,7 @@
       "id": "SculptForge.SculptForge",
       "name": "SculptForge",
       "publisher": "The SculptForge contributors",
-      "version": "0.16.1",
+      "version": "0.16.2",
       "description": "Open source digital sculpting for artists and game pipelines.",
       "tags": [
         "3d",
@@ -254302,7 +254592,7 @@
       "id": "seakee.CPAManagerPlus",
       "name": "CPA Manager Plus",
       "publisher": "seakee",
-      "version": "1.14.11",
+      "version": "1.14.12",
       "description": "A self-hosted CLIProxyAPI management panel and AI gateway observability dashboard",
       "tags": [
         "ai",
@@ -254358,7 +254648,7 @@
       "id": "SeasaltAI.SeaMeetSnapRecorder",
       "name": "SeaMeet Snap Recorder",
       "publisher": "Seasalt.ai",
-      "version": "6.3.2",
+      "version": "6.3.3",
       "description": "SeaMeet: record screen and audio, take screenshot and OCR, and transcribe meetings.",
       "tags": [],
       "category": "Others",
@@ -254866,7 +255156,7 @@
       "id": "SecurStack.CLI",
       "name": "SecurStack CLI",
       "publisher": "SecurStack",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "description": "SecurStack CLI for repository security scans and Shielding workflows.",
       "tags": [
         "appsec",
@@ -255131,7 +255421,7 @@
       "id": "Seewo.EasiClass",
       "name": "希沃易课堂",
       "publisher": "Seewo",
-      "version": "2.1.22.6915",
+      "version": "2.1.22.6922",
       "description": "Let all members participate and interact.",
       "tags": [
         "class",
@@ -255166,7 +255456,7 @@
       "id": "Seewo.EasiNote",
       "name": "希沃白板 5",
       "publisher": "Seewo",
-      "version": "5.2.4.12230",
+      "version": "5.2.4.12240",
       "description": "An interactive slide tool specially designed for teaching scenarios.",
       "tags": [
         "china",
@@ -255362,7 +255652,7 @@
       "id": "Seewo.SeewoInput",
       "name": "SeewoInput",
       "publisher": "Seewo",
-      "version": "1.2.2.857",
+      "version": "1.2.3.932",
       "description": "Input method designed for teachers",
       "tags": [
         "chinese",
@@ -255688,7 +255978,7 @@
       "id": "SenseTime.OfficeRaccoon",
       "name": "OfficeRaccoon",
       "publisher": "SenseTime",
-      "version": "1.2.6",
+      "version": "1.3.0",
       "description": "AI-powered office assistant that helps you complete office tasks faster and make decisions with more evidence, from spreadsheet analysis and file organization to information summarization.",
       "tags": [
         "agent",
@@ -257604,7 +257894,7 @@
       "id": "ShianMike.SHARPpy-Reimagined",
       "name": "SHARPpy-Reimagined",
       "publisher": "Shian Michael",
-      "version": "3.8.3",
+      "version": "3.11.1",
       "description": "Modern sounding analysis and SHARPpy-style rendering for Python 3.11+, Qt6/PySide6, UWyo, ERA5, and WRF workflows.",
       "tags": [
         "atmospheric-science",
@@ -257746,7 +258036,7 @@
       "id": "shihuili1218.RSSH",
       "name": "RSSH",
       "publisher": "rssh",
-      "version": "1.0.13",
+      "version": "1.0.14",
       "description": "The SSH client built to be an AI ops copilot",
       "tags": [
         "console",
@@ -258467,7 +258757,7 @@
       "id": "ShreyamAdhikari.Markpad",
       "name": "Quillpane",
       "publisher": "Shreyam Adhikari",
-      "version": "0.15.1",
+      "version": "0.15.2",
       "description": "Quillpane is a small native Markdown notepad and local-file viewer",
       "tags": [
         "editor",
@@ -259076,7 +259366,7 @@
       "id": "Sidero.omnictl",
       "name": "omnictl",
       "publisher": "Sidero Labs",
-      "version": "1.14.1",
+      "version": "1.14.2",
       "description": "A command line tool for communicating with Omni",
       "tags": [
         "k8s",
@@ -259557,7 +259847,7 @@
       "id": "sikalabs.slu",
       "name": "slu",
       "publisher": "Ondrej Sika & SikaLabs",
-      "version": "0.105.0",
+      "version": "0.106.0",
       "description": "SikaLabs Utils",
       "tags": [],
       "category": "Others",
@@ -262692,6 +262982,27 @@
       }
     },
     {
+      "id": "SN7k.LiteBright",
+      "name": "LiteBright",
+      "publisher": "SN7k",
+      "version": "1.2.2",
+      "description": "A lightweight monitor brightness and contrast control tool for Windows.",
+      "tags": [
+        "brightness",
+        "contrast",
+        "ddc-ci",
+        "display",
+        "monitor",
+        "screen"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "LI",
+        "background": "#2563EB",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "SnailDOS.Fifo",
       "name": "Fifo",
       "publisher": "SnailDOS Team",
@@ -262809,7 +263120,7 @@
       "id": "snapetech.slskr",
       "name": "slskr",
       "publisher": "snapetech",
-      "version": "0.2.104",
+      "version": "0.2.107",
       "description": "Rust Soulseek daemon with bundled Web UI",
       "tags": [
         "daemon",
@@ -264267,7 +264578,7 @@
       "id": "SoftPerfect.NetworkScanner",
       "name": "SoftPerfect Network Scanner",
       "publisher": "SoftPerfect Pty Ltd",
-      "version": "26.9",
+      "version": "26.12",
       "description": "Powerful multipurpose network administration tool for Windows, macOS and Linux",
       "tags": [
         "network",
@@ -264725,14 +265036,21 @@
       "id": "Softros.NetworkTimeSystem.Client",
       "name": "Network Time System (Client)",
       "publisher": "Softros Systems",
-      "version": "2.6.2",
-      "description": "Network Time Client is part of the Network Time System package responsible for synchronizing time on Windows based workstations where it is installed.",
+      "version": "3.0",
+      "description": "NTP time client for Windows that keeps the clock accurate with Network Time Server (NTSv2) or any NTP/SNTP server, running as a Windows service.",
       "tags": [
-        "Client",
-        "Network",
-        "NTP",
-        "SNTP",
-        "Time"
+        "atomic-clock",
+        "client",
+        "network",
+        "ntp",
+        "ntp-client",
+        "ntsv2",
+        "sntp",
+        "syslog",
+        "time",
+        "time-client",
+        "time-synchronization",
+        "w32time"
       ],
       "category": "Others",
       "icon": {
@@ -264745,14 +265063,24 @@
       "id": "Softros.NetworkTimeSystem.Server",
       "name": "Network Time System (Server)",
       "publisher": "Softros Systems",
-      "version": "2.6.2",
-      "description": "Network Time Server is part of the Network Time System package used for setting up and running a dedicated time server on the company network.",
+      "version": "3.0",
+      "description": "NTP time server for Windows that takes the time from NTP, NTS (RFC 8915) or GPS sources and serves it over NTP/SNTP and NTSv2, with a web panel.",
       "tags": [
-        "Network",
-        "NTP",
-        "Server",
-        "SNTP",
-        "Time"
+        "atomic-clock",
+        "gps",
+        "network",
+        "nmea",
+        "ntp",
+        "ntp-server",
+        "nts",
+        "ntsv2",
+        "server",
+        "sntp",
+        "syslog",
+        "time",
+        "time-server",
+        "time-synchronization",
+        "w32time"
       ],
       "category": "Others",
       "icon": {
@@ -266243,7 +266571,7 @@
       "id": "SoftwareOK.SolitaireOK",
       "name": "SolitaireOK",
       "publisher": "SoftwareOK",
-      "version": "1.31",
+      "version": "1.34",
       "description": "The classic card game reissued for Windows.",
       "tags": [
         "card-game",
@@ -267802,7 +268130,7 @@
       "id": "SosomLab.NexaSQL",
       "name": "Nexa SQL",
       "publisher": "SosomLab",
-      "version": "0.13.1",
+      "version": "0.13.2",
       "description": "Lightweight cross-platform SQL client (IDE) with the nsql CLI",
       "tags": [
         "cli",
@@ -268430,7 +268758,7 @@
       "id": "Sparcle.BoltEnterprise",
       "name": "Bolt",
       "publisher": "Sparcle Inc.",
-      "version": "0.1.187",
+      "version": "0.1.188",
       "description": "Local-first AI workspace with governed data egress",
       "tags": [
         "ai",
@@ -269186,9 +269514,26 @@
       "id": "SPKC.NInferRTX4090",
       "name": "NInfer RTX 4090",
       "publisher": "SPK-C",
-      "version": "0.1.19",
+      "version": "0.1.20",
       "description": "Native SM89 CUDA inference engine for NVIDIA RTX 4090.",
-      "tags": [],
+      "tags": [
+        "agentic-coding",
+        "cuda",
+        "dflash2",
+        "dspark",
+        "gguf",
+        "inference-engine",
+        "inkling2",
+        "linux",
+        "llm-inference",
+        "llm-serving",
+        "local-llm",
+        "nvidia",
+        "openai-compatible",
+        "quantization",
+        "qwen",
+        "qwen4"
+      ],
       "category": "Others",
       "icon": {
         "monogram": "NR",
@@ -269882,7 +270227,7 @@
       "id": "squidowl.halloy",
       "name": "Halloy",
       "publisher": "Squidowl",
-      "version": "2026.10.0",
+      "version": "2026.10.1",
       "description": "Halloy is an open-source IRC client written in Rust, with the Iced GUI library. It aims to provide a simple and fast client for Mac, Windows, and Linux platforms.",
       "tags": [
         "halloy",
@@ -270316,7 +270661,7 @@
       "id": "sstraus.TUICommander",
       "name": "TUICommander",
       "publisher": "tuic",
-      "version": "2.1.2",
+      "version": "2.1.4",
       "description": "TUICommander is an AI-native desktop workspace for running several AI coding agents in parallel on isolated git worktrees, with diffs, pull requests, CI status and usage analytics in one window.",
       "tags": [
         "ai",
@@ -270386,7 +270731,7 @@
       "id": "Stacher.Stacher",
       "name": "Stacher",
       "publisher": "Stacher",
-      "version": "7.1.13",
+      "version": "7.1.14",
       "description": "A modern GUI for yt-dlp (and other youtube-dl forks).",
       "tags": [
         "youtube-dlp-gui",
@@ -270538,7 +270883,7 @@
       "id": "stacklok.thv",
       "name": "thv",
       "publisher": "stacklok",
-      "version": "0.77.0",
+      "version": "0.78.1",
       "description": "ToolHive is a lightweight, secure, and fast manager for MCP (Model Context Protocol) servers",
       "tags": [
         "cli",
@@ -270596,7 +270941,7 @@
       "id": "StackShift.StackShift",
       "name": "StackShift CLI",
       "publisher": "StackShift",
-      "version": "1.0.29",
+      "version": "1.0.31",
       "description": "Manage StackShift from the command line",
       "tags": [],
       "category": "Others",
@@ -272829,7 +273174,7 @@
       "id": "SteveTheKiller.KillerPDF",
       "name": "KillerPDF",
       "publisher": "Steve the Killer",
-      "version": "1.9.9",
+      "version": "1.9.10",
       "description": "PDF editor for Windows that also reads EPUB and DjVu. No account, no subscription, no telemetry.",
       "tags": [
         "djvu",
@@ -272856,7 +273201,7 @@
       "id": "SteveTheKiller.KillerScan",
       "name": "KillerScan",
       "publisher": "Steve the Killer",
-      "version": "1.9.9",
+      "version": "1.9.10",
       "description": "Open-source network scanner for Windows with device discovery, port scanning, service identification and live monitoring.",
       "tags": [
         "arp",
@@ -274986,7 +275331,7 @@
       "id": "Summay.Sunsama",
       "name": "Sunsama",
       "publisher": "Travis Meyer",
-      "version": "3.5.13",
+      "version": "3.5.14",
       "description": "The digital daily planner that helps you feel calm and stay focused.",
       "tags": [
         "agenda",
@@ -276136,7 +276481,7 @@
       "id": "SweetScape.010Editor",
       "name": "010 Editor",
       "publisher": "SweetScape Software",
-      "version": "17.0.2",
+      "version": "17.0.3",
       "description": "Professional Text Editor + World's Best Hex Editor",
       "tags": [
         "binary",
@@ -276196,7 +276541,7 @@
       "id": "SWI-Prolog.SWI-Prolog",
       "name": "SWI-Prolog",
       "publisher": "SWI-Prolog",
-      "version": "11.0.1",
+      "version": "11.0.2",
       "description": "A versatile implementation of the Prolog language",
       "tags": [
         "language",
@@ -277380,7 +277725,7 @@
       "id": "SynthetifyLabs.OpenBot",
       "name": "OpenBot",
       "publisher": "Norbert Bodziony",
-      "version": "0.86.1",
+      "version": "0.87.0",
       "description": "A free desktop app that runs AI agents as a team on your own computer",
       "tags": [
         "agent",
@@ -277899,7 +278244,7 @@
       "id": "t8y2.Motty",
       "name": "Motty",
       "publisher": "t8y2",
-      "version": "0.4.68",
+      "version": "0.4.70",
       "description": "Native desktop SSH workspace: terminal, SFTP/SCP, port forwarding, VNC and RDP desktops, and an AI assistant in one window.",
       "tags": [
         "ai",
@@ -278407,7 +278752,7 @@
       "id": "Taiko2k.TauonMusicBox",
       "name": "Tauon Music Box",
       "publisher": "Taiko2k",
-      "version": "15.0.0",
+      "version": "15.1.0",
       "description": "The desktop music player from the future!",
       "tags": [
         "audio",
@@ -278824,7 +279169,7 @@
       "id": "tanaton.mendo",
       "name": "mendo",
       "publisher": "tanaton",
-      "version": "0.5.2.0",
+      "version": "1.0.0.0",
       "description": "Fast and lightweight Markdown viewer",
       "tags": [
         "direct2d",
@@ -278863,7 +279208,7 @@
       "id": "TandemHealth.Tandem",
       "name": "Tandem",
       "publisher": "Tandem",
-      "version": "2026.12.7",
+      "version": "2026.12.8",
       "description": "Enables Tandem to work fully for video/phone calls (by capturing patient audio) and enables transfer to local medical record systems.",
       "tags": [],
       "category": "Others",
@@ -279812,7 +280157,7 @@
       "id": "TashfeenAhmed.FreeLLMAPI",
       "name": "FreeLLMAPI",
       "publisher": "tashfeenahmed",
-      "version": "0.16.69",
+      "version": "0.16.70",
       "description": "Local OpenAI-compatible router that aggregates free LLM providers.",
       "tags": [
         "ai",
@@ -282053,7 +282398,7 @@
       "id": "Telegram.TelegramDesktop",
       "name": "Telegram Desktop",
       "publisher": "Telegram FZ-LLC",
-      "version": "7.5.1",
+      "version": "7.5.2",
       "description": "A cloud-based mobile and desktop messaging app with a focus on security and speed.",
       "tags": [
         "9nztwsqntd0s",
@@ -283249,7 +283594,7 @@
       "id": "Tencent.WeType",
       "name": "微信输入法",
       "publisher": "腾讯科技(深圳)有限公司",
-      "version": "3.0.4.12",
+      "version": "3.0.4.16",
       "description": "微信输入法是微信官方出品的中文输入法,提供高效的输入体验、精准的推荐策略、多元的创新玩法。",
       "tags": [
         "中文",
@@ -284299,7 +284644,7 @@
       "id": "Testsmith.APISpector",
       "name": "API Spector",
       "publisher": "Testsmith",
-      "version": "0.9.27",
+      "version": "0.9.28",
       "description": "Local-first API testing tool to inspect, test and mock APIs.",
       "tags": [
         "api",
@@ -288372,7 +288717,7 @@
       "id": "Thunder.Thunder",
       "name": "迅雷",
       "publisher": "迅雷网络技术有限公司",
-      "version": "25.1.50.1752",
+      "version": "25.1.60.1786",
       "description": "Broadband Download, Thunder in a Flash!",
       "tags": [
         "bittorrent",
@@ -288612,7 +288957,7 @@
       "id": "Thurbeen.thurbox",
       "name": "thurbox",
       "publisher": "LeTuR",
-      "version": "3.42.2",
+      "version": "3.42.6",
       "description": "TUI for orchestrating multiple coding-agent CLI sessions in persistent panels.",
       "tags": [
         "agent",
@@ -289266,7 +289611,7 @@
       "id": "timeBuzzer.timeBuzzer",
       "name": "timeBuzzer",
       "publisher": "timeBuzzer GmbH",
-      "version": "3.9.2",
+      "version": "3.9.3",
       "description": "Effortlessly record your time and understand where your time goes so you can invoice with ease and precision.",
       "tags": [
         "time",
@@ -289996,7 +290341,7 @@
       "id": "TJCloud.Client",
       "name": "TJ Cloud Client",
       "publisher": "TJCloud",
-      "version": "1.0.9",
+      "version": "1.0.10",
       "description": "Клиент для передачи событий технологического журнала 1С в TJCloud.",
       "tags": [],
       "category": "Cloud & Storage",
@@ -290191,7 +290536,7 @@
       "id": "tnunamak.Clawmeter",
       "name": "Clawmeter",
       "publisher": "Tim Nunamaker",
-      "version": "0.68.0",
+      "version": "0.69.1",
       "description": "System tray and CLI quota meter for AI coding tools.",
       "tags": [
         "ai",
@@ -290473,7 +290818,7 @@
       "id": "TodayAI.Today",
       "name": "Today",
       "publisher": "Today AI",
-      "version": "1.29.1",
+      "version": "1.29.3",
       "description": "Personal AI assistant desktop client.",
       "tags": [
         "agent",
@@ -290563,7 +290908,7 @@
       "id": "toevi.WinMD",
       "name": "WinMD",
       "publisher": "toevi",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "description": "Lightweight Markdown editor and viewer for Windows",
       "tags": [
         "markdown",
@@ -292253,7 +292598,7 @@
       "id": "Tracer-Cloud.OpenSRE",
       "name": "OpenSRE",
       "publisher": "Tracer",
-      "version": "0.1.2026.12.8",
+      "version": "0.1.2026.12.9",
       "description": "Open-source CLI agent that investigates failing CI/CD pipelines, traces the root cause and pushes a fix for you to review.",
       "tags": [
         "agent",
@@ -294112,7 +294457,7 @@
       "id": "tsouth89.Ceiling",
       "name": "Ceiling",
       "publisher": "Brandon South",
-      "version": "1.5.54",
+      "version": "1.5.55",
       "description": "Desktop capacity and quota monitor for coding assistants.",
       "tags": [
         "claude",
@@ -295975,7 +296320,7 @@
       "id": "Ultimaker.Cura",
       "name": "Ultimaker Cura",
       "publisher": "UltiMaker",
-      "version": "5.14.0",
+      "version": "5.14.1",
       "description": "3D printer / slicing GUI built on top of the Uranium framework",
       "tags": [
         "3d",
@@ -296130,6 +296475,34 @@
       "icon": {
         "monogram": "CO",
         "background": "#0F766E",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "UmbertoGiacobbi.UlanziDockVibeWare",
+      "name": "UlanziDock VibeWare",
+      "publisher": "Umberto Giacobbi",
+      "version": "0.1.0",
+      "description": "A standalone controller for the Ulanzi D200H shortcut dock.",
+      "tags": [],
+      "category": "Others",
+      "icon": {
+        "monogram": "UV",
+        "background": "#2563EB",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "UmbertoGiacobbi.VoiceDucker",
+      "name": "VoiceDucker",
+      "publisher": "Umberto Giacobbi",
+      "version": "0.1.0",
+      "description": "Lower playing audio while you speak into your microphone.",
+      "tags": [],
+      "category": "Others",
+      "icon": {
+        "monogram": "VO",
+        "background": "#4338CA",
         "foreground": "#FFFFFF"
       }
     },
@@ -297453,7 +297826,7 @@
       "id": "UnslothAI.Unsloth",
       "name": "Unsloth",
       "publisher": "Unsloth AI",
-      "version": "0.1.930-beta",
+      "version": "0.1.931-beta",
       "description": "The first desktop app to run and train AI models locally.",
       "tags": [
         "ai",
@@ -297927,7 +298300,7 @@
       "id": "utkuozdemir.nvidia_gpu_exporter",
       "name": "Nvidia GPU Exporter",
       "publisher": "utkuozdemir",
-      "version": "2.1.0",
+      "version": "2.2.0",
       "description": "Prometheus exporter for NVIDIA GPUs",
       "tags": [
         "exporter",
@@ -298368,7 +298741,7 @@
       "id": "v1k70rk4.HASSAgentNET10",
       "name": "HASS.Agent .NET10",
       "publisher": "v1k70rk4",
-      "version": "10.14.0",
+      "version": "10.14.1",
       "description": "Windows companion app for Home Assistant with notifications, media control, sensors and commands over MQTT or the Home Assistant API.",
       "tags": [
         "hass",
@@ -302609,7 +302982,7 @@
       "id": "Vita3K.Vita3K",
       "name": "Vita3K",
       "publisher": "Vita3K",
-      "version": "0.2.1.4545",
+      "version": "0.2.1.4550",
       "description": "Experimental PlayStation Vita emulator.",
       "tags": [
         "cpp",
@@ -303873,7 +304246,7 @@
       "id": "vooccc.Liuruyan",
       "name": "Ruyan AI",
       "publisher": "vooccc",
-      "version": "2.0.28",
+      "version": "2.0.29",
       "description": "A local-first multi-character AI desktop app with long-term memory.",
       "tags": [
         "agent",
@@ -307547,7 +307920,7 @@
       "id": "VPNDetection.CLI",
       "name": "VPNDetection CLI",
       "publisher": "VPNDetection",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "Official CLI for the VPNDetection API",
       "tags": [
         "cdn",
@@ -307839,7 +308212,7 @@
       "id": "vshulcz.deja-vu",
       "name": "deja-vu",
       "publisher": "vshulcz",
-      "version": "0.25.4",
+      "version": "0.25.5",
       "description": "Search Claude Code, Codex and Cursor session history locally",
       "tags": [
         "aider",
@@ -309522,7 +309895,7 @@
       "id": "WatchGuard.MobileVPNWithSSLClient",
       "name": "WatchGuard Mobile VPN with SSL client",
       "publisher": "WatchGuard",
-      "version": "2026.4",
+      "version": "2026.5",
       "description": "The WatchGuard Mobile VPN with SSL client is a software application that is installed on a remote computer. The client makes a secure connection from the remote computer to your protected network through an unsecured network, such as the Internet.",
       "tags": [
         "network",
@@ -309575,7 +309948,7 @@
       "id": "WatchGuard.WatchGuardSystemManager",
       "name": "WatchGuard System Manager",
       "publisher": "WatchGuard Technologies, Inc.",
-      "version": "2026.4",
+      "version": "2026.5",
       "description": "Platform for managing all Firebox appliances on a network",
       "tags": [],
       "category": "Others",
@@ -309589,7 +309962,7 @@
       "id": "WatchGuard.WatchGuardTerminalServiceAgent",
       "name": "WatchGuard Terminal Service Agent",
       "publisher": "WatchGuard",
-      "version": "12.11.2",
+      "version": "2026.5",
       "description": "WatchGuard® Terminal Services Agent Software",
       "tags": [],
       "category": "Others",
@@ -310768,7 +311141,7 @@
       "id": "wesmar.WSA-Next",
       "name": "WSA-Next",
       "publisher": "Marek Wesolowski - wesmar",
-      "version": "0.3.2",
+      "version": "0.3.3",
       "description": "Android 15 for the Windows Subsystem for Android on Windows 11, built from AOSP with Google Play.",
       "tags": [
         "android",
@@ -311690,7 +312063,7 @@
       "id": "Wiesemann-Theis.NetworkOPC",
       "name": "OPC Server for W&T Network Devices",
       "publisher": "Wiesemann & Theis GmbH",
-      "version": "4.92",
+      "version": "4.94",
       "description": "Access W&T network devices via OPC (OPC DA, OPC A&E)",
       "tags": [],
       "category": "Others",
@@ -313628,7 +314001,7 @@
       "id": "WinsiderSS.SystemInformer.Canary",
       "name": "System Informer (Canary)",
       "publisher": "Winsider Seminars & Solutions, Inc.",
-      "version": "4.0.26341.2456",
+      "version": "4.0.26343.209",
       "description": "System Informer is a free, powerful, multi-purpose tool that helps you monitor system resources, debug software and detect malware.",
       "tags": [
         "administrator",
@@ -314351,7 +314724,7 @@
       "id": "WisprFlow.WisprFlow",
       "name": "WisprFlow",
       "publisher": "Wispr Flow",
-      "version": "1.6.1710",
+      "version": "1.6.1757",
       "description": "The voice-to-text AI that turns speech into clear, polished writing in every app.",
       "tags": [],
       "category": "Others",
@@ -316674,6 +317047,20 @@
       }
     },
     {
+      "id": "Woran4ik.MinerSimulator",
+      "name": "Miner Simulator",
+      "publisher": "Woran4ik",
+      "version": "beta 2",
+      "description": "A simulator game about mining resources and upgrading equipment.",
+      "tags": [],
+      "category": "Gaming",
+      "icon": {
+        "monogram": "MS",
+        "background": "#0F766E",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "wordmark.wordmark",
       "name": "WordMark3",
       "publisher": "Hao Liu",
@@ -317360,7 +317747,7 @@
       "id": "WXRIW.Lyricify",
       "name": "Lyricify",
       "publisher": "WXRIW",
-      "version": "4.4.2",
+      "version": "4.4.3",
       "description": "A fantastic app to provide scroll lyrics for Spotify and other apps",
       "tags": [
         "lyrics",
@@ -317584,7 +317971,7 @@
       "id": "xAI.GrokBot",
       "name": "Grok Bot",
       "publisher": "SpaceXAI",
-      "version": "1.9.0",
+      "version": "1.10.0",
       "description": "AI teammates that use your tools, learn your workflows, and get real work done 24/7.",
       "tags": [
         "agent",
@@ -317920,7 +318307,7 @@
       "id": "XBOX.cli",
       "name": "XBOX CLI",
       "publisher": "Microsoft Corporation",
-      "version": "0.7.1",
+      "version": "0.8.1",
       "description": "Build, release, and operate XBOX games from the command line.",
       "tags": [
         "cli",
@@ -318881,7 +319268,7 @@
       "id": "xiaoyifang.GoldenDict-ng",
       "name": "goldendict-ng",
       "publisher": "Humanity",
-      "version": "26.11.1",
+      "version": "26.11.2",
       "description": "The Next Generation GoldenDict. A feature-rich open-source dictionary lookup program, supporting multiple dictionary formats and online dictionaries.",
       "tags": [
         "dict",
@@ -319437,7 +319824,7 @@
       "id": "XinTaoFei.Codeg",
       "name": "codeg",
       "publisher": "codeg",
-      "version": "0.52.0",
+      "version": "0.53.0",
       "description": "Aggregate and browse AI coding agent sessions (Claude Code, Codex, Gemini CLI, etc.) in one place. Desktop app, self-hosted server, or Docker.",
       "tags": [
         "agent",
@@ -319720,7 +320107,7 @@
       "id": "xLightsSequencer.xLights",
       "name": "xLights",
       "publisher": "xLightsSequencer",
-      "version": "2026.21",
+      "version": "2026.22",
       "description": "xLights is a free and open source program that enables you to design, create and play amazing lighting displays through the use of DMX controllers, E1.31 Ethernet controllers and more.",
       "tags": [],
       "category": "Design & Creation",
@@ -319867,7 +320254,7 @@
       "id": "XmirrorSecurity.OpenSCA-cli",
       "name": "OpenSCA-cli",
       "publisher": "Xmirror Security",
-      "version": "3.0.11",
+      "version": "3.0.12",
       "description": "OpenSCA-cli is a supply-chain security tool for security researchers and developers.",
       "tags": [
         "cyclonedx",
@@ -322131,7 +322518,7 @@
       "id": "YenebebSchwarze.YARC",
       "name": "YARC",
       "publisher": "YARC contributors",
-      "version": "0.4.10",
+      "version": "0.4.12",
       "description": "A free, open-source browser that works the way Arc did and imports your Arc spaces, pinned tabs, favorites and history.",
       "tags": [
         "browser",
@@ -322249,7 +322636,7 @@
       "id": "yetone.Alma",
       "name": "Alma",
       "publisher": "yetone",
-      "version": "0.4.1906",
+      "version": "0.4.2073",
       "description": "A beautiful desktop application that unifies your AI experience. Seamlessly switch between OpenAI, Anthropic, Google Gemini, and custom providers.",
       "tags": [
         "agent",
@@ -322312,7 +322699,7 @@
       "id": "yetone.Magpie.CLI",
       "name": "magpie CLI",
       "publisher": "yetone",
-      "version": "0.1.5920",
+      "version": "0.1.6012",
       "description": "Pick every agent's model from one place - the terminal-only CLI build of magpie.",
       "tags": [
         "ai",
@@ -322333,7 +322720,7 @@
       "id": "yetone.NextAITranslator",
       "name": "NextAI Translator",
       "publisher": "yetone",
-      "version": "0.6.80",
+      "version": "0.6.81",
       "description": "Cross-platform desktop application for translation based on ChatGPT API.",
       "tags": [
         "chatgpt",
@@ -323696,7 +324083,7 @@
       "id": "yukimemi.shun",
       "name": "shun",
       "publisher": "yukimemi",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "description": "A cross-platform, keyboard-driven minimal launcher like Alfred/Raycast",
       "tags": [
         "alfred",
@@ -325360,7 +325747,7 @@
       "id": "zeroy1024.Burrow",
       "name": "Burrow",
       "publisher": "zeroy1024",
-      "version": "0.1.14",
+      "version": "0.1.15",
       "description": "Native SSH and file transfer desktop client.",
       "tags": [
         "console",
@@ -325922,7 +326309,7 @@
       "id": "ZhipuAI.ZCode",
       "name": "Z Code",
       "publisher": "Z.AI",
-      "version": "4.1.2",
+      "version": "4.2.0",
       "description": "Z Code combines the best AI agents with your existing tools so you can plan, code, review, and deploy without friction.",
       "tags": [
         "agent",
@@ -325968,7 +326355,7 @@
       "id": "zhitong.SoloMD",
       "name": "SoloMD",
       "publisher": "zhitong",
-      "version": "5.5.2",
+      "version": "5.5.3",
       "description": "A lightweight Markdown and plain text editor",
       "tags": [
         "editor",
@@ -326125,7 +326512,7 @@
       "id": "zhugecaomao.ALTRun",
       "name": "ALTRun",
       "publisher": "zhugecaomao",
-      "version": "2026.12.02",
+      "version": "2026.12.09",
       "description": "Lightweight, open-source Alfred-style launcher for Windows",
       "tags": [
         "alfred",
@@ -326570,7 +326957,7 @@
       "id": "Zoho.Meeting",
       "name": "ZohoMeeting",
       "publisher": "Zoho Corporation",
-      "version": "5.0.4",
+      "version": "5.0.5",
       "description": "Start meetings and effortlessly collaborate using our desktop application to get work done from anywhere, at any time.",
       "tags": [
         "chat",
@@ -327113,7 +327500,7 @@
       "id": "ZSeven-W.OpenPencil",
       "name": "OpenPencil",
       "publisher": "OpenPencil contributors",
-      "version": "0.8.6",
+      "version": "0.9.0",
       "description": "An AI-native vector design tool that turns prompts into editable product interfaces.",
       "tags": [
         "ai",
