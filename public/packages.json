@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-16T20:58:48.000Z",
+  "generatedAt": "2026-12-17T05:45:33.000Z",
   "source": {
     "repository": "https://github.com/microsoft/winget-pkgs.git",
-    "commit": "e9ef1865dcf2a1ef5f8475290ed59e7bcb03ffc8"
+    "commit": "34007a33e544429e659180991c8b0c7047ff2283"
   },
   "data": [
     {
@@ -470,7 +470,7 @@
       "id": "1broseidon.cymbal",
       "name": "cymbal",
       "publisher": "1broseidon",
-      "version": "0.18.1",
+      "version": "0.19.0",
       "description": "Language-agnostic code navigation CLI powered by tree-sitter.",
       "tags": [
         "agent",
@@ -2255,7 +2255,7 @@
       "id": "8BitDo.UltimateSoftwareV2",
       "name": "8BitDo Ultimate Software V2",
       "publisher": "8BitDo",
-      "version": "1.39",
+      "version": "1.40",
       "description": "Software to control various 8BitDo devices.",
       "tags": [],
       "category": "Others",
@@ -3394,6 +3394,7 @@
         "islam",
         "namaz",
         "prayer",
+        "religion",
         "salat",
         "timer"
       ],
@@ -3669,7 +3670,7 @@
       "id": "AbramIndustries.VibeTyper",
       "name": "Vibe Typer",
       "publisher": "Abram Industries",
-      "version": "1.6.6",
+      "version": "1.6.7",
       "description": "Voice typing for Windows, Linux, Mac, iPhone and Android.",
       "tags": [
         "dictation",
@@ -4090,7 +4091,7 @@
       "id": "ACCloud.UnimailClient",
       "name": "UnimailClient",
       "publisher": "ACCloud",
-      "version": "0.2.0",
+      "version": "0.3.1",
       "description": "This is the first executable client program of Unimail, easy to use quickly.",
       "tags": [
         "unimail"
@@ -6584,7 +6585,7 @@
       "id": "Adobe.WorkfrontProof",
       "name": "Workfront Proof",
       "publisher": "Workfront",
-      "version": "2.5.0",
+      "version": "2.5.1",
       "description": "Proof interactive web content such as banner advertisements in real time.",
       "tags": [],
       "category": "Others",
@@ -7298,7 +7299,7 @@
       "id": "Aetox.AetoxHarness",
       "name": "Aetox Harness",
       "publisher": "Aetox",
-      "version": "1.11.85",
+      "version": "1.11.86",
       "description": "A Windows desktop AI agent that does the work on your own machine.",
       "tags": [
         "agent",
@@ -7498,7 +7499,7 @@
       "id": "agalwood.Motrix",
       "name": "Motrix",
       "publisher": "AGALWOOD",
-      "version": "2.5.2",
+      "version": "2.6.1",
       "description": "A full-featured download manager that supports downloading HTTP, FTP, BitTorrent, Magnet, and more.",
       "tags": [
         "bittorrent",
@@ -8037,7 +8038,7 @@
       "id": "AGNTCY.agentbridge",
       "name": "agentbridge",
       "publisher": "AGNTCY",
-      "version": "0.8.0",
+      "version": "0.8.2",
       "description": "CLI binary for the agentbridge general-purpose agent interconnect.",
       "tags": [
         "a2a",
@@ -8329,6 +8330,26 @@
       "category": "Utilities",
       "icon": {
         "monogram": "YO",
+        "background": "#C2410C",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "AhaSend.CLI",
+      "name": "AhaSend CLI",
+      "publisher": "AhaSend",
+      "version": "0.3.0",
+      "description": "Send email and manage your AhaSend account from the command line.",
+      "tags": [
+        "ahasend",
+        "cli",
+        "email",
+        "smtp",
+        "transactional-email"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "AC",
         "background": "#C2410C",
         "foreground": "#FFFFFF"
       }
@@ -8673,7 +8694,7 @@
       "id": "Ahoy.Ahoy",
       "name": "Ahoy",
       "publisher": "Ahoy",
-      "version": "3.0.2",
+      "version": "3.1.0",
       "description": "Automate and organize your workflows, no matter what technology you use",
       "tags": [
         "bash",
@@ -9010,7 +9031,7 @@
       "id": "AIDotNet.NextCoWork",
       "name": "NextCoWork",
       "publisher": "AIDotNet",
-      "version": "3.0.7",
+      "version": "3.0.13",
       "description": "Coding-agent desktop app that reads, searches, and runs tasks inside a local folder.",
       "tags": [
         "agent",
@@ -9360,6 +9381,37 @@
       "icon": {
         "monogram": "AE",
         "background": "#2563EB",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "AiricLenz.Apogee",
+      "name": "apogee",
+      "publisher": "Airic Lenz",
+      "version": "0.39.0",
+      "description": "Terminal coding agent for local LLMs (llama.cpp, Ollama, vLLM) and any OpenAI-compatible API. OS-sandboxed autonomy, MCP, sessions. Go.",
+      "tags": [
+        "agentic-ai",
+        "ai-agents",
+        "cli",
+        "coding-agent",
+        "coding-assistant",
+        "developer-tools",
+        "golang",
+        "llama-cpp",
+        "llm",
+        "lm-studio",
+        "mcp",
+        "ollama",
+        "openai-api",
+        "terminal",
+        "tui",
+        "vllm"
+      ],
+      "category": "Development",
+      "icon": {
+        "monogram": "AP",
+        "background": "#0F766E",
         "foreground": "#FFFFFF"
       }
     },
@@ -10176,7 +10228,7 @@
       "id": "akon47.ClaudeAccountSwitcher",
       "name": "Claude Account Switcher",
       "publisher": "Kim, Hwan",
-      "version": "0.15.1",
+      "version": "0.16.1",
       "description": "A Windows system-tray app to switch and concurrently run multiple Claude Code (CLI) accounts.",
       "tags": [
         "account-switcher",
@@ -10278,7 +10330,7 @@
       "id": "Aladin.eBook",
       "name": "Aladin eBook",
       "publisher": "Aladin Communication",
-      "version": "2026.11.3",
+      "version": "2026.12.2",
       "description": "eBook viewer for Aladin Communication",
       "tags": [],
       "category": "Communications",
@@ -11707,7 +11759,7 @@
       "id": "Alibaba.AlibabaCloudCLI",
       "name": "Alibaba Cloud CLI",
       "publisher": "Alibaba Cloud",
-      "version": "3.6.6",
+      "version": "3.6.7",
       "description": "The Alibaba Cloud CLI is a tool to manage and use Alibaba Cloud resources through a command line interface. It is written in Go and built on the top of Alibaba Cloud OpenAPI.",
       "tags": [
         "alibaba-cloud",
@@ -11904,7 +11956,7 @@
       "id": "Alibaba.DingTalkWorkspaceCLI",
       "name": "DingTalk Workspace CLI",
       "publisher": "DingTalk (Singapore) Private Limited",
-      "version": "1.0.72",
+      "version": "1.0.73",
       "description": "dws — DingTalk Workspace on the command line, built for humans and AI agents.",
       "tags": [
         "dingding",
@@ -12105,7 +12157,7 @@
       "id": "Alibaba.QoderCLI",
       "name": "Qoder CLI",
       "publisher": "Qoder",
-      "version": "1.1.111",
+      "version": "1.1.113",
       "description": "An AI coding assistant for the terminal, driven by natural language",
       "tags": [
         "agent",
@@ -12131,7 +12183,7 @@
       "id": "Alibaba.QoderCLI.CN",
       "name": "CN",
       "publisher": "Alibaba",
-      "version": "1.1.111",
+      "version": "1.1.112",
       "description": "An AI coding assistant for the terminal, driven by natural language",
       "tags": [
         "agent",
@@ -12689,7 +12741,7 @@
       "id": "AllanChain.SaneBreak",
       "name": "Sane Break",
       "publisher": "AllanChain",
-      "version": "0.10.7",
+      "version": "0.10.8",
       "description": "Sane Break is a cross-platform break reminder designed to help you take meaningful breaks without disrupting your workflow.",
       "tags": [
         "break",
@@ -16450,7 +16502,7 @@
       "id": "Amazon.AWSCLI",
       "name": "AWS Command Line Interface",
       "publisher": "Amazon Web Services",
-      "version": "2.44.1",
+      "version": "2.44.2",
       "description": "Universal Command Line Interface for Amazon Web Services",
       "tags": [
         "aws",
@@ -17263,7 +17315,7 @@
       "id": "AMD.LemonadeServer",
       "name": "Lemonade Server",
       "publisher": "AMD",
-      "version": "2026.50.10",
+      "version": "2026.51.5",
       "description": "Refreshingly fast LLMs on GPUs and NPUs.",
       "tags": [
         "ai",
@@ -17892,7 +17944,7 @@
       "id": "amsdias.Keet",
       "name": "Keet",
       "publisher": "Angelo Dias",
-      "version": "2.2.0",
+      "version": "2.3.0",
       "description": "A low-CPU terminal audio player with real-time visualizations, a parametric EQ and synced lyrics.",
       "tags": [
         "audio",
@@ -18293,7 +18345,7 @@
       "id": "AnalyseDeCircuit.OxideTerm",
       "name": "OxideTerm",
       "publisher": "AnalyseDeCircuit",
-      "version": "2.5.2",
+      "version": "2.5.3",
       "description": "Local-first SSH workspace for local shells and remote machines.Zero Electron, zero OpenSSL, zero telemetry, and no app subscription for core SSH workflows.",
       "tags": [
         "agent",
@@ -19195,7 +19247,7 @@
       "id": "AnEvilBurrito.wpm",
       "name": "Windows Power Monitor",
       "publisher": "AnEvilBurrito",
-      "version": "0.1.4",
+      "version": "0.1.8",
       "description": "Terminal power dashboard with battery-flow monitoring, live charts, and diagnostics.",
       "tags": [
         "battery",
@@ -19419,7 +19471,7 @@
       "id": "AnInsomniacy.Aria2Next",
       "name": "Aria2 Next",
       "publisher": "AnInsomniacy",
-      "version": "3.1.4",
+      "version": "3.1.5",
       "description": "Maintained aria2 fork with extensive bug fixes and modernized architecture",
       "tags": [],
       "category": "Others",
@@ -19680,7 +19732,7 @@
       "id": "Anomaly.OpenCode",
       "name": "OpenCode CLI",
       "publisher": "OpenCode",
-      "version": "2.4.3",
+      "version": "2.5.1",
       "description": "The open source AI coding agent for the terminal.",
       "tags": [
         "ai",
@@ -19924,7 +19976,7 @@
       "id": "Anthropic.ClaudeCode",
       "name": "Claude Code",
       "publisher": "Anthropic PBC",
-      "version": "2.1.346",
+      "version": "2.1.348",
       "description": "Unleash Claude’s raw power directly in your terminal. Search million-line codebases instantly. Turn hours-long workflows into a single command. Your tools. Your workflow. Your codebase, evolving at thought speed.",
       "tags": [
         "agent",
@@ -20055,7 +20107,7 @@
       "id": "AntimatterStudios.ext4-win-driver",
       "name": "ext4-win-driver",
       "publisher": "Antimatter Studios",
-      "version": "0.2.2",
+      "version": "0.3.1",
       "description": "Browse and auto-mount ext4 disks on Windows via WinFsp.",
       "tags": [
         "ext4",
@@ -20698,7 +20750,7 @@
       "id": "Anysphere.Cursor",
       "name": "Cursor",
       "publisher": "Anysphere",
-      "version": "3.34.8",
+      "version": "3.34.23",
       "description": "The AI Code Editor",
       "tags": [
         "ai",
@@ -21245,7 +21297,7 @@
       "id": "apernet.Hysteria",
       "name": "Hysteria",
       "publisher": "Aperture Internet Laboratory",
-      "version": "2.14.0",
+      "version": "2.14.1",
       "description": "A powerful, lightning fast and censorship resistant proxy.",
       "tags": [
         "network",
@@ -22361,7 +22413,7 @@
       "id": "Apryse.XodoPDFReader",
       "name": "Xodo PDF Reader",
       "publisher": "Apryse Software Corp.",
-      "version": "2026.4.0",
+      "version": "2026.4.1",
       "description": "Xodo PDF Reader is a fast, free, and highly-rated cross-platform PDF application for viewing, annotating, editing, and collaborating on PDF documents.",
       "tags": [],
       "category": "Productivity",
@@ -23435,9 +23487,19 @@
       "id": "argoproj.gitops-promoter",
       "name": "gitops-promoter",
       "publisher": "argoproj",
-      "version": "0.45.0",
+      "version": "0.51.0",
       "description": "GitOps Promoter CLI",
-      "tags": [],
+      "tags": [
+        "cd",
+        "continuous-delivery",
+        "deployment",
+        "environment",
+        "gitops",
+        "hacktoberfest",
+        "kubernetes",
+        "progressive-delivery",
+        "promotions"
+      ],
       "category": "Others",
       "icon": {
         "monogram": "GP",
@@ -23549,7 +23611,7 @@
       "id": "Ariazonaa.paping",
       "name": "paping",
       "publisher": "Ariazonaa",
-      "version": "0.1.0",
+      "version": "0.1.2",
       "description": "TCP port ping with TLS and HTTP timing over IPv4 and IPv6",
       "tags": [
         "cli",
@@ -24331,7 +24393,7 @@
       "id": "ART.ART",
       "name": "ART",
       "publisher": "ART",
-      "version": "1.26.11",
+      "version": "1.26.12",
       "description": "ART is a fork of RawTherapee, a powerful cross-platform raw photo processing program.",
       "tags": [
         "image-editor",
@@ -24967,7 +25029,7 @@
       "id": "arvindell.SessionGraph",
       "name": "SessionGraph",
       "publisher": "sessiongraph",
-      "version": "1.0.43",
+      "version": "1.0.44",
       "description": "Explore and visualize your local coding-agent session history.",
       "tags": [
         "coding-agents",
@@ -26164,7 +26226,7 @@
       "id": "astral-sh.ruff",
       "name": "Ruff",
       "publisher": "Astral",
-      "version": "0.17.6",
+      "version": "0.17.7",
       "description": "An extremely fast Python linter, written in Rust.",
       "tags": [
         "linter",
@@ -26206,7 +26268,7 @@
       "id": "astral-sh.uv",
       "name": "uv",
       "publisher": "Astral Software Inc.",
-      "version": "0.13.16",
+      "version": "0.13.17",
       "description": "An extremely fast Python package and project manager, written in Rust.",
       "tags": [
         "python"
@@ -26467,7 +26529,7 @@
       "id": "atani.mysh",
       "name": "mysh",
       "publisher": "atani",
-      "version": "0.11.0",
+      "version": "0.12.0",
       "description": "MySQL connection manager with SSH tunnel support.",
       "tags": [
         "cli",
@@ -26568,7 +26630,7 @@
       "id": "AtharvGogia.Circularity",
       "name": "Circularity",
       "publisher": "Atharv Gogia",
-      "version": "0.7.0",
+      "version": "0.8.0",
       "description": "A file converter that lives at your cursor.",
       "tags": [
         "audio-converter",
@@ -27076,7 +27138,7 @@
       "id": "aube.aube",
       "name": "aube",
       "publisher": "en.dev",
-      "version": "2.12.0",
+      "version": "2.12.1",
       "description": "A fast Node.js package manager",
       "tags": [],
       "category": "System Tools",
@@ -28448,7 +28510,7 @@
       "id": "AutoIDM.pdt",
       "name": "pdt",
       "publisher": "AutoIDM",
-      "version": "0.1.18",
+      "version": "0.1.19",
       "description": "Turn any script into a scheduled job in your cloud.",
       "tags": [
         "automation",
@@ -29756,7 +29818,7 @@
       "id": "Axantum.XecretsCli",
       "name": "Xecrets Cli",
       "publisher": "Axantum Software AB",
-      "version": "2.3.1872",
+      "version": "2.3.1923",
       "description": "A feature-rich AxCrypt-compatible file encryption command line toolbox.",
       "tags": [
         "axcrypt",
@@ -30624,7 +30686,7 @@
       "id": "aziontech.azion",
       "name": "Azion CLI",
       "publisher": "Azion Technologies",
-      "version": "4.28.0",
+      "version": "4.29.0",
       "description": "Azion CLI is used for managing Azion services via command-line",
       "tags": [
         "cli",
@@ -34297,15 +34359,18 @@
       "id": "BelalovBM.ClaudeCodeTrafficLight",
       "name": "Claude Code Traffic Light",
       "publisher": "BelalovBM",
-      "version": "0.9.16",
+      "version": "0.9.17",
       "description": "A tray traffic light that shows what Claude Code is doing, with notifications and answers from the phone.",
       "tags": [
+        "ai",
         "claude-code",
+        "developer-tools",
         "notifications",
         "ntfy",
+        "productivity",
         "tray"
       ],
-      "category": "Others",
+      "category": "Productivity",
       "icon": {
         "monogram": "CC",
         "background": "#2563EB",
@@ -37172,7 +37237,7 @@
       "id": "Besware.Artweaver.8.Free",
       "name": "Artweaver Free 8",
       "publisher": "Besware",
-      "version": "8.1.7.4304",
+      "version": "8.1.8.4479",
       "description": "Full-featured painting tool with a huge set of predefined realistic brushes to paint creatively or just experiment. Artweaver is suitable for beginners and advanced users.",
       "tags": [
         "art",
@@ -37193,7 +37258,7 @@
       "id": "Besware.Artweaver.8.Plus",
       "name": "Artweaver Plus 8",
       "publisher": "Besware",
-      "version": "8.1.7.4304",
+      "version": "8.1.8.4479",
       "description": "Full-featured painting tool with a huge set of predefined realistic brushes to paint creatively or just experiment. Artweaver is suitable for beginners and advanced users.",
       "tags": [
         "art",
@@ -37306,7 +37371,7 @@
       "id": "Betterleaks.Betterleaks",
       "name": "Betterleaks",
       "publisher": "Zachary Rice",
-      "version": "1.10.1",
+      "version": "2.0.3",
       "description": "Scan the world (for secrets)",
       "tags": [
         "cicd",
@@ -39488,7 +39553,7 @@
       "id": "BiniSoft.WindowsFirewallControl",
       "name": "Malwarebytes Windows Firewall Control",
       "publisher": "BiniSoft.org",
-      "version": "6.42.0.0",
+      "version": "6.43.0.0",
       "description": "Windows Firewall Control is a powerful tool which extends the functionality of Windows Firewall and provides new extra features which makes Windows Firewall better.",
       "tags": [
         "firewall"
@@ -39574,7 +39639,7 @@
       "id": "BiomeJS.Biome",
       "name": "Biome",
       "publisher": "BiomeJS",
-      "version": "2.6.10",
+      "version": "2.6.11",
       "description": "Biome is a toolchain for web projects, aimed at providing functionalities to maintain them. It offers a formatter and linter, usable via CLI and LSP.",
       "tags": [
         "css",
@@ -39913,7 +39978,7 @@
       "id": "Biscuit.Biscuit",
       "name": "Biscuit",
       "publisher": "Biscuit Project",
-      "version": "2.2.14",
+      "version": "2.2.15",
       "description": "Browser where your favorite apps won't get buried in tabs.",
       "tags": [
         "chromium",
@@ -40259,7 +40324,7 @@
       "id": "Bitpainter75.FerrumPix",
       "name": "FerrumPix",
       "publisher": "Bitpainter75",
-      "version": "0.9.99-3",
+      "version": "0.9.99-4",
       "description": "Desktop photo manager and image editor with non-destructive RAW development.",
       "tags": [
         "image-editor",
@@ -43653,7 +43718,7 @@
       "id": "Brave.Brave.Beta",
       "name": "Brave Beta",
       "publisher": "Brave Software Inc",
-      "version": "159.1.102.66",
+      "version": "159.1.102.69",
       "description": "Brave Beta is an early preview for new versions of Brave that showcases the newest advances that we're bringing to your browser.",
       "tags": [
         "browser",
@@ -43716,7 +43781,7 @@
       "id": "Brave.BraveOrigin",
       "name": "Brave Origin",
       "publisher": "Brave Software Inc",
-      "version": "159.1.101.63",
+      "version": "159.1.101.66",
       "description": "The minimal version of Brave.",
       "tags": [
         "browser",
@@ -44203,7 +44268,7 @@
       "id": "BrianGalvan.NoBloatPDF",
       "name": "No Bloat PDF",
       "publisher": "Brian Galvan",
-      "version": "1.5.1",
+      "version": "1.6.1",
       "description": "A tiny, fast, private PDF viewer. No ads, no accounts, no telemetry.",
       "tags": [
         "lightweight",
@@ -45423,7 +45488,7 @@
       "id": "brunoleocam.ZPL2PDF",
       "name": "ZPL2PDF",
       "publisher": "Bruno Campos",
-      "version": "3.1.3",
+      "version": "3.1.4",
       "description": "Convert ZPL files to PDF with Labelary API, TCP server mode, and multi-language support",
       "tags": [
         "cli",
@@ -46887,7 +46952,7 @@
       "id": "Buildkite.Agent",
       "name": "Buildkite Agent",
       "publisher": "Buildkite Pty. Ltd.",
-      "version": "4.21.0",
+      "version": "4.23.0",
       "description": "The Buildkite Agent is an open-source toolkit written in Go for securely running build jobs on any device or network",
       "tags": [
         "buildkite",
@@ -48610,7 +48675,7 @@
       "id": "ByteNess.AWSVault",
       "name": "AWS Vault",
       "publisher": "ByteNess Solutions",
-      "version": "7.19.4",
+      "version": "7.19.6",
       "description": "A vault for securely storing and accessing AWS credentials in development environments",
       "tags": [
         "aws",
@@ -50583,7 +50648,7 @@
       "id": "CarthageSoftware.Mago",
       "name": "Mago",
       "publisher": "Carthage Software",
-      "version": "1.66.2",
+      "version": "1.66.3",
       "description": "Mago is a toolchain for PHP that aims to provide a set of tools to help developers write better code.",
       "tags": [
         "ast",
@@ -50703,7 +50768,7 @@
       "id": "CastAI.Kimchi",
       "name": "Kimchi",
       "publisher": "Kimchi",
-      "version": "1.63.0",
+      "version": "1.66.0",
       "description": "A terminal coding agent powered by multi-model orchestration.",
       "tags": [
         "agent",
@@ -51573,7 +51638,7 @@
       "id": "CDESoftware.BLS-2027",
       "name": "BLS-2027",
       "publisher": "CDE Software",
-      "version": "39.04.0005",
+      "version": "39.04.0006",
       "description": "CDE Software BLS-2027 is a bowling league software management program",
       "tags": [
         "bls",
@@ -52385,7 +52450,7 @@
       "id": "cfmleditor.clif",
       "name": "clif",
       "publisher": "cfmleditor",
-      "version": "0.9.4",
+      "version": "0.9.5",
       "description": "CFML language server and command-line checks",
       "tags": [
         "cflint",
@@ -52935,7 +53000,7 @@
       "id": "charles-lindecker.bloodborne-legendary-run",
       "name": "Bloodborne Legendary Run",
       "publisher": "Charles Lindecker",
-      "version": "3.4.7",
+      "version": "3.4.8",
       "description": "A Bloodborne companion: game guide and personal hunt tracker across the canvases",
       "tags": [
         "achievements",
@@ -53143,7 +53208,7 @@
       "id": "charmbracelet.vhs",
       "name": "vhs",
       "publisher": "charmbracelet",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "description": "A tool for recording terminal GIFs",
       "tags": [],
       "category": "Others",
@@ -54087,7 +54152,7 @@
       "id": "Chill-Astro.Lamina",
       "name": "Lamina",
       "publisher": "Chill-Astro Software",
-      "version": "11.28000.20.0",
+      "version": "11.28000.21.0",
       "description": "Math on a Sheet of Glass, Extended with User-Made Scripties. A WinUI 3 Calculator for Windows 11!",
       "tags": [
         "calculator",
@@ -55289,7 +55354,7 @@
       "id": "ChronoProject.ChronoProject",
       "name": "Chrono Project",
       "publisher": "Jean Machado",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "description": "Local-first project and schedule planning for Windows.",
       "tags": [
         "gantt",
@@ -55866,7 +55931,7 @@
       "id": "CirclebackAI.Circleback",
       "name": "Circleback",
       "publisher": "Circleback AI, Inc.",
-      "version": "3.0.39",
+      "version": "3.0.42",
       "description": "AI-powered meeting notes, action items, automations, and search.",
       "tags": [],
       "category": "Productivity",
@@ -57272,7 +57337,7 @@
       "id": "CleverCat.CleverCoder",
       "name": "CleverCoder",
       "publisher": "CleverCat SpA",
-      "version": "1.7.2066",
+      "version": "1.7.2085",
       "description": "A project manager where several AI agents work at once without stepping on each other.",
       "tags": [
         "ai",
@@ -57996,7 +58061,7 @@
       "id": "Cloudflare.cloudflared",
       "name": "cloudflared",
       "publisher": "cloudflare",
-      "version": "2026.12.0",
+      "version": "2026.12.1",
       "description": "Cloudflare Tunnel provides you with a secure way to connect your resources to Cloudflare without a publicly routable IP address.",
       "tags": [
         "argo-tunnel",
@@ -58997,7 +59062,7 @@
       "id": "code-yeongyu.OmO",
       "name": "OmO",
       "publisher": "code-yeongyu",
-      "version": "5.1.132",
+      "version": "5.1.135",
       "description": "AI coding assistant with read, bash, edit and write tools.",
       "tags": [
         "agent",
@@ -59022,7 +59087,7 @@
       "id": "code-yeongyu.OmO.Baseline",
       "name": "OmO (Baseline)",
       "publisher": "code-yeongyu",
-      "version": "5.1.132",
+      "version": "5.1.139",
       "description": "AI coding assistant with read, bash, edit and write tools.",
       "tags": [
         "agent",
@@ -59871,7 +59936,7 @@
       "id": "Coderise.OKF4net",
       "name": "OKF4net",
       "publisher": "Coderise",
-      "version": "0.8.0",
+      "version": "0.8.1",
       "description": "Zero-dependency .NET implementation of the Open Knowledge Format (OKF) v0.2 -- parse, validate, index, and graph OKF knowledge bundles.",
       "tags": [
         "frontmatter",
@@ -60493,7 +60558,7 @@
       "id": "CognitionAI.DevinDesktop",
       "name": "Devin",
       "publisher": "Codeium",
-      "version": "3.17.19",
+      "version": "3.17.20",
       "description": "Manage fleets of local and cloud agents from one surface. Plan, delegate, review, and ship without leaving your editor.",
       "tags": [
         "agent",
@@ -60562,7 +60627,7 @@
       "id": "Cojudge.Cojudge",
       "name": "Cojudge",
       "publisher": "Cojudge",
-      "version": "0.12.1",
+      "version": "0.14.0",
       "description": "Offline-first code judge",
       "tags": [
         "cpp",
@@ -61492,6 +61557,28 @@
       "icon": {
         "monogram": "WA",
         "background": "#4338CA",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "CommerceKit.CLI",
+      "name": "CommerceKit CLI",
+      "publisher": "CommerceKit",
+      "version": "0.1.0-preview.3",
+      "description": "SAP Commerce developer tools for terminals and CI",
+      "tags": [
+        "cli",
+        "developer-tools",
+        "flexible-search",
+        "impex",
+        "sap-commerce",
+        "sap-commerce-cloud",
+        "validation"
+      ],
+      "category": "Development",
+      "icon": {
+        "monogram": "CC",
+        "background": "#7C3AED",
         "foreground": "#FFFFFF"
       }
     },
@@ -62580,7 +62667,7 @@
       "id": "Cookieboty.Nomi",
       "name": "Nomi",
       "publisher": "Cookieboty",
-      "version": "2.6.3",
+      "version": "2.6.4",
       "description": "A desktop AI companion that connects any model, does the work itself, and delegates specialist jobs to coding agents.",
       "tags": [
         "agent",
@@ -66727,7 +66814,7 @@
       "id": "CueLang.Cue",
       "name": "Cue",
       "publisher": "Cue",
-      "version": "0.18.0",
+      "version": "0.18.1",
       "description": "CUE is an open source data constraint language which aims to simplify tasks involving defining and using data.",
       "tags": [
         "configuration",
@@ -67120,7 +67207,7 @@
       "id": "Cwdio.CwdioFileManager",
       "name": "Cwdio File Manager",
       "publisher": "Cwdio",
-      "version": "0.1.9",
+      "version": "0.1.10",
       "description": "Dual-pane file manager with a built-in terminal that follows the folder you're in.",
       "tags": [
         "developer-tools",
@@ -67626,7 +67713,7 @@
       "id": "CycloneDX.cdxgen",
       "name": "CycloneDX Generator (cdxgen)",
       "publisher": "OWASP Foundation",
-      "version": "13.10.0",
+      "version": "13.10.1",
       "description": "A polyglot tool and a library for generating various Bill of Materials in CycloneDX specification.",
       "tags": [
         "bom",
@@ -67743,7 +67830,7 @@
       "id": "CylCastillo.AgentConsole",
       "name": "Agent Console",
       "publisher": "Carlos Castillo",
-      "version": "0.102.0",
+      "version": "0.103.0",
       "description": "Minimalist AI-native console for directing coding agents inside a repository.",
       "tags": [
         "agent",
@@ -68855,7 +68942,7 @@
       "id": "dandavison.delta",
       "name": "delta",
       "publisher": "Dan Davison",
-      "version": "0.23.0",
+      "version": "0.24.0",
       "description": "A syntax-highlighting pager for git, diff, and grep output",
       "tags": [
         "delta",
@@ -69161,7 +69248,7 @@
       "id": "danielmiessler.Fabric",
       "name": "Fabric",
       "publisher": "danielmiessler",
-      "version": "1.4.599",
+      "version": "1.4.608",
       "description": "Fabric is an open-source framework for augmenting humans using AI.",
       "tags": [
         "ai",
@@ -70028,7 +70115,7 @@
       "id": "Dashlane.CLI",
       "name": "Dashlane CLI",
       "publisher": "Dashlane, Inc.",
-      "version": "6.2642.0",
+      "version": "6.2649.1",
       "description": "Command line interface for Dashlane. Access your secrets in your terminal, servers and CI/CD.",
       "tags": [
         "cli",
@@ -71076,7 +71163,7 @@
       "id": "DavidOndrej.Cloudroom",
       "name": "Cloudroom",
       "publisher": "David Ondrej",
-      "version": "205.0.0",
+      "version": "206.0.0",
       "description": "Run any coding agent harness in the cloud.",
       "tags": [
         "agent",
@@ -72992,7 +73079,7 @@
       "id": "degoya.rCommander",
       "name": "rCommander",
       "publisher": "DEGOYA.digital",
-      "version": "0.42.0",
+      "version": "0.43.0",
       "description": "Two-panel file manager with terminals, SSH and SFTP",
       "tags": [
         "file-manager",
@@ -73553,7 +73640,7 @@
       "id": "Deminimis.MinimalFirewall",
       "name": "Minimal Firewall",
       "publisher": "Deminimis",
-      "version": "2.9.3",
+      "version": "2.9.5",
       "description": "A lightweight, portable Windows firewall frontend that alerts users and allows quick blocking of outbound connections without kernel modifications or disabling Core Isolation.",
       "tags": [
         "firewall",
@@ -75206,7 +75293,7 @@
       "id": "Devolutions.Agent",
       "name": "Devolutions Agent",
       "publisher": "Devolutions inc.",
-      "version": "2026.3.3.0",
+      "version": "2027.1.0.0",
       "description": "A companion agent for managing and securing remote connections.",
       "tags": [
         "agent",
@@ -75295,7 +75382,7 @@
       "id": "Devolutions.Launcher",
       "name": "Launcher",
       "publisher": "Devolutions inc.",
-      "version": "2027.1.5.0",
+      "version": "2027.1.7.0",
       "description": "Remote Connection Launching Tool for Devolutions Server & Devolutions Hub Business!",
       "tags": [
         "devolutions",
@@ -75370,7 +75457,7 @@
       "id": "Devolutions.RemoteDesktopManager",
       "name": "Remote Desktop Manager",
       "publisher": "Devolutions inc.",
-      "version": "2026.3.19.0",
+      "version": "2027.1.7.0",
       "description": "Remote Connections & Passwords. Everywhere!",
       "tags": [
         "ard",
@@ -76714,7 +76801,7 @@
       "id": "DigitalScholar.Zotero",
       "name": "Zotero",
       "publisher": "Corporation for Digital Scholarship",
-      "version": "10.0.10",
+      "version": "10.0.11",
       "description": "Your personal research assistant",
       "tags": [
         "academics",
@@ -77687,7 +77774,7 @@
       "id": "Discord.Discord.Canary",
       "name": "Discord Canary",
       "publisher": "Discord Inc.",
-      "version": "1.0.1434",
+      "version": "1.0.1436",
       "description": "Your Place to Talk and Hang Out",
       "tags": [
         "chat",
@@ -77710,7 +77797,7 @@
       "id": "Discord.Discord.Canary.arm64",
       "name": "Discord Canary (arm64)",
       "publisher": "Discord Inc.",
-      "version": "1.0.773",
+      "version": "1.0.775",
       "description": "Your Place to Talk and Hang Out",
       "tags": [
         "chat",
@@ -77984,7 +78071,7 @@
       "id": "DiscWright.DiscWright",
       "name": "DiscWright",
       "publisher": "DiscWright",
-      "version": "2.1.0",
+      "version": "2.2.0",
       "description": "Turn a GOG offline installer into a real game disc: the game's own icon and name in This PC, a menu when it goes in, sets of discs for big games, and every disc read back after burning.",
       "tags": [
         "autorun",
@@ -79063,7 +79150,7 @@
       "id": "DIYgod.Pinky",
       "name": "Pinky",
       "publisher": "DIYgod",
-      "version": "2026.1217.1",
+      "version": "2026.1217.3",
       "description": "Let any AI agent use your iPhone or Android phone from your computer, with you in the loop.",
       "tags": [
         "ai",
@@ -80151,7 +80238,7 @@
       "id": "Dockering.Dockering",
       "name": "Dockering",
       "publisher": "Pavel Purma",
-      "version": "0.4.0",
+      "version": "0.5.1",
       "description": "Fast, native desktop client for Docker, Docker in WSL, and WSL containers.",
       "tags": [
         "containers",
@@ -82555,7 +82642,7 @@
       "id": "dspv.CaprockDesktop",
       "name": "Caprock",
       "publisher": "caprock",
-      "version": "0.236.0",
+      "version": "0.237.0",
       "description": "Desktop app that runs and tracks every Claude Code, Codex, OpenCode and Gemini CLI session on your machine.",
       "tags": [
         "agent",
@@ -83428,7 +83515,7 @@
       "id": "Duplicati.Duplicati.Canary",
       "name": "Duplicati 2",
       "publisher": "Duplicati Team",
-      "version": "2.4.1.104",
+      "version": "2.4.2.100",
       "description": "Duplicati is a free, open source, backup client that securely stores encrypted, incremental, compressed backups on cloud storage services and remote file servers.",
       "tags": [
         "backup",
@@ -88767,7 +88854,7 @@
       "id": "ElectronicArts.EADesktop",
       "name": "EA app",
       "publisher": "Electronic Arts",
-      "version": "13.841.1.6356",
+      "version": "13.847.2.6362",
       "description": "Play great PC games and connect with your friends, all in one place.",
       "tags": [
         "ea",
@@ -89739,6 +89826,7 @@
         "englishbible",
         "holy-bible",
         "holybible",
+        "religion",
         "scripture",
         "tamil-bible",
         "tamilbible",
@@ -90959,7 +91047,7 @@
       "id": "Enreach.Contact",
       "name": "Enreach Contact Desktop",
       "publisher": "Enreach Holding B.V.",
-      "version": "1.40.6.0",
+      "version": "1.41.4.0",
       "description": "Enreach Contact Desktop is a unified communications application providing cloud telephony, presence management, call control, and CRM integration features.",
       "tags": [],
       "category": "Cloud & Storage",
@@ -91568,7 +91656,7 @@
       "id": "EpicGames.Lore",
       "name": "Lore",
       "publisher": "Epic Games",
-      "version": "0.15.0",
+      "version": "0.16.0",
       "description": "Next-Generation Open Source Version Control",
       "tags": [
         "vcs"
@@ -92586,6 +92674,28 @@
       }
     },
     {
+      "id": "erkemoz.PDFToolkit",
+      "name": "Erkemoz - PDF Toolkit",
+      "publisher": "erkemoz",
+      "version": "1.0.0",
+      "description": "Free offline app to merge, split, compress, protect and convert PDF files.",
+      "tags": [
+        "pdf",
+        "pdf-compress",
+        "pdf-converter",
+        "pdf-merge",
+        "pdf-split",
+        "pdf-to-excel",
+        "pdf-to-word"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "EP",
+        "background": "#047857",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "Erkinbek.BigText",
       "name": "BigText",
       "publisher": "Erkin Pardayev",
@@ -92633,7 +92743,7 @@
       "id": "errata-ai.Vale",
       "name": "Vale",
       "publisher": "errata.ai",
-      "version": "3.31.0",
+      "version": "3.32.0",
       "description": "A syntax-aware linter for prose built with speed and extensibility in mind.",
       "tags": [
         "linter",
@@ -95892,7 +96002,7 @@
       "id": "FabrizioBalliano.DriveCraft",
       "name": "DriveCraft",
       "publisher": "Fabrizio Balliano",
-      "version": "0.23.0",
+      "version": "0.25.0",
       "description": "Light, private, open source replacement for the apps of OneDrive, Dropbox, Box, and more.",
       "tags": [
         "box",
@@ -97041,7 +97151,7 @@
       "id": "fasterinnerlooper.mdterm",
       "name": "mdterm",
       "publisher": "fasterinnerlooper",
-      "version": "1.4.0",
+      "version": "1.6.0",
       "description": "A terminal renderer for markdown files",
       "tags": [],
       "category": "Others",
@@ -98187,7 +98297,7 @@
       "id": "FernandoErazo.TrafficBar",
       "name": "TrafficBar",
       "publisher": "Fernando Erazo",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "description": "Floating bar that shows and controls what happens with your Internet connection.",
       "tags": [
         "bandwidth",
@@ -98375,7 +98485,7 @@
       "id": "Fettle.InstallDiff",
       "name": "Install diff",
       "publisher": "Fettle",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "What an app's installer did to your Windows PC, in plain words. Only reads.",
       "tags": [
         "cli",
@@ -99822,7 +99932,7 @@
       "id": "FissionAI.OpenSpec",
       "name": "OpenSpec",
       "publisher": "Fission-AI",
-      "version": "2.2.0",
+      "version": "2.4.1",
       "description": "Spec-driven development for AI coding assistants.",
       "tags": [
         "ai",
@@ -99869,7 +99979,7 @@
       "id": "fjrevoredo.MiniDiarium",
       "name": "Fenmark",
       "publisher": "fjrevoredo",
-      "version": "0.9.0",
+      "version": "0.10.0",
       "description": "Encrypted, local-first journaling app",
       "tags": [
         "diary",
@@ -101251,7 +101361,7 @@
       "id": "Flockbay.Flockbay",
       "name": "Flockbay",
       "publisher": "Flockbay",
-      "version": "3.7.17",
+      "version": "3.7.18",
       "description": "Free AI game maker built on Godot.",
       "tags": [
         "ai",
@@ -101564,7 +101674,7 @@
       "id": "Flowscripter.example-cli",
       "name": "Example CLI",
       "publisher": "Flowscripter",
-      "version": "3.4.1",
+      "version": "3.4.2",
       "description": "Simple example CLI using dynamic-cli-framework",
       "tags": [
         "bun",
@@ -101636,7 +101746,7 @@
       "id": "Flowscripter.template-bun-executable",
       "name": "Template Bun Executable",
       "publisher": "Flowscripter",
-      "version": "1.3.51",
+      "version": "1.3.52",
       "description": "Project template for a cross-platform Bun executable with ffi native library and Bun library dependencies",
       "tags": [
         "bun",
@@ -101829,7 +101939,7 @@
       "id": "Fluxzero.FluxzeroCLI",
       "name": "Fluxzero CLI",
       "publisher": "Fluxzero",
-      "version": "1.21.37",
+      "version": "1.21.38",
       "description": "Develop, test, and manage Fluxzero applications from the command line.",
       "tags": [
         "cli",
@@ -101899,7 +102009,7 @@
       "id": "Fly-io.flyctl",
       "name": "flyctl",
       "publisher": "Fly.io",
-      "version": "0.5.34",
+      "version": "0.5.36",
       "description": "Command line tools for fly.io services",
       "tags": [
         "cli",
@@ -101972,7 +102082,7 @@
       "id": "flyflippy.dotcheck",
       "name": "dotcheck",
       "publisher": "flyflippy",
-      "version": "1.3.2",
+      "version": "1.3.3",
       "description": "Bounded .NET build/test diagnostics and TRX report inspection.",
       "tags": [
         "cli",
@@ -104114,7 +104224,7 @@
       "id": "freenginx.nginx",
       "name": "nginx",
       "publisher": "freenginx",
-      "version": "1.31.6",
+      "version": "1.31.7",
       "description": "freenginx is an effort to preserve free and open development of nginx [engine x], an HTTP and reverse proxy server, a mail proxy server, and a generic TCP/UDP proxy server, originally written by Igor Sysoev.",
       "tags": [],
       "category": "Development",
@@ -105980,7 +106090,7 @@
       "id": "GallitoMZ.CapsNotify",
       "name": "Caps Notify",
       "publisher": "GallitoMZ",
-      "version": "0.1.5",
+      "version": "0.1.8",
       "description": "Lightweight native lock key indicator for Windows",
       "tags": [
         "caps-lock",
@@ -106027,7 +106137,7 @@
       "id": "GAM-Team.gam",
       "name": "gam",
       "publisher": "GAM Team - google-apps-manager@googlegroups.com",
-      "version": "7.55.00",
+      "version": "7.56.04",
       "description": "command line management for Google Workspace",
       "tags": [
         "gam",
@@ -106055,7 +106165,7 @@
       "id": "GAM-Team.gam.Portable",
       "name": "gam.portable",
       "publisher": "GAM Team - google-apps-manager@googlegroups.com",
-      "version": "7.56.03",
+      "version": "7.56.04",
       "description": "command line management for Google Workspace",
       "tags": [
         "gam",
@@ -108488,7 +108598,7 @@
       "id": "gg.ai.ggcode-cli",
       "name": "ggcode",
       "publisher": "GG AI Studio",
-      "version": "1.3.304",
+      "version": "1.3.310",
       "description": "AI coding agent for the terminal.",
       "tags": [
         "ai",
@@ -109862,7 +109972,7 @@
       "id": "GitHub.cli",
       "name": "GitHub CLI",
       "publisher": "GitHub, Inc.",
-      "version": "2.106.1",
+      "version": "2.108.0",
       "description": "Take GitHub to the command line",
       "tags": [
         "cli",
@@ -109954,7 +110064,7 @@
       "id": "GitHub.CopilotApp",
       "name": "GitHub Copilot",
       "publisher": "GitHub Inc.",
-      "version": "1.6.2",
+      "version": "1.8.0",
       "description": "The GitHub Copilot app is a desktop application for agent-driven development that brings parallel workstreams, GitHub integration, and PR lifecycle management into one place.",
       "tags": [],
       "category": "Development",
@@ -110292,7 +110402,7 @@
       "id": "GitTools.GitVersion",
       "name": "GitTools GitVersion",
       "publisher": "GitTools",
-      "version": "7.0.1",
+      "version": "7.0.2",
       "description": "Versioning when using Git, solved.",
       "tags": [
         "git",
@@ -110418,7 +110528,7 @@
       "id": "GiulioSorrentino.IlFortunedinumerone",
       "name": "IlFortunedinumerone",
       "publisher": "Giulio Sorrentino",
-      "version": "2.4.0.8",
+      "version": "2.4.0.9",
       "description": "Una revisitazione del fortune per avere i cookie italiani",
       "tags": [
         "fortune"
@@ -110467,7 +110577,7 @@
       "id": "GiulioSorrentino.numeronesfortuneinavalonia",
       "name": "numerone's fortune in avalonia",
       "publisher": "Giulio Sorrentino",
-      "version": "3.3.0.9",
+      "version": "3.3.0.10",
       "description": "A fortune teller in avalonia, in dialect material of Google",
       "tags": [
         "fortune"
@@ -110497,7 +110607,7 @@
       "id": "GiulioSorrentino.wheelofnumfortune.avalonia",
       "name": "wheelofnumfortune.avalonia",
       "publisher": "Giulio Sorrentino",
-      "version": "1.2.1.7",
+      "version": "1.2.1.8",
       "description": "A simple program for guessing cookie discovering only one letter for time. It is not automated. It's in avalonia using the Material dialect of google.",
       "tags": [
         "enigmatic"
@@ -111509,8 +111619,10 @@
       "description": "Read and search Holy Bible in your terminal.",
       "tags": [
         "bible",
+        "christianity",
         "cli",
         "command-line",
+        "religion",
         "scripture",
         "search"
       ],
@@ -112432,7 +112544,7 @@
       "id": "GoACME.lego",
       "name": "lego",
       "publisher": "Sebastian Erhart",
-      "version": "5.10.0",
+      "version": "5.10.3",
       "description": "Let's Encrypt/ACME client and library written in Go",
       "tags": [
         "acme",
@@ -112564,7 +112676,7 @@
       "id": "GodotEngine.GodotEngine.Mono",
       "name": "Godot Engine (Mono)",
       "publisher": "Godot Engine",
-      "version": "4.7.2",
+      "version": "4.8",
       "description": "The Mono version of the Godot Engine",
       "tags": [
         "game-development",
@@ -112653,7 +112765,7 @@
       "id": "GoHarbor.Harbor",
       "name": "Harbor CLI",
       "publisher": "Harbor",
-      "version": "0.0.28",
+      "version": "0.0.29",
       "description": "\\[Sandbox\\] Official Harbor CLI",
       "tags": [],
       "category": "Others",
@@ -113002,7 +113114,7 @@
       "id": "Google.AndroidCLI",
       "name": "Android CLI",
       "publisher": "Google LLC",
-      "version": "1.1.17123800",
+      "version": "1.1.17205650",
       "description": "Android Developer command-line tools",
       "tags": [
         "agent",
@@ -113304,7 +113416,7 @@
       "id": "Google.Chrome.Canary",
       "name": "Google Chrome Canary",
       "publisher": "Google LLC",
-      "version": "162.0.8220.0",
+      "version": "162.0.8221.0",
       "description": "Nightly build for developers",
       "tags": [
         "browser",
@@ -113658,7 +113770,7 @@
       "id": "Google.GoogleDrive",
       "name": "Google Drive",
       "publisher": "Google LLC",
-      "version": "134.0.1.0",
+      "version": "135.0.1.0",
       "description": "Safely store your files and access them from any device.",
       "tags": [
         "backup",
@@ -115434,7 +115546,7 @@
       "id": "Grammarly.Grammarly",
       "name": "Grammarly for Windows",
       "publisher": "Grammarly",
-      "version": "1.2.323.2022",
+      "version": "1.2.324.2023",
       "description": "Compose bold, clear, mistake-free writing with Grammarly’s new AI-powered desktop Windows app.",
       "tags": [
         "english",
@@ -118247,7 +118359,7 @@
       "id": "HakanSeven.OpenCADStudio",
       "name": "Open CAD Studio",
       "publisher": "Hakan Seven",
-      "version": "26.49.0",
+      "version": "26.51.0",
       "description": "A CAD application built with Rust — 2D/3D drawing, DWG/DXF support, and GPU-accelerated rendering.",
       "tags": [
         "cad",
@@ -119391,7 +119503,7 @@
       "id": "HarumiWeb.Xlflow",
       "name": "xlflow",
       "publisher": "HarumiWeb",
-      "version": "0.39.1",
+      "version": "0.40.1",
       "description": "Excel VBA development framework for CLI-first humans and AI agents.",
       "tags": [
         "automation",
@@ -120036,7 +120148,7 @@
       "id": "HaystackSoftware.Arq",
       "name": "Arq",
       "publisher": "Haystack Software LLC",
-      "version": "7.53.0.0",
+      "version": "7.54.0.0",
       "description": "A backup software for your Mac or Windows PC.",
       "tags": [
         "backup"
@@ -122076,7 +122188,7 @@
       "id": "hex-dump.PeriHub",
       "name": "PeriHub",
       "publisher": "hex-dump",
-      "version": "0.14.0",
+      "version": "0.14.1",
       "description": "One app for gaming mice and keyboards across brands, instead of G HUB, SteelSeries GG, iCUE and Razer Synapse",
       "tags": [
         "corsair",
@@ -124048,7 +124160,7 @@
       "id": "Holepunch.Keet",
       "name": "Keet",
       "publisher": "Holepunch",
-      "version": "4.28.0.0",
+      "version": "4.28.1.0",
       "description": "Peer-to-peer chat application with end-to-end encryption for private messaging, calls, and file sharing.",
       "tags": [
         "chat",
@@ -124238,7 +124350,7 @@
       "id": "HomeOps.wmux",
       "name": "wmux",
       "publisher": "HomeOps",
-      "version": "0.20.0",
+      "version": "1.0.0",
       "description": "Terminal session persistence for Windows",
       "tags": [
         "conpty",
@@ -124343,7 +124455,7 @@
       "id": "HongMinhee.Hongdown",
       "name": "Hongdown",
       "publisher": "Hong Minhee",
-      "version": "0.5.3",
+      "version": "0.5.4",
       "description": "A Markdown formatter that enforces Hong Minhee's Markdown style conventions",
       "tags": [
         "commonmark",
@@ -125966,7 +126078,7 @@
       "id": "Huerte.GitGo",
       "name": "GitGo",
       "publisher": "Huerte",
-      "version": "1.11.0",
+      "version": "1.12.0",
       "description": "GitGo CLI - Your Fast Git Companion. Simplifies git push, link, stash, and user management.",
       "tags": [
         "cli",
@@ -130006,7 +130118,7 @@
       "id": "IgorAlexandrov.Tabletist",
       "name": "Tabletist",
       "publisher": "Igor Alexandrov",
-      "version": "0.10.0",
+      "version": "0.11.0",
       "description": "A fast, native database client for PostgreSQL, MySQL, MariaDB, SQLite and BigQuery.",
       "tags": [
         "bigquery",
@@ -130543,7 +130655,7 @@
       "id": "ImageMagick.ImageMagick",
       "name": "ImageMagick Q16-HDRI",
       "publisher": "ImageMagick Studio LLC",
-      "version": "7.1.2.37",
+      "version": "7.1.2.38",
       "description": "A free, open-source software suite for editing and manipulating digital images",
       "tags": [
         "image"
@@ -130559,7 +130671,7 @@
       "id": "ImageMagick.ImageMagick.Q16",
       "name": "ImageMagick Q16",
       "publisher": "ImageMagick Studio LLC",
-      "version": "7.1.2.37",
+      "version": "7.1.2.38",
       "description": "A free, open-source software suite for editing and manipulating digital images",
       "tags": [
         "image"
@@ -130575,7 +130687,7 @@
       "id": "ImageMagick.ImageMagick.Q8",
       "name": "ImageMagick Q8",
       "publisher": "ImageMagick Studio LLC",
-      "version": "7.1.2.37",
+      "version": "7.1.2.38",
       "description": "A free, open-source software suite for editing and manipulating digital images",
       "tags": [
         "image"
@@ -130981,7 +131093,7 @@
       "id": "ImputNet.Helium",
       "name": "Helium",
       "publisher": "The Helium Authors",
-      "version": "0.23.1.1",
+      "version": "0.23.3.1",
       "description": "Private, fast, and honest web browser.",
       "tags": [
         "chromium",
@@ -131358,7 +131470,7 @@
       "id": "Infiniact.IATerm",
       "name": "IATerm",
       "publisher": "INFINIACT CO., LIMITED",
-      "version": "1.2.17",
+      "version": "1.2.19",
       "description": "Next-gen AI-powered remote terminal with multi-workspace, SSH connections and intelligent command execution",
       "tags": [
         "ai",
@@ -135872,7 +135984,7 @@
       "id": "IvanIsCoding.celq",
       "name": "celq",
       "publisher": "IvanIsCoding",
-      "version": "0.8.0",
+      "version": "0.9.0",
       "description": "A CEL command-line query tool for JSON data",
       "tags": [
         "cel",
@@ -140118,7 +140230,7 @@
       "id": "jdx.mise",
       "name": "mise-en-place",
       "publisher": "jdx",
-      "version": "2026.12.6",
+      "version": "2026.12.10",
       "description": "Your dev env, already prepped.",
       "tags": [
         "cli",
@@ -140815,7 +140927,7 @@
       "id": "JesseDuffield.lazygit",
       "name": "lazygit",
       "publisher": "Jesse Duffield",
-      "version": "0.67.0",
+      "version": "0.68.0",
       "description": "Simple terminal UI for git commands.",
       "tags": [
         "cli",
@@ -145010,7 +145122,7 @@
       "id": "jozuern.Tunero",
       "name": "Tunero",
       "publisher": "Joshua Zürn",
-      "version": "1.6.0",
+      "version": "1.7.0",
       "description": "PC optimizer for Windows 11, gaming first, with usage profiles. It explains every check and change with sources, backs up what it changes and can undo it.",
       "tags": [
         "cleanup",
@@ -147896,7 +148008,7 @@
       "id": "Kangentic.Kangentic",
       "name": "Kangentic",
       "publisher": "Kangentic",
-      "version": "0.55.0",
+      "version": "0.73.0",
       "description": "Kanban board for running AI coding agents",
       "tags": [
         "ai",
@@ -148613,7 +148725,7 @@
       "id": "kawayiYokami.P-ai",
       "name": "P-ai",
       "publisher": "yokami",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "description": "A ready-to-use self-growing desktop AI assistant for long-running tasks, memory, agents, tool reviews, MCP, and high-concurrency workspace automation.",
       "tags": [
         "agent",
@@ -151811,7 +151923,7 @@
       "id": "kevinboss.haus",
       "name": "haus",
       "publisher": "Kevin Boss",
-      "version": "0.13.0",
+      "version": "0.14.0",
       "description": "Command-line interface for Home Assistant.",
       "tags": [
         "automation",
@@ -152400,7 +152512,7 @@
       "id": "KhronosGroup.VulkanRT",
       "name": "Vulkan Runtime",
       "publisher": "LunarG Inc.",
-      "version": "1.4.363.0",
+      "version": "1.4.370.0",
       "description": "The Vulkan Runtime provides runtime dependencies for Vulkan based applications",
       "tags": [],
       "category": "Others",
@@ -155965,7 +156077,7 @@
       "id": "Kubernetes.kubectl",
       "name": "Kubernetes CLI",
       "publisher": "The Kubernetes Authors",
-      "version": "1.37.4",
+      "version": "1.38.0",
       "description": "A command line tool for communicating with a Kubernetes cluster's control plane, using the Kubernetes API",
       "tags": [
         "cluster",
@@ -157114,8 +157226,10 @@
       "tags": [
         "bible",
         "book-of-mormon",
+        "christianity",
         "lds",
         "reader",
+        "religion",
         "scripture",
         "study"
       ],
@@ -160435,7 +160549,7 @@
       "id": "Lexora.LexoraBuddy",
       "name": "Lexora Buddy",
       "publisher": "Lexora",
-      "version": "0.26.0",
+      "version": "0.26.1",
       "description": "Desktop AI agent with plugins, an embedded browser, workspace files, and local model support.",
       "tags": [
         "agent",
@@ -162141,7 +162255,7 @@
       "id": "LingCore.WinShun",
       "name": "WinShun",
       "publisher": "LingCore",
-      "version": "0.96.0",
+      "version": "0.97.0",
       "description": "Windows search launcher with pinyin file search, document full-text search, clipboard history and an MCP server.",
       "tags": [
         "clipboard-history",
@@ -163197,7 +163311,7 @@
       "id": "Livebook.Livebook",
       "name": "Livebook",
       "publisher": "Livebook",
-      "version": "0.19.12",
+      "version": "0.19.13",
       "description": "Automate code & data workflows with interactive Elixir notebooks",
       "tags": [
         "charts",
@@ -163707,7 +163821,7 @@
       "id": "LocalSend.LocalSend.CLI",
       "name": "LocalSend CLI",
       "publisher": "Tien Do Nam",
-      "version": "1.19.0",
+      "version": "1.19.1",
       "description": "Share files to nearby devices. Free, open source, cross-platform. An open source cross-platform alternative to AirDrop. (CLI)",
       "tags": [
         "cross-platform",
@@ -166791,7 +166905,7 @@
       "id": "LudoTechnologies.Hiroba",
       "name": "Hiroba",
       "publisher": "Ludo Technologies",
-      "version": "0.7.0",
+      "version": "0.7.1",
       "description": "Always-on presence app for remote teams",
       "tags": [
         "desktop-app",
@@ -167820,7 +167934,7 @@
       "id": "Lynricsy.OneSSH",
       "name": "OneSSH",
       "publisher": "Lynricsy",
-      "version": "0.2.0",
+      "version": "0.2.2",
       "description": "Centralized SSH gateway for AI agents with MCP access, credential custody, fine-grained authorization, and full auditing.",
       "tags": [
         "agent",
@@ -167923,7 +168037,7 @@
       "id": "M-FilesCorporation.M-FilesOnline",
       "name": "M-Files Online",
       "publisher": "M-Files Corporation",
-      "version": "26.11.16675.2",
+      "version": "26.12.18044.9",
       "description": "M-Files offers an innovative metadata-driven document management platform.",
       "tags": [],
       "category": "Others",
@@ -167999,7 +168113,7 @@
       "id": "M-Igashi.mp3rgain",
       "name": "mp3rgain",
       "publisher": "M-Igashi",
-      "version": "3.18.0",
+      "version": "3.20.0",
       "description": "Lossless MP3/AAC volume adjustment - a modern mp3gain / aacgain replacement written in Rust",
       "tags": [
         "audio",
@@ -168629,7 +168743,7 @@
       "id": "maddada.Ghostex",
       "name": "Ghostex",
       "publisher": "Ghostex",
-      "version": "13.4.0",
+      "version": "13.5.0",
       "description": "Native agent CLIs manager with Ghostty terminals, an embedded browser, and an IDE.",
       "tags": [
         "agent",
@@ -169144,7 +169258,7 @@
       "id": "MAIDEPOT.thread0",
       "name": "thread0",
       "publisher": "MAI DEPOT, Inc",
-      "version": "0.1.412",
+      "version": "0.1.416",
       "description": "Desktop Agent OS for Claude and GPT. Run sessions side by side on your own subscriptions, hand off between accounts, approve from your phone.",
       "tags": [
         "agent",
@@ -170704,7 +170818,7 @@
       "id": "Marchen-orz.Sshairy",
       "name": "Sshairy",
       "publisher": "Sshairy",
-      "version": "0.4.3",
+      "version": "0.4.4",
       "description": "A lightweight native SSH client with terminals, SFTP, tunnels and an AI assistant.",
       "tags": [
         "ai",
@@ -171905,7 +172019,7 @@
       "id": "MartinStorsjo.LLVM-MinGW.MSVCRT",
       "name": "LLVM MinGW (MSVCRT runtime)",
       "publisher": "Martin Storsjö",
-      "version": "23.1.7-20261202",
+      "version": "23.1.8-20261215",
       "description": "An LLVM/Clang/LLD based mingw-w64 toolchain, with MSVCRT runtime library",
       "tags": [
         "binutils",
@@ -172097,7 +172211,7 @@
       "id": "martsg666.qbPortWeaver",
       "name": "qbPortWeaver",
       "publisher": "martsg666",
-      "version": "2.7.1",
+      "version": "2.7.2",
       "description": "Syncs the listening port of qBittorrent, Transmission, Deluge, or Nicotine+ with the VPN-assigned port, and imports media files into Plex-compatible library folders",
       "tags": [
         "auto-recovery",
@@ -172452,7 +172566,7 @@
       "id": "matchmycolor.ColibriBeta",
       "name": "Colibri Beta",
       "publisher": "matchmycolor",
-      "version": "26.3.1.8",
+      "version": "26.3.1.12",
       "description": "Colibri color management systems help brand owners, brand management companies, designers, and material manufacturers and suppliers to specify, manage, produce and communicate color.",
       "tags": [],
       "category": "Others",
@@ -172669,7 +172783,7 @@
       "id": "MatrixAxon.Axon",
       "name": "Axon",
       "publisher": "matrixaxon",
-      "version": "0.3.8",
+      "version": "0.3.9",
       "description": "Axon Matrix client",
       "tags": [
         "chat",
@@ -172687,7 +172801,7 @@
       "id": "MatrixAxon.AxonServer",
       "name": "Axon Server",
       "publisher": "matrixaxon",
-      "version": "0.3.8",
+      "version": "0.3.9",
       "description": "Self-hosted Matrix client server (Axon)",
       "tags": [
         "chat",
@@ -172876,7 +172990,7 @@
       "id": "Mattermost.MattermostDesktop",
       "name": "Mattermost",
       "publisher": "Mattermost, Inc.",
-      "version": "6.4.2",
+      "version": "6.4.3",
       "description": "Access your Mattermost instance with your credentials using the desktop app",
       "tags": [
         "business",
@@ -176579,7 +176693,7 @@
       "id": "mg-chao.snow-shot",
       "name": "Snow Shot",
       "publisher": "Snow Apps",
-      "version": "1.8.8",
+      "version": "1.8.9",
       "description": "A screenshot utility for capturing, annotating, pinning, and recognizing screen content.",
       "tags": [
         "annotation",
@@ -176907,8 +177021,25 @@
       "name": "PostyBirb+",
       "publisher": "Michael DiCarlo",
       "version": "3.1.77",
-      "description": "PostyBirb is an application that helps artists post art and other multimedia to multiple websites more quickly",
-      "tags": [],
+      "description": "An application that helps artists post art and other multimedia to multiple websites more quickly.",
+      "tags": [
+        "art-uploading",
+        "bluesky",
+        "fur-affinity",
+        "image-uploads",
+        "instagram",
+        "mastodon",
+        "newgrounds",
+        "patreon",
+        "picarto",
+        "pixiv",
+        "posty-birb",
+        "postybirb-v3",
+        "subscribestar",
+        "tumblr",
+        "upload-artworks",
+        "weasyl"
+      ],
       "category": "Multimedia",
       "icon": {
         "monogram": "PO",
@@ -177291,7 +177422,7 @@
       "id": "Mickem.NSClient",
       "name": "NSClient++",
       "publisher": "MySolutions NORDIC",
-      "version": "0.28.1",
+      "version": "0.29.0",
       "description": "A simple, secure and powerful monitoring agent for Windows.",
       "tags": [
         "agent",
@@ -177830,7 +177961,7 @@
       "id": "Microsoft.Aspire",
       "name": "Aspire CLI",
       "publisher": "Microsoft Corporation",
-      "version": "17.0.1",
+      "version": "17.0.2",
       "description": "CLI tool for building observable, production-ready distributed applications with Aspire",
       "tags": [
         "aspire",
@@ -177945,7 +178076,7 @@
       "id": "Microsoft.Azure.ArcSetup",
       "name": "Microsoft Azure Arc Setup",
       "publisher": "Microsoft",
-      "version": "1.70",
+      "version": "1.71",
       "description": "Tool to configurate Azure Arc, a program that simplifies governance and management by delivering a consistent multicloud and on-premises management platform.",
       "tags": [
         "arcsetup.exe",
@@ -178046,7 +178177,7 @@
       "id": "Microsoft.Azure.AZCopy.10",
       "name": "AzCopy v10",
       "publisher": "Microsoft Corporation",
-      "version": "10.34.2",
+      "version": "10.34.3",
       "description": "AzCopy v10 is a command-line utility that you can use to copy data to and from containers and file shares in Azure Storage accounts.",
       "tags": [
         "az",
@@ -181052,7 +181183,7 @@
       "id": "Microsoft.Edge.Dev",
       "name": "Microsoft Edge Dev",
       "publisher": "Microsoft Corporation",
-      "version": "161.0.4451.0",
+      "version": "161.0.4465.0",
       "description": "Microsoft Edge is a cross-platform web browser built for modern life.",
       "tags": [
         "browser",
@@ -182714,7 +182845,7 @@
       "id": "Microsoft.OneLakeFileExplorer",
       "name": "Microsoft OneLake file explorer for Windows",
       "publisher": "Microsoft Corporation",
-      "version": "1.1.1.0",
+      "version": "1.2.0.0",
       "description": "The OneLake file explorer application seamlessly integrates Microsoft OneLake, the data lake for Microsoft Fabric, with the Windows File Explorer. Requires an organization account.",
       "tags": [
         "datalake",
@@ -183029,7 +183160,7 @@
       "id": "Microsoft.PIX",
       "name": "Microsoft PIX",
       "publisher": "Microsoft Corporation",
-      "version": "2612.02",
+      "version": "2612.15",
       "description": "Performance tuning and debugging for DirectX 12 games on Windows",
       "tags": [
         "d3d12",
@@ -183418,7 +183549,7 @@
       "id": "Microsoft.SafetyScanner",
       "name": "Microsoft Safety Scanner",
       "publisher": "Microsoft Corporation",
-      "version": "1.467.26.0",
+      "version": "1.467.32.0",
       "description": "A scan tool designed to find and remove malware from Windows computers. Download it and run a scan to find malware and try to reverse changes made by identified threats.",
       "tags": [
         "microsoft-defender-antivirus",
@@ -184553,7 +184684,7 @@
       "id": "Microsoft.Sysinternals.Sysmon",
       "name": "Sysmon",
       "publisher": "Sysinternals",
-      "version": "15.3",
+      "version": "15.31",
       "description": "System activity monitor",
       "tags": [
         "sysinternals"
@@ -184617,7 +184748,7 @@
       "id": "Microsoft.Sysinternals.ZoomIt",
       "name": "ZoomIt",
       "publisher": "Sysinternals",
-      "version": "12.32",
+      "version": "12.33",
       "description": "ZoomIt is a screen zoom, annotation, and recording tool for technical presentations that include application demonstrations.",
       "tags": [
         "annotation",
@@ -184782,7 +184913,7 @@
       "id": "Microsoft.tgrep",
       "name": "tgrep",
       "publisher": "Microsoft",
-      "version": "1.3.0",
+      "version": "1.3.1",
       "description": "Trigram-indexed grep with a client/server architecture for fast regex search.",
       "tags": [
         "code-search",
@@ -185592,7 +185723,7 @@
       "id": "Microsoft.VisualStudio.BuildTools",
       "name": "Visual Studio BuildTools 2026",
       "publisher": "Microsoft Corporation",
-      "version": "18.13.1",
+      "version": "18.13.2",
       "description": "These Build Tools allow you to build Visual Studio projects from a command-line interface.",
       "tags": [
         "c#",
@@ -185610,7 +185741,7 @@
       "id": "Microsoft.VisualStudio.Community",
       "name": "Visual Studio Community 2026",
       "publisher": "Microsoft Corporation",
-      "version": "18.13.1",
+      "version": "18.13.2",
       "description": "Everything you need to build modern apps - free for you, built for impact.",
       "tags": [
         "c#",
@@ -185660,7 +185791,7 @@
       "id": "Microsoft.VisualStudio.Enterprise",
       "name": "Visual Studio Enterprise 2026",
       "publisher": "Microsoft Corporation",
-      "version": "18.13.1",
+      "version": "18.13.2",
       "description": "Built for scale, security, and speed - the IDE for complex, high-impact development.",
       "tags": [
         "c#",
@@ -185747,7 +185878,7 @@
       "id": "Microsoft.VisualStudio.Professional",
       "name": "Visual Studio Professional 2026",
       "publisher": "Microsoft Corporation",
-      "version": "18.13.1",
+      "version": "18.13.2",
       "description": "The trusted IDE for professional developers - from desktop to cloud.",
       "tags": [
         "c#",
@@ -185823,7 +185954,7 @@
       "id": "Microsoft.VisualStudioCode",
       "name": "Microsoft Visual Studio Code",
       "publisher": "Microsoft Corporation",
-      "version": "1.149.1",
+      "version": "1.151.0",
       "description": "Microsoft Visual Studio Code is a code editor redefined and optimized for building and debugging modern web and cloud applications. Microsoft Visual Studio Code is free and available on your favorite platform - Linux, macOS, and Windows.",
       "tags": [
         "developer-tools",
@@ -185840,7 +185971,7 @@
       "id": "Microsoft.VisualStudioCode.CLI",
       "name": "Microsoft Visual Studio Code CLI",
       "publisher": "Microsoft Corporation",
-      "version": "1.150.0",
+      "version": "1.151.0",
       "description": "Microsoft Visual Studio Code is a code editor redefined and optimized for building and debugging modern web and cloud applications. Microsoft Visual Studio Code is free and available on your favorite platform - Linux, macOS, and Windows.",
       "tags": [
         "developer-tools",
@@ -188843,7 +188974,7 @@
       "id": "MistralAI.MistralVibe.ACP",
       "name": "Mistral Vibe (ACP mode)",
       "publisher": "Mistral AI",
-      "version": "3.2.2",
+      "version": "3.2.4",
       "description": "Minimal CLI coding agent by Mistral",
       "tags": [
         "agent",
@@ -191183,7 +191314,7 @@
       "id": "moneymanagerex.moneymanagerex",
       "name": "Money Manager EX",
       "publisher": "Humanity",
-      "version": "1.9.4",
+      "version": "1.9.5",
       "description": "Money Manager Ex is an easy to use, money management application built with wxWidgets.",
       "tags": [
         "budget-manager",
@@ -191261,7 +191392,7 @@
       "id": "MongoDB.Compass.Full",
       "name": "MongoDB Compass",
       "publisher": "MongoDB Inc",
-      "version": "1.54.0.0",
+      "version": "1.54.1.0",
       "description": "The GUI for MongoDB. Visually explore your data.",
       "tags": [
         "compass",
@@ -191280,7 +191411,7 @@
       "id": "MongoDB.Compass.Isolated",
       "name": "MongoDB Compass Isolated Edition",
       "publisher": "MongoDB Inc",
-      "version": "1.54.0.0",
+      "version": "1.54.1.0",
       "description": "The GUI for MongoDB. Visually explore your data.",
       "tags": [
         "compass",
@@ -191300,7 +191431,7 @@
       "id": "MongoDB.Compass.Readonly",
       "name": "MongoDB Compass Readonly",
       "publisher": "MongoDB Inc",
-      "version": "1.54.0.0",
+      "version": "1.54.1.0",
       "description": "The GUI for MongoDB. Visually explore your data.",
       "tags": [
         "compass",
@@ -191364,7 +191495,7 @@
       "id": "MongoDB.MongoDBCLI",
       "name": "MongoDB CLI",
       "publisher": "MongoDB, Inc.",
-      "version": "2.0.12",
+      "version": "2.0.13",
       "description": "The MongoDB CLI is a modern command line interface that enables you to manage your MongoDB services from the terminal.",
       "tags": [
         "db",
@@ -193110,7 +193241,7 @@
       "id": "Mozilla.Firefox",
       "name": "Mozilla Firefox (en-US)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -193179,7 +193310,7 @@
       "id": "Mozilla.Firefox.an",
       "name": "Mozilla Firefox (an)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -193202,7 +193333,7 @@
       "id": "Mozilla.Firefox.ar",
       "name": "Mozilla Firefox (ar)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -193225,7 +193356,7 @@
       "id": "Mozilla.Firefox.ast",
       "name": "Mozilla Firefox (ast)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -193248,7 +193379,7 @@
       "id": "Mozilla.Firefox.az",
       "name": "Mozilla Firefox (az)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -193271,7 +193402,7 @@
       "id": "Mozilla.Firefox.be",
       "name": "Mozilla Firefox (be)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -193319,7 +193450,7 @@
       "id": "Mozilla.Firefox.bg",
       "name": "Mozilla Firefox (bg)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -193365,7 +193496,7 @@
       "id": "Mozilla.Firefox.br",
       "name": "Mozilla Firefox (br)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -193388,7 +193519,7 @@
       "id": "Mozilla.Firefox.bs",
       "name": "Mozilla Firefox (bs)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -193411,7 +193542,7 @@
       "id": "Mozilla.Firefox.ca",
       "name": "Mozilla Firefox (ca)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -193457,7 +193588,7 @@
       "id": "Mozilla.Firefox.cak",
       "name": "Mozilla Firefox (cak)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -193480,7 +193611,7 @@
       "id": "Mozilla.Firefox.cs",
       "name": "Mozilla Firefox (cs)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -193503,7 +193634,7 @@
       "id": "Mozilla.Firefox.cy",
       "name": "Mozilla Firefox (cy)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -193526,7 +193657,7 @@
       "id": "Mozilla.Firefox.da",
       "name": "Mozilla Firefox (da)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -193549,7 +193680,7 @@
       "id": "Mozilla.Firefox.de",
       "name": "Mozilla Firefox (de)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -195921,7 +196052,7 @@
       "id": "Mozilla.Firefox.dsb",
       "name": "Mozilla Firefox (dsb)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -195944,7 +196075,7 @@
       "id": "Mozilla.Firefox.el",
       "name": "Mozilla Firefox (el)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -195967,7 +196098,7 @@
       "id": "Mozilla.Firefox.en-CA",
       "name": "Mozilla Firefox (en-CA)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -195990,7 +196121,7 @@
       "id": "Mozilla.Firefox.en-GB",
       "name": "Mozilla Firefox (en-GB)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -196013,7 +196144,7 @@
       "id": "Mozilla.Firefox.eo",
       "name": "Mozilla Firefox (eo)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -196036,7 +196167,7 @@
       "id": "Mozilla.Firefox.es-AR",
       "name": "Mozilla Firefox (es-AR)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -196059,7 +196190,7 @@
       "id": "Mozilla.Firefox.es-CL",
       "name": "Mozilla Firefox (es-CL)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -196082,7 +196213,7 @@
       "id": "Mozilla.Firefox.es-ES",
       "name": "Mozilla Firefox (es-ES)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -196105,7 +196236,7 @@
       "id": "Mozilla.Firefox.es-MX",
       "name": "Mozilla Firefox (es-MX)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -198520,7 +198651,7 @@
       "id": "Mozilla.Firefox.et",
       "name": "Mozilla Firefox (et)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -198543,7 +198674,7 @@
       "id": "Mozilla.Firefox.eu",
       "name": "Mozilla Firefox (eu)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -198566,7 +198697,7 @@
       "id": "Mozilla.Firefox.fa",
       "name": "Mozilla Firefox (fa)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -198589,7 +198720,7 @@
       "id": "Mozilla.Firefox.ff",
       "name": "Mozilla Firefox (ff)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -198612,7 +198743,7 @@
       "id": "Mozilla.Firefox.fi",
       "name": "Mozilla Firefox (fi)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -198658,7 +198789,7 @@
       "id": "Mozilla.Firefox.fur",
       "name": "Mozilla Firefox (fur)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -198681,7 +198812,7 @@
       "id": "Mozilla.Firefox.fy-NL",
       "name": "Mozilla Firefox (fy-NL)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -198704,7 +198835,7 @@
       "id": "Mozilla.Firefox.ga-IE",
       "name": "Mozilla Firefox (ga-IE)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -198727,7 +198858,7 @@
       "id": "Mozilla.Firefox.gd",
       "name": "Mozilla Firefox (gd)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -198750,7 +198881,7 @@
       "id": "Mozilla.Firefox.gl",
       "name": "Mozilla Firefox (gl)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -198796,7 +198927,7 @@
       "id": "Mozilla.Firefox.gu-IN",
       "name": "Mozilla Firefox (gu-IN)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -198819,7 +198950,7 @@
       "id": "Mozilla.Firefox.he",
       "name": "Mozilla Firefox (he)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -198865,7 +198996,7 @@
       "id": "Mozilla.Firefox.hr",
       "name": "Mozilla Firefox (hr)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -198888,7 +199019,7 @@
       "id": "Mozilla.Firefox.hsb",
       "name": "Mozilla Firefox (hsb)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -198911,7 +199042,7 @@
       "id": "Mozilla.Firefox.hu",
       "name": "Mozilla Firefox (hu)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -198934,7 +199065,7 @@
       "id": "Mozilla.Firefox.hy-AM",
       "name": "Mozilla Firefox (hy-AM)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -198957,7 +199088,7 @@
       "id": "Mozilla.Firefox.ia",
       "name": "Mozilla Firefox (ia)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -198980,7 +199111,7 @@
       "id": "Mozilla.Firefox.id",
       "name": "Mozilla Firefox (id)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -199003,7 +199134,7 @@
       "id": "Mozilla.Firefox.is",
       "name": "Mozilla Firefox (is)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -199049,7 +199180,7 @@
       "id": "Mozilla.Firefox.ja",
       "name": "Mozilla Firefox (ja)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -199072,7 +199203,7 @@
       "id": "Mozilla.Firefox.ka",
       "name": "Mozilla Firefox (ka)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -199095,7 +199226,7 @@
       "id": "Mozilla.Firefox.kab",
       "name": "Mozilla Firefox (kab)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -199118,7 +199249,7 @@
       "id": "Mozilla.Firefox.kk",
       "name": "Mozilla Firefox (kk)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -199141,7 +199272,7 @@
       "id": "Mozilla.Firefox.km",
       "name": "Mozilla Firefox (km)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -199164,7 +199295,7 @@
       "id": "Mozilla.Firefox.kn",
       "name": "Mozilla Firefox (kn)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -199187,7 +199318,7 @@
       "id": "Mozilla.Firefox.ko",
       "name": "Mozilla Firefox (ko)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -199210,7 +199341,7 @@
       "id": "Mozilla.Firefox.lij",
       "name": "Mozilla Firefox (lij)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -199233,7 +199364,7 @@
       "id": "Mozilla.Firefox.lt",
       "name": "Mozilla Firefox (lt)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -199279,7 +199410,7 @@
       "id": "Mozilla.Firefox.mk",
       "name": "Mozilla Firefox (mk)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -199443,7 +199574,7 @@
       "id": "Mozilla.Firefox.Nightly.MSIX",
       "name": "Mozilla Firefox (MSIX) Nightly",
       "publisher": "Mozilla",
-      "version": "164.2612.908.0",
+      "version": "164.2612.1109.0",
       "description": "Firefox browser nightly builds",
       "tags": [
         "browser",
@@ -199466,7 +199597,7 @@
       "id": "Mozilla.Firefox.nl",
       "name": "Mozilla Firefox (nl)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -199489,7 +199620,7 @@
       "id": "Mozilla.Firefox.nn-NO",
       "name": "Mozilla Firefox (nn-NO)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -199512,7 +199643,7 @@
       "id": "Mozilla.Firefox.oc",
       "name": "Mozilla Firefox (oc)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -199535,7 +199666,7 @@
       "id": "Mozilla.Firefox.pa-IN",
       "name": "Mozilla Firefox (pa-IN)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -199558,7 +199689,7 @@
       "id": "Mozilla.Firefox.pl",
       "name": "Mozilla Firefox (pl)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -199604,7 +199735,7 @@
       "id": "Mozilla.Firefox.pt-PT",
       "name": "Mozilla Firefox (pt-PT)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -199627,7 +199758,7 @@
       "id": "Mozilla.Firefox.rm",
       "name": "Mozilla Firefox (rm)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -199650,7 +199781,7 @@
       "id": "Mozilla.Firefox.ro",
       "name": "Mozilla Firefox (ro)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -199719,7 +199850,7 @@
       "id": "Mozilla.Firefox.sco",
       "name": "Mozilla Firefox (sco)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -199742,7 +199873,7 @@
       "id": "Mozilla.Firefox.si",
       "name": "Mozilla Firefox (si)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -199765,7 +199896,7 @@
       "id": "Mozilla.Firefox.sk",
       "name": "Mozilla Firefox (sk)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -199788,7 +199919,7 @@
       "id": "Mozilla.Firefox.sl",
       "name": "Mozilla Firefox (sl)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -199834,7 +199965,7 @@
       "id": "Mozilla.Firefox.sq",
       "name": "Mozilla Firefox (sq)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -199857,7 +199988,7 @@
       "id": "Mozilla.Firefox.sr",
       "name": "Mozilla Firefox (sr)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -199880,7 +200011,7 @@
       "id": "Mozilla.Firefox.sv-SE",
       "name": "Mozilla Firefox (sv-SE)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -199903,7 +200034,7 @@
       "id": "Mozilla.Firefox.szl",
       "name": "Mozilla Firefox (szl)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -199972,7 +200103,7 @@
       "id": "Mozilla.Firefox.tg",
       "name": "Mozilla Firefox (tg)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -199995,7 +200126,7 @@
       "id": "Mozilla.Firefox.th",
       "name": "Mozilla Firefox (th)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -200018,7 +200149,7 @@
       "id": "Mozilla.Firefox.tl",
       "name": "Mozilla Firefox (tl)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -200041,7 +200172,7 @@
       "id": "Mozilla.Firefox.tr",
       "name": "Mozilla Firefox (tr)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -200064,7 +200195,7 @@
       "id": "Mozilla.Firefox.trs",
       "name": "Mozilla Firefox (trs)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -200087,7 +200218,7 @@
       "id": "Mozilla.Firefox.uk",
       "name": "Mozilla Firefox (uk)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -200154,7 +200285,7 @@
       "id": "Mozilla.Firefox.uz",
       "name": "Mozilla Firefox (uz)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -200177,7 +200308,7 @@
       "id": "Mozilla.Firefox.vi",
       "name": "Mozilla Firefox (vi)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -200223,7 +200354,7 @@
       "id": "Mozilla.Firefox.zh-CN",
       "name": "Mozilla Firefox (zh-CN)",
       "publisher": "Mozilla",
-      "version": "162.0",
+      "version": "162.0.1",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "tags": [
         "browser",
@@ -206251,7 +206382,7 @@
       "id": "namazso.OpenHashTab",
       "name": "OpenHashTab",
       "publisher": "namazso",
-      "version": "3.1.1",
+      "version": "3.2.0",
       "description": "OpenHashTab is a shell extension for conveniently calculating and checking file hashes from file properties.",
       "tags": [
         "checksum",
@@ -207127,7 +207258,7 @@
       "id": "NASSalvage.NASSalvage",
       "name": "NAS Salvage",
       "publisher": "NAS Salvage",
-      "version": "1.0.38",
+      "version": "1.0.39",
       "description": "Bring back photos, videos and documents from a Synology NAS hit by ransomware.",
       "tags": [
         "data-recovery",
@@ -210831,7 +210962,7 @@
       "id": "Nextmv.CLI",
       "name": "Nextmv.CLI",
       "publisher": "Nextmv",
-      "version": "1.15.0",
+      "version": "1.16.0",
       "description": "Nextmv CLI for managing, deploying and interacting with decision models.",
       "tags": [
         "decision-engineering",
@@ -211150,7 +211281,7 @@
       "id": "Ngris.Ngris",
       "name": "Ngris",
       "publisher": "Ngris",
-      "version": "0.5.2",
+      "version": "0.5.3",
       "description": "Ngris agent — expose local services and run an edge API gateway.",
       "tags": [
         "api-gateway",
@@ -211777,7 +211908,7 @@
       "id": "NickTheGrizzly.BeamModManager",
       "name": "Beam Mod Manager",
       "publisher": "NickTheGrizzly",
-      "version": "0.10.0",
+      "version": "0.11.0",
       "description": "Free mod manager for BeamNG.drive and BeamMP with instant hardlink switching.",
       "tags": [
         "beammp",
@@ -212320,7 +212451,7 @@
       "id": "Nimbalyst.Nimbalyst",
       "name": "Nimbalyst",
       "publisher": "Nimbalyst Team",
-      "version": "0.85.2",
+      "version": "0.86.4",
       "description": "An open-source visual workspace for building with Claude Code and Codex.",
       "tags": [
         "agent",
@@ -212412,7 +212543,7 @@
       "id": "NimbusAgent.Nimbus",
       "name": "Nimbus",
       "publisher": "NimbusAgent",
-      "version": "12.9.0",
+      "version": "12.10.0",
       "description": "Local-first AI agent framework (headless gateway + CLI)",
       "tags": [
         "agent",
@@ -213807,7 +213938,7 @@
       "id": "NIUBI.PartitionEditor.Free",
       "name": "NIUBI Partition Editor Free Edition",
       "publisher": "NIUBI Technology Co., Ltd.",
-      "version": "11.0.0",
+      "version": "11.6.0",
       "description": "The Safest & Fastest Disk Partition Management Software",
       "tags": [],
       "category": "System Tools",
@@ -213923,7 +214054,7 @@
       "id": "nkdAgility.AzureDevOpsMigrationTools.Preview",
       "name": "Azure DevOps Migration Tools (Preview)",
       "publisher": "naked Agility with Martin Hinshelwood & Co.",
-      "version": "16.3.6-Preview.15",
+      "version": "16.3.6-Preview.21",
       "description": "Azure DevOps Migration Tools allow you to migrate Teams, Backlogs, Tasks, Test Cases, and Plans & Suites from one Project to another in Azure DevOps / TFS both within the same Organisation, and between Organisations.",
       "tags": [
         "azure-devops",
@@ -216005,7 +216136,7 @@
       "id": "nRafinia.CsMesh",
       "name": "CsMesh",
       "publisher": "nRafinia",
-      "version": "0.11.0",
+      "version": "0.12.0",
       "description": "Structural code intelligence & call-graph engine for C# and .NET — built for AI coding agents under hard token budgets",
       "tags": [
         "ai-agent",
@@ -217060,7 +217191,7 @@
       "id": "Nuphos.Nuphos",
       "name": "Nuphos",
       "publisher": "Nuphos, Inc.",
-      "version": "0.168.0",
+      "version": "0.172.1",
       "description": "Open source AI agent workspace that runs always-on agents on your Claude Code or Codex subscription.",
       "tags": [
         "agent",
@@ -217824,7 +217955,7 @@
       "id": "nyakang.NyaTerm",
       "name": "NyaTerm",
       "publisher": "nyakang",
-      "version": "2.1.0",
+      "version": "2.1.4",
       "description": "A native desktop terminal client for SSH, RDP, VNC, serial, local shell, SFTP, and encrypted configuration sync.",
       "tags": [
         "ai",
@@ -219545,7 +219676,7 @@
       "id": "okteto.okteto",
       "name": "okteto",
       "publisher": "okteto",
-      "version": "3.25.0",
+      "version": "3.26.0",
       "description": "Okteto is a cloud-native development platform that bridges the gap between local development and production, enabling seamless development and deployment in Kubernetes clusters.",
       "tags": [
         "cloud-native",
@@ -220229,7 +220360,7 @@
       "id": "Ollama.Ollama",
       "name": "Ollama",
       "publisher": "Ollama",
-      "version": "0.40.22",
+      "version": "0.40.23",
       "description": "Get up and running with large language models locally.",
       "tags": [
         "ai",
@@ -220252,7 +220383,7 @@
       "id": "Ollama.Ollama.Portable",
       "name": "Ollama (Portable)",
       "publisher": "Ollama",
-      "version": "0.40.22",
+      "version": "0.40.23",
       "description": "Start building with open models.",
       "tags": [
         "ai",
@@ -221794,7 +221925,7 @@
       "id": "Open-Component-Model.ocm-cli",
       "name": "ocm-cli",
       "publisher": "SAP SE",
-      "version": "0.56.0",
+      "version": "0.57.0",
       "description": "Open Component Model Command Line Interface (ocm-cli)",
       "tags": [
         "ocm",
@@ -221916,7 +222047,7 @@
       "id": "OpenAI.ChatGPT",
       "name": "ChatGPT",
       "publisher": "OpenAI",
-      "version": "26.1212.2500.0",
+      "version": "26.1212.4238.0",
       "description": "Bring ChatGPT to your desktop with ChatGPT Work and Codex, plus context from your email, screenshots, files, and anything on your screen.",
       "tags": [
         "agent",
@@ -221959,7 +222090,7 @@
       "id": "OpenAI.OpenAICLI",
       "name": "OpenAI CLI",
       "publisher": "OpenAI",
-      "version": "1.63.1",
+      "version": "1.65.0",
       "description": "Official CLI for the OpenAI API",
       "tags": [
         "ai",
@@ -222052,7 +222183,7 @@
       "id": "OpenBMB.PilotDeck",
       "name": "PilotDeck",
       "publisher": "OpenBMB",
-      "version": "2026.1216.0",
+      "version": "2026.1217.0",
       "description": "Task-oriented AI Agent productivity platform that isolates files, memory and skills per WorkSpace.",
       "tags": [
         "agent",
@@ -222238,7 +222369,7 @@
       "id": "OpenCLICollective.codereview-cli",
       "name": "Code Review CLI",
       "publisher": "Open CLI Collective",
-      "version": "0.11.387",
+      "version": "0.11.389",
       "description": "Automated pull-request review CLI",
       "tags": [
         "automation",
@@ -222343,7 +222474,7 @@
       "id": "OpenCLICollective.newrelic-cli",
       "name": "New Relic CLI",
       "publisher": "open-cli-collective",
-      "version": "1.1.66",
+      "version": "1.1.69",
       "description": "Command-line interface for New Relic APIs",
       "tags": [
         "apm",
@@ -223226,7 +223357,7 @@
       "id": "OpenJS.Electron.45",
       "name": "Electron",
       "publisher": "OpenJS Foundation",
-      "version": "45.0.0",
+      "version": "45.3.0",
       "description": "Build cross-platform desktop apps with JavaScript, HTML, and CSS.",
       "tags": [
         "c-plus-plus",
@@ -226922,6 +227053,28 @@
       }
     },
     {
+      "id": "Orivon.Browser.Preview",
+      "name": "Orivon Browser Preview",
+      "publisher": "Orivon",
+      "version": "0.0.8",
+      "description": "A web browser that runs apps a browser tab cannot, with every power granted by you.",
+      "tags": [
+        "browser",
+        "chromium",
+        "ens",
+        "ipfs",
+        "privacy",
+        "web-browser",
+        "web3"
+      ],
+      "category": "Browsers",
+      "icon": {
+        "monogram": "OB",
+        "background": "#0F766E",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "Orkas-AI.Orkas",
       "name": "Orkas",
       "publisher": "Orkas",
@@ -227532,7 +227685,7 @@
       "id": "ossia.score",
       "name": "score",
       "publisher": "ossia",
-      "version": "3.9.0",
+      "version": "3.9.1",
       "description": "ossia score, an interactive sequencer for the intermedia arts.",
       "tags": [
         "art",
@@ -228352,7 +228505,7 @@
       "id": "owenlamont.ryl",
       "name": "ryl",
       "publisher": "Owen Lamont",
-      "version": "0.30.0",
+      "version": "0.30.1",
       "description": "Fast YAML linter and formatter",
       "tags": [
         "cli",
@@ -228566,7 +228719,7 @@
       "id": "oxc-project.oxfmt",
       "name": "oxfmt",
       "publisher": "VoidZero Inc. & Contributors",
-      "version": "0.82.0",
+      "version": "0.83.0",
       "description": "Oxfmt is a high-performance formatter for the JavaScript ecosystem.",
       "tags": [
         "formatter",
@@ -229271,7 +229424,7 @@
       "id": "PaloAltoNetworks.PrismaAccessBrowser",
       "name": "Prisma Access Browser",
       "publisher": "Palo Alto Networks Inc",
-      "version": "159.21.6.59",
+      "version": "159.21.8.108",
       "description": "The only SASE-native secure browser that empowers secure work for any user, any device, any app, anywhere.",
       "tags": [
         "browser",
@@ -229489,7 +229642,7 @@
       "id": "Pantelis23.KernRift",
       "name": "KernRift",
       "publisher": "Pantelis Christou",
-      "version": "v2.12.0",
+      "version": "v2.12.1",
       "description": "Self-hosted bare-metal systems programming language and compiler",
       "tags": [
         "aot",
@@ -230313,7 +230466,7 @@
       "id": "Paseo.Paseo",
       "name": "Paseo",
       "publisher": "Mohamed Boudra",
-      "version": "0.21.3",
+      "version": "0.21.4",
       "description": "Self-hosted daemon for Claude Code, Codex, Copilot, OpenCode, and Pi. Agents run on your machine with your full dev environment. Connect from phone, desktop, or web.",
       "tags": [
         "agent",
@@ -230782,7 +230935,7 @@
       "id": "Patchloom.Patchloom",
       "name": "Patchloom",
       "publisher": "Patchloom",
-      "version": "0.37.7",
+      "version": "0.39.0",
       "description": "Structured file editing CLI for AI agents",
       "tags": [
         "ai",
@@ -233313,7 +233466,7 @@
       "id": "PhatMT97.VKey.Classic",
       "name": "VKey Classic",
       "publisher": "PhatMT97",
-      "version": "4.3.1",
+      "version": "4.4.0",
       "description": "Bo go tieng Viet classic native nhe cho Windows",
       "tags": [],
       "category": "Others",
@@ -235427,10 +235580,21 @@
       "id": "Plabayo.Rama",
       "name": "Rama CLI",
       "publisher": "Plabayo",
-      "version": "0.4.0",
+      "version": "0.5.0",
       "description": "rama cli to move and transform network packets",
-      "tags": [],
-      "category": "Others",
+      "tags": [
+        "http",
+        "https",
+        "mitm",
+        "network",
+        "network-programming",
+        "networking",
+        "proxy",
+        "rust",
+        "scraping",
+        "tls"
+      ],
+      "category": "Development",
       "icon": {
         "monogram": "RC",
         "background": "#C2410C",
@@ -235568,7 +235732,7 @@
       "id": "PlanetScale.CLI",
       "name": "PlanetScale CLI",
       "publisher": "PlanetScale, Inc.",
-      "version": "0.365.0",
+      "version": "0.366.0",
       "description": "PlanetScale is more than a database and our CLI is more than a jumble of commands. The pscale command line tool brings branches, deploy requests, and other PlanetScale concepts to your fingertips.",
       "tags": [
         "database",
@@ -236479,7 +236643,7 @@
       "id": "PocketGull.Font",
       "name": "PocketGull Font",
       "publisher": "The PocketGull Project Authors",
-      "version": "4.0.1",
+      "version": "4.1.0",
       "description": "Optotypically calibrated clinical sans-serif, serif, slab, math, and 600 UPM telemetry font superfamily.",
       "tags": [
         "braille",
@@ -236544,7 +236708,7 @@
       "id": "poco-ai.Agentero",
       "name": "Agentero",
       "publisher": "poco-ai",
-      "version": "0.20.4",
+      "version": "0.20.5",
       "description": "Agent-friendly reference management.",
       "tags": [
         "academics",
@@ -237558,7 +237722,7 @@
       "id": "PortSwigger.BurpSuite",
       "name": "Burp Suite",
       "publisher": "PortSwigger Web Security",
-      "version": "2026.12.1",
+      "version": "2026.12.3",
       "description": "The best manual tools to start web security testing.",
       "tags": [
         "capture",
@@ -238560,7 +238724,7 @@
       "id": "PPSSPPTeam.PPSSPP",
       "name": "PPSSPP",
       "publisher": "PPSSPP Project",
-      "version": "2.0",
+      "version": "2.0.1",
       "description": "PPSSPP can run your PSP games on your PC in full HD resolution; it can even upscale textures that would otherwise be too blurry as they were made for the small screen of the original PSP.",
       "tags": [
         "emulation",
@@ -238917,7 +239081,7 @@
       "id": "prefix-dev.pixi",
       "name": "pixi",
       "publisher": "prefix-dev",
-      "version": "0.86.0",
+      "version": "0.87.0",
       "description": "A cross-platform, multi-language package manager and workflow tool",
       "tags": [
         "conda",
@@ -239926,7 +240090,7 @@
       "id": "PrismShadow.PenguinHarness",
       "name": "PenguinHarness",
       "publisher": "PrismShadow",
-      "version": "0.2.22",
+      "version": "0.2.23",
       "description": "The desktop app for PenguinHarness, an open-source framework for agent self-evolution.",
       "tags": [
         "agent",
@@ -240885,7 +241049,7 @@
       "id": "ProtagonistLabs.FileLabs",
       "name": "File Labs",
       "publisher": "Protagonist Labs",
-      "version": "1.0.81",
+      "version": "2.0.8",
       "description": "A dual-pane file manager for Windows 11 with tabs, Quick View, and copies that list every conflict up front and show their speed.",
       "tags": [
         "explorer",
@@ -244115,7 +244279,7 @@
       "id": "QMK.QMKToolbox",
       "name": "QMK Toolbox",
       "publisher": "QMK",
-      "version": "0.3.3",
+      "version": "0.3.4",
       "description": "A collection of keyboard flashing tools",
       "tags": [
         "flashing",
@@ -246531,7 +246695,7 @@
       "id": "Raicuparta.RaiPal",
       "name": "Rai Pal",
       "publisher": "Raicuparta",
-      "version": "1.4.1",
+      "version": "1.4.2",
       "description": "Mod manager for universal game mods",
       "tags": [
         "modding",
@@ -246781,7 +246945,7 @@
       "id": "RakeLabs.Rake",
       "name": "Rake",
       "publisher": "Rake Labs AI Corporation",
-      "version": "1.2.68",
+      "version": "1.2.69",
       "description": "AI development environment for embedded and firmware work.",
       "tags": [
         "ai",
@@ -248535,7 +248699,7 @@
       "id": "ReadAI.ReadAI",
       "name": "Read AI",
       "publisher": "readai",
-      "version": "1.50.1",
+      "version": "1.51.0",
       "description": "Capture meetings anywhere, no bot necessary.",
       "tags": [
         "conference",
@@ -250028,7 +250192,7 @@
       "id": "Refractored.TinyClips",
       "name": "Tiny Clips",
       "publisher": "Refractored LLC",
-      "version": "2.4.1.0",
+      "version": "2.5.0.0",
       "description": "Capture screenshots, video, and GIFs of any screen region from the system tray.",
       "tags": [
         "capture",
@@ -250907,7 +251071,7 @@
       "id": "Render.CLI",
       "name": "Render CLI",
       "publisher": "Render",
-      "version": "2.43.0",
+      "version": "2.44.0",
       "description": "Manage your resources on Render from the terminal",
       "tags": [
         "cli",
@@ -252227,20 +252391,25 @@
       "id": "rgdevment.Tisty",
       "name": "Tisty",
       "publisher": "rgdevment",
-      "version": "1.58.0",
-      "description": "Local memory and context for you and your AI agent: Markdown notes, documents and tasks on your disk, with an MCP server for GitHub Copilot, Claude Code, Codex and Cursor.",
+      "version": "1.59.0",
+      "description": "Shared working memory for you and your AI agent: notes, documents and tasks in local Markdown, with an MCP server for Claude Code, GitHub Copilot, Codex and Cursor.",
       "tags": [
+        "ai-agent",
+        "ai-memory",
         "documents",
+        "knowledge-base",
         "local-first",
-        "markdown",
-        "mcp",
+        "markdown-editor",
+        "mcp-server",
+        "note-taking",
         "notes",
         "offline",
         "open-source",
         "privacy",
         "productivity",
+        "second-brain",
         "tasks",
-        "todo"
+        "todo-list"
       ],
       "category": "Productivity",
       "icon": {
@@ -256200,7 +256369,7 @@
       "id": "Roman-16.ProtonCLI",
       "name": "proton-cli",
       "publisher": "Roman-16",
-      "version": "5.8.0",
+      "version": "5.8.1",
       "description": "Unofficial CLI for Proton Mail, Drive, Calendar, Pass, Meet and Contacts",
       "tags": [
         "cli",
@@ -256668,6 +256837,28 @@
       }
     },
     {
+      "id": "RoosteSSH.RoosteSSH",
+      "name": "Rooste SSH",
+      "publisher": "Martin Vooremäe",
+      "version": "0.5.1",
+      "description": "A fast, memory-safe SSH client with tabs, split panes, SFTP and port forwarding.",
+      "tags": [
+        "port-forwarding",
+        "serial",
+        "sftp",
+        "ssh",
+        "ssh-client",
+        "telnet",
+        "terminal"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "RS",
+        "background": "#4338CA",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "rootMonsteR.HoldToSpeak",
       "name": "HoldToSpeak",
       "publisher": "rootMonsteR",
@@ -256877,7 +257068,7 @@
       "id": "Rorkai.ASC",
       "name": "asc",
       "publisher": "Rorkai",
-      "version": "7.19.0",
+      "version": "7.19.2",
       "description": "Fast, scriptable CLI for the App Store Connect API.",
       "tags": [
         "app-store-connect",
@@ -258587,7 +258778,7 @@
       "id": "RussMckendrick.TokenUse",
       "name": "Token Use",
       "publisher": "Russ McKendrick",
-      "version": "1.2.8",
+      "version": "1.3.0",
       "description": "Desktop app for local AI coding tool token and cost usage",
       "tags": [
         "ai-agents",
@@ -259820,7 +260011,7 @@
       "id": "sailry.SailryCode",
       "name": "Sailry Code",
       "publisher": "Sailry",
-      "version": "0.5.5",
+      "version": "0.5.8",
       "description": "Open-source pure-Go native AI coding workstation and multi-Bot team desk for your own machines.",
       "tags": [
         "agent",
@@ -259931,7 +260122,7 @@
       "id": "Sakana-yuyu.cursor-byok",
       "name": "cursor-byok",
       "publisher": "Sakana-yuyu",
-      "version": "1.0.28",
+      "version": "1.0.29",
       "description": "Local model adaptation, proxy gateway, usage statistics, and agent workbench for Cursor.",
       "tags": [
         "byok",
@@ -263629,7 +263820,7 @@
       "id": "scottlz0310.clp2cfg",
       "name": "clp2cfg",
       "publisher": "scottlz0310",
-      "version": "0.4.1",
+      "version": "0.4.2",
       "description": "Lightweight desktop GUI and CLI for parsing MCP server configurations and merging them into AI client configs",
       "tags": [
         "claude",
@@ -263991,7 +264182,7 @@
       "id": "SculptForge.SculptForge",
       "name": "SculptForge",
       "publisher": "The SculptForge contributors",
-      "version": "0.16.13",
+      "version": "0.16.15",
       "description": "Open source digital sculpting for artists and game pipelines.",
       "tags": [
         "3d",
@@ -266233,7 +266424,7 @@
       "id": "SerialStudio.SerialStudio",
       "name": "Serial Studio",
       "publisher": "Alex Spataru",
-      "version": "4.2.3",
+      "version": "4.2.4",
       "description": "The universal dashboard for embedded systems.",
       "tags": [
         "arduino",
@@ -266787,7 +266978,7 @@
       "id": "sevagjb.PrintView3D",
       "name": "PrintView3D",
       "publisher": "PrintView3D contributors",
-      "version": "0.31.0",
+      "version": "0.32.0",
       "description": "Free viewer for STL, 3MF, G-code, FreeCAD, STEP, OBJ and glTF files with one-click hand-off to your slicer.",
       "tags": [
         "3d-printing",
@@ -266814,7 +267005,7 @@
       "id": "sevenam.gitraffe",
       "name": "gitraffe",
       "publisher": "sevenam",
-      "version": "0.50.0",
+      "version": "0.61.0",
       "description": "A graphical text-based git tool for the terminal",
       "tags": [
         "cli",
@@ -268294,7 +268485,7 @@
       "id": "shinycake.Quill",
       "name": "Quill",
       "publisher": "Quill (open source)",
-      "version": "2026.1216.7391",
+      "version": "2026.1216.7425",
       "description": "Unofficial, open-source Telegram desktop client with chats, groups, channels, media, calls and several accounts.",
       "tags": [
         "chat",
@@ -271723,7 +271914,7 @@
       "id": "skyhook-io.Radar",
       "name": "Radar",
       "publisher": "skyhook-io",
-      "version": "1.23.1",
+      "version": "1.24.0",
       "description": "Make sense of a live Kubernetes cluster - topology, events, Helm, GitOps, image internals, audits - over two surfaces: a UI optimized for humans, and an MCP server optimized for AI agents. Open source, on your laptop or in your cluster.",
       "tags": [
         "argocd",
@@ -273066,7 +273257,7 @@
       "id": "SmokeTurner.Vouch",
       "name": "Vouch",
       "publisher": "Smoke Turner, LLC",
-      "version": "2026.12.2",
+      "version": "2026.12.3",
       "description": "Hardware-backed identity for developers",
       "tags": [
         "aws",
@@ -277556,6 +277747,20 @@
       }
     },
     {
+      "id": "Solessfir.lazyp4",
+      "name": "lazyp4",
+      "publisher": "Solessfir",
+      "version": "1.0.1",
+      "description": "A terminal UI for Perforce.",
+      "tags": [],
+      "category": "Others",
+      "icon": {
+        "monogram": "LA",
+        "background": "#C2410C",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "Solibiz.PCStorageGuard",
       "name": "PC Storage Guard",
       "publisher": "Solibiz Inc",
@@ -278148,7 +278353,7 @@
       "id": "SonoraHQ.Sonora",
       "name": "Sonora",
       "publisher": "SonoraHQ",
-      "version": "0.51.1",
+      "version": "0.53.0",
       "description": "A native music streaming client, built with Rust and GPUI",
       "tags": [
         "gpui",
@@ -279091,7 +279296,7 @@
       "id": "Sourcegraph.Amp",
       "name": "Amp CLI",
       "publisher": "Sourcegraph, Inc.",
-      "version": "0.0.1797422445-g4c8a6f",
+      "version": "0.0.1797465653-g86823f",
       "description": "The frontier coding agent for your terminal and editor.",
       "tags": [
         "agent",
@@ -280271,7 +280476,7 @@
       "id": "SPKC.NInferRTX4090",
       "name": "NInfer RTX 4090",
       "publisher": "SPK-C",
-      "version": "0.1.20",
+      "version": "0.1.21",
       "description": "Native SM89 CUDA inference engine for NVIDIA RTX 4090.",
       "tags": [
         "agentic-coding",
@@ -284090,12 +284295,11 @@
       "id": "SteveTheKiller.KillerShell",
       "name": "KillerShell",
       "publisher": "Steve the Killer",
-      "version": "1.6.2",
-      "description": "File browser, terminal, text editor and admin toolkit for Windows. Install or run portable. GPLv3. No account, no agent, no telemetry.",
+      "version": "1.8.0",
+      "description": "Open-source file manager for Windows with tiled panes, a terminal, a text editor, file search, system administration tools and an optional taskbar and desktop.",
       "tags": [
         "csharp",
         "dotnet",
-        "dual-pane",
         "explorer-replacement",
         "file-explorer",
         "file-manager",
@@ -284105,6 +284309,7 @@
         "msp",
         "portable",
         "powershell",
+        "split-view",
         "sysadmin",
         "tabs",
         "terminal",
@@ -284140,7 +284345,7 @@
       "id": "stevyhacker.LokalBot",
       "name": "LokalBot",
       "publisher": "LokalBot project",
-      "version": "0.16.0",
+      "version": "0.16.1",
       "description": "Your personal context engine.",
       "tags": [
         "ai",
@@ -285086,7 +285291,7 @@
       "id": "Stripe.StripeCli",
       "name": "stripe",
       "publisher": "Stripe, Inc.",
-      "version": "1.56.1",
+      "version": "1.56.4",
       "description": "Stripe CLI utility",
       "tags": [],
       "category": "Utilities",
@@ -285532,7 +285737,7 @@
       "id": "subhra74.XtremeDownloadManager",
       "name": "Xtreme Download Manager",
       "publisher": "Subhra Das Gupta",
-      "version": "9.0.12",
+      "version": "9.0.13",
       "description": "Download accelerator and video downloader.",
       "tags": [
         "browser-extension",
@@ -286307,7 +286512,7 @@
       "id": "Summa.ColigoDesktop",
       "name": "Coligo DESKTOP",
       "publisher": "Summa",
-      "version": "1.40.6",
+      "version": "1.41.4",
       "description": "Coligo DESKTOP is the application where the various communication channels come together. You can call, chat, share files, and invite colleagues to collaborate.",
       "tags": [
         "sip",
@@ -286326,7 +286531,7 @@
       "id": "Summay.Sunsama",
       "name": "Sunsama",
       "publisher": "Travis Meyer",
-      "version": "3.5.24",
+      "version": "3.5.26",
       "description": "The digital daily planner that helps you feel calm and stay focused.",
       "tags": [
         "agenda",
@@ -286789,7 +286994,7 @@
       "id": "SuperRadCompany.Microsandbox",
       "name": "Microsandbox",
       "publisher": "Super Rad Company",
-      "version": "0.8.4",
+      "version": "0.8.5",
       "description": "Fast local microVM runtime for running untrusted workloads with hardware isolation.",
       "tags": [
         "ai",
@@ -286928,7 +287133,7 @@
       "id": "SurcoApp.Surco",
       "name": "Surco",
       "publisher": "Surco App",
-      "version": "1.52.0",
+      "version": "1.53.0",
       "description": "Free track organizer for DJs",
       "tags": [
         "audio",
@@ -286950,7 +287155,7 @@
       "id": "SureshJanakiReddy.GeminiDesktop",
       "name": "Gemini Desktop",
       "publisher": "Suresh Janaki Reddy",
-      "version": "0.19.0",
+      "version": "0.20.0",
       "description": "Modern native desktop client for Gemini CLI via Agent Client Protocol (ACP)",
       "tags": [
         "acp",
@@ -289158,7 +289363,7 @@
       "id": "szdytom.Markview",
       "name": "Markview",
       "publisher": "szdytom",
-      "version": "0.6.3",
+      "version": "0.7.0",
       "description": "A fast, native Markdown reader with publication-quality typography",
       "tags": [
         "markdown",
@@ -289356,7 +289561,7 @@
       "id": "t8y2.DBX",
       "name": "DBX",
       "publisher": "t8y2",
-      "version": "0.6.82",
+      "version": "0.6.83",
       "description": "15MB,lightweight, cross-platform database client. Supports MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, ClickHouse, SQL Server and more.",
       "tags": [
         "clickhouse",
@@ -289983,7 +290188,7 @@
       "id": "Tailscale.Tailscale",
       "name": "Tailscale",
       "publisher": "Tailscale Inc.",
-      "version": "1.106.4",
+      "version": "1.106.6",
       "description": "Tailscale is a WireGuard based mesh VPN, used to connect your computers and other devices together securely without proxies.",
       "tags": [
         "mesh",
@@ -291329,7 +291534,7 @@
       "id": "TashfeenAhmed.FreeLLMAPI",
       "name": "FreeLLMAPI",
       "publisher": "tashfeenahmed",
-      "version": "0.16.74",
+      "version": "0.16.75",
       "description": "Local OpenAI-compatible router that aggregates free LLM providers.",
       "tags": [
         "ai",
@@ -295268,7 +295473,7 @@
       "id": "Termaxa.Termaxa",
       "name": "Termaxa",
       "publisher": "Termaxa",
-      "version": "0.26.4",
+      "version": "0.27.0",
       "description": "Cooperative gate for the shell commands AI coding agents run",
       "tags": [
         "agents",
@@ -298714,7 +298919,7 @@
       "id": "Thinkery.LeanCTX",
       "name": "LeanCTX",
       "publisher": "Thinkery AG",
-      "version": "3.12.20",
+      "version": "3.12.21",
       "description": "Context gateway for AI systems that selects and compresses the context an agent reads before it reaches the model.",
       "tags": [
         "agent",
@@ -299774,7 +299979,7 @@
       "id": "Threebit.OutaStory",
       "name": "OutaStory",
       "publisher": "ThreeB IT GmbH",
-      "version": "1.9.50.257",
+      "version": "1.9.53.260",
       "description": "Read, write, and listen to long-form fiction — chapter by chapter.",
       "tags": [
         "audiobooks",
@@ -300383,7 +300588,7 @@
       "id": "tianma-if.EdgeEver",
       "name": "EdgeEver",
       "publisher": "tianma-if",
-      "version": "2.57.0",
+      "version": "2.61.0",
       "description": "AI-native notes and knowledge base with instant sync and MCP.",
       "tags": [
         "ai",
@@ -302607,7 +302812,7 @@
       "id": "Tolgaugur.Glowtray",
       "name": "Glowtray",
       "publisher": "Tolgaugur",
-      "version": "1.4.0",
+      "version": "1.4.1",
       "description": "Windows tray app for direct Bluetooth control of Philips Hue Bluetooth lights. No Hue Bridge needed.",
       "tags": [
         "bluetooth",
@@ -303389,7 +303594,7 @@
       "id": "TopalaSoftwareSolutions.SIW",
       "name": "SIW",
       "publisher": "Topala Software Solutions",
-      "version": "2026.11.20.3",
+      "version": "2026.11.20.4",
       "description": "System Information for Windows - Everything you want to know about your computer",
       "tags": [
         "amd",
@@ -303788,7 +303993,7 @@
       "id": "tosuapp.tosu",
       "name": "tosu",
       "publisher": "tosuapp",
-      "version": "4.26.3",
+      "version": "4.27.0",
       "description": "tosu is a high-performance, open-source memory reader and data provider designed for the rhythm game osu!.",
       "tags": [
         "cli",
@@ -303862,7 +304067,7 @@
       "id": "TourBox.TourBoxConsole",
       "name": "TourBox Console",
       "publisher": "TourBox Tech Inc.",
-      "version": "5.14.0",
+      "version": "5.14.1",
       "description": "empowering creators to simplify workflows, focus on art, and embrace a sustainable creative lifestyle.",
       "tags": [],
       "category": "Design & Creation",
@@ -304044,7 +304249,7 @@
       "id": "Tracer-Cloud.OpenSRE",
       "name": "OpenSRE",
       "publisher": "Tracer",
-      "version": "0.1.2026.12.14",
+      "version": "0.1.2026.12.17",
       "description": "Open-source CLI agent that investigates failing CI/CD pipelines, traces the root cause and pushes a fix for you to review.",
       "tags": [
         "agent",
@@ -307117,7 +307322,7 @@
       "id": "twpayne.chezmoi",
       "name": "chezmoi",
       "publisher": "twpayne",
-      "version": "2.74.2",
+      "version": "2.75.0",
       "description": "Manage your dotfiles across multiple diverse machines, securely.",
       "tags": [
         "cli",
@@ -309920,7 +310125,7 @@
       "id": "usual2970.Certimate",
       "name": "Certimate",
       "publisher": "Yoan.liu",
-      "version": "0.4.39",
+      "version": "0.4.40",
       "description": "An open-source SSL certificate management tool that helps you automatically apply for and deploy SSL certificates, as well as automatically renew them when they are about to expire.",
       "tags": [
         "acme",
@@ -309940,7 +310145,7 @@
       "id": "UsualExpat.SpecWatcher",
       "name": "spec-watcher",
       "publisher": "Usual Expat Limited",
-      "version": "1.2.0",
+      "version": "2.0.0",
       "description": "A full-screen terminal dashboard that watches a repository's specs folder.",
       "tags": [
         "agent-os",
@@ -311263,7 +311468,7 @@
       "id": "vassalengine.VASSAL",
       "name": "VASSAL",
       "publisher": "vassalengine.org",
-      "version": "3.7.18",
+      "version": "3.8.4",
       "description": "VASSAL is a game engine for building and playing online adaptations of board games and card games",
       "tags": [
         "boardgames",
@@ -312509,7 +312714,7 @@
       "id": "Vibe42.Vibe42",
       "name": "Vibe42",
       "publisher": "Vibe42, LLC",
-      "version": "0.18.13",
+      "version": "0.18.24",
       "description": "Zero-config remote terminal and AI remote workspace.",
       "tags": [
         "ai",
@@ -313328,7 +313533,7 @@
       "id": "vinhnx.VTCode",
       "name": "VT Code",
       "publisher": "Vinh Nguyen",
-      "version": "0.189.2",
+      "version": "0.191.1",
       "description": "An open-source Rust terminal coding agent.",
       "tags": [
         "agent",
@@ -315195,7 +315400,7 @@
       "id": "VladimirYakovlev.ElectronMail",
       "name": "ElectronMail",
       "publisher": "Vladimir Yakovlev",
-      "version": "5.3.10",
+      "version": "5.3.11",
       "description": "Unofficial ProtonMail Desktop App",
       "tags": [
         "electron",
@@ -315533,7 +315738,7 @@
       "id": "vmvarela.sql-pipe",
       "name": "sql-pipe",
       "publisher": "vmvarela",
-      "version": "0.27.1",
+      "version": "0.28.0",
       "description": "Read CSV from stdin, query with SQL, write CSV to stdout",
       "tags": [
         "cli",
@@ -320073,7 +320278,7 @@
       "id": "vshulcz.deja-vu",
       "name": "deja-vu",
       "publisher": "vshulcz",
-      "version": "0.25.5",
+      "version": "0.26.0",
       "description": "Search Claude Code, Codex and Cursor session history locally",
       "tags": [
         "aider",
@@ -320125,7 +320330,7 @@
       "id": "VSS.VSS",
       "name": "VSS Programming Language",
       "publisher": "VSS Core Team & Vooka Sai Siddharth",
-      "version": "3.4.0",
+      "version": "3.5.0",
       "description": "A high-performance C compiler & VM programming language with English-like syntax and 100% Python capability parity",
       "tags": [
         "arc-memory",
@@ -320894,7 +321099,7 @@
       "id": "Wakatime.CLIWakatime",
       "name": "WakaTime CLI",
       "publisher": "WakaTime",
-      "version": "2.28.4",
+      "version": "2.28.5",
       "description": "Command line interface used by all WakaTime text editor plugins",
       "tags": [
         "analytics",
@@ -321133,7 +321338,7 @@
       "id": "walterfr.USKMaker",
       "name": "USKMaker",
       "publisher": "walterfr",
-      "version": "2.14.1",
+      "version": "2.14.2",
       "description": "AI-powered UltraStar karaoke package generator (lyric sync, pitch, and BPM detection)",
       "tags": [
         "ai",
@@ -321847,7 +322052,7 @@
       "id": "watchexec.watchexec",
       "name": "watchexec",
       "publisher": "watchexec",
-      "version": "2.8.0",
+      "version": "2.9.1",
       "description": "Executes commands in response to file modifications",
       "tags": [
         "command-line",
@@ -322034,7 +322239,7 @@
       "id": "Watfaq.ClashRS",
       "name": "ClashRS",
       "publisher": "Watfaq Technologies Pty Ltd",
-      "version": "0.11.0",
+      "version": "0.12.2",
       "description": "A custom protocol, rule based network proxy software.",
       "tags": [
         "clash",
@@ -322409,7 +322614,7 @@
       "id": "Webadderall.Recordly",
       "name": "Recordly",
       "publisher": "webadderall",
-      "version": "v1.4.0",
+      "version": "v2.0.0",
       "description": "Create polished screen recordings for free. An open-source screen recorder for Mac/Windows/Linux that adds auto-zooms, animated cursors, auto-captions and more to your videos.",
       "tags": [
         "electron",
@@ -323132,7 +323337,7 @@
       "id": "wesmar.WSA-Next",
       "name": "WSA-Next",
       "publisher": "Marek Wesolowski - wesmar",
-      "version": "0.4.7",
+      "version": "0.4.8",
       "description": "Android 15 for the Windows Subsystem for Android on Windows 11, built from AOSP with Google Play.",
       "tags": [
         "android",
@@ -326275,7 +326480,7 @@
       "id": "WiresharkFoundation.Wireshark",
       "name": "Wireshark",
       "publisher": "The Wireshark developer community, https://www.wireshark.org",
-      "version": "4.6.10",
+      "version": "5.0.1",
       "description": "The world's most popular network protocol analyzer.",
       "tags": [
         "analyzer",
@@ -326764,7 +326969,7 @@
       "id": "WisprFlow.WisprFlow",
       "name": "WisprFlow",
       "publisher": "Wispr Flow",
-      "version": "1.6.1865",
+      "version": "1.6.1869",
       "description": "The voice-to-text AI that turns speech into clear, polished writing in every app.",
       "tags": [],
       "category": "Others",
@@ -327965,7 +328170,7 @@
       "id": "Wondershare.Filmora.CN",
       "name": "万兴喵影",
       "publisher": "Wondershare Software",
-      "version": "16.1.12.23433",
+      "version": "16.2.1.23541",
       "description": "A Chinese video editor that is popular around the world",
       "tags": [
         "clip",
@@ -329390,7 +329595,7 @@
       "id": "Wox.Wox",
       "name": "Wox",
       "publisher": "Wox",
-      "version": "2.5.1",
+      "version": "2.5.2",
       "description": "WoX is a launcher for Windows that simply works. It's an alternative to Alfred and Launchy.",
       "tags": [
         "alfred",
@@ -331552,7 +331757,7 @@
       "id": "xiaYuTian11.DataMaskit",
       "name": "DataMaskit",
       "publisher": "xiaYuTian11",
-      "version": "0.23.6",
+      "version": "0.24.1",
       "description": "Local privacy masking and real-time restoration gateway for LLMs.",
       "tags": [
         "ai",
@@ -332152,7 +332357,7 @@
       "id": "xiufengsun.TokenTracker",
       "name": "TokenTracker",
       "publisher": "xiufengsun",
-      "version": "1.5.57",
+      "version": "1.5.58",
       "description": "Local-first AI token usage & cost tracker for 29 AI coding tools — with native apps. Never reads prompts.",
       "tags": [
         "ai",
@@ -332315,7 +332520,7 @@
       "id": "xlollx.Trackhop",
       "name": "Trackhop",
       "publisher": "xlollx",
-      "version": "0.5.1",
+      "version": "2.4.0",
       "description": "Keeps playlists in sync between music services (beta)",
       "tags": [
         "jellyfin",
@@ -332819,7 +333024,7 @@
       "id": "xpipe-io.xpipe",
       "name": "XPipe",
       "publisher": "XPipe UG (haftungsbeschränkt)",
-      "version": "24.15",
+      "version": "25.3",
       "description": "A brand-new shell connection hub and remote file manager",
       "tags": [
         "docker",
@@ -333158,7 +333363,7 @@
       "id": "xtekky.g4f-rs",
       "name": "g4f-rs",
       "publisher": "gpt4free",
-      "version": "9.2.7",
+      "version": "9.2.8",
       "description": "Native Rust client and server for gpt4free with an OpenAI-compatible API, web GUI, and CLI.",
       "tags": [
         "ai",
@@ -334364,7 +334569,7 @@
       "id": "yashau.prick",
       "name": "prick",
       "publisher": "yashau",
-      "version": "2026.1119.0",
+      "version": "2026.1213.0",
       "description": "A tiny, self-hosted secrets manager for small teams, powered by Cloudflare Workers and D1.",
       "tags": [
         "cli",
@@ -334940,7 +335145,7 @@
       "id": "yetone.Alma",
       "name": "Alma",
       "publisher": "yetone",
-      "version": "0.4.2779",
+      "version": "0.4.2793",
       "description": "A beautiful desktop application that unifies your AI experience. Seamlessly switch between OpenAI, Anthropic, Google Gemini, and custom providers.",
       "tags": [
         "agent",
@@ -334977,7 +335182,7 @@
       "id": "yetone.Cumora",
       "name": "Cumora",
       "publisher": "yetone",
-      "version": "0.18.10",
+      "version": "0.18.11",
       "description": "A chat app for humans and AI agents.",
       "tags": [
         "agent",
@@ -335797,7 +336002,7 @@
       "id": "Youzini-afk.Varin",
       "name": "Varin",
       "publisher": "Youzini-afk",
-      "version": "0.9.64",
+      "version": "0.9.65",
       "description": "An independent agent workspace and full harness for coding, research, and other project work.",
       "tags": [
         "agent",
@@ -336741,7 +336946,7 @@
       "id": "YvesLaurentCreton.CretSpec",
       "name": "CretSpec",
       "publisher": "Yves-Laurent Creton",
-      "version": "0.8.1",
+      "version": "0.8.2",
       "description": "Prepare a complete development project from its specification",
       "tags": [],
       "category": "Development",
@@ -336838,7 +337043,7 @@
       "id": "yyqh01.reaper_yyqh",
       "name": "reaper_yyqh",
       "publisher": "yyqh01",
-      "version": "787.1",
+      "version": "787.2",
       "description": "yyqh installer",
       "tags": [],
       "category": "Others",
@@ -337054,7 +337259,7 @@
       "id": "Zacess.Profile",
       "name": "Zacess Profile",
       "publisher": "Zacess",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "description": "One accessibility profile for every app, checked for contrast and colour vision",
       "tags": [
         "accessibility",
@@ -337393,7 +337598,7 @@
       "id": "zanza00.WhatToRun",
       "name": "What to Run",
       "publisher": "zanza00",
-      "version": "0.9.0",
+      "version": "0.10.0",
       "description": "Task picker for the commands you can never remember in a repository",
       "tags": [
         "cli",
@@ -337571,7 +337776,7 @@
       "id": "ZedIndustries.Delta",
       "name": "Delta",
       "publisher": "Zed Industries, Inc.",
-      "version": "0.32.3",
+      "version": "0.33.0",
       "description": "A multiplayer environment for coding with teammates and agents.",
       "tags": [
         "agent",
@@ -338843,7 +339048,7 @@
       "id": "ZhipuAI.ZCode",
       "name": "Z Code",
       "publisher": "Z.AI",
-      "version": "4.2.0",
+      "version": "4.2.1",
       "description": "Z Code combines the best AI agents with your existing tools so you can plan, code, review, and deploy without friction.",
       "tags": [
         "agent",
