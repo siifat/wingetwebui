@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-28T22:19:09.000Z",
+  "generatedAt": "2026-12-29T07:10:19.000Z",
   "source": {
     "repository": "https://github.com/microsoft/winget-pkgs.git",
-    "commit": "d051b55cb62337a00a3f79bb14e37c495b29cc06"
+    "commit": "6dce1d131a02e421a57c590622a174ca9aafbad9"
   },
   "data": [
     {
@@ -1636,6 +1636,27 @@
       }
     },
     {
+      "id": "4DForest.4DForest",
+      "name": "4D Forest",
+      "publisher": "4D Forest",
+      "version": "0.0.2",
+      "description": "A file manager with an instant index of the whole disk, the disk drawn as a forest, and its history.",
+      "tags": [
+        "disk-usage",
+        "file-manager",
+        "file-search",
+        "mcp",
+        "total-commander",
+        "visualization"
+      ],
+      "category": "Utilities",
+      "icon": {
+        "monogram": "4F",
+        "background": "#4338CA",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "4G0NYY.BAKA",
       "name": "BAKA",
       "publisher": "4G0NYY",
@@ -1786,6 +1807,34 @@
       "category": "System Tools",
       "icon": {
         "monogram": "RU",
+        "background": "#0F766E",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "53ON.Harness",
+      "name": "53ON Harness",
+      "publisher": "VCORPS LLC",
+      "version": "1.0.101",
+      "description": "An AI harness with a memory of its own, on your PC. Each chat runs its own AI, cloud or local.",
+      "tags": [
+        "ai",
+        "ai-agent",
+        "ai-assistant",
+        "ai-memory",
+        "claude",
+        "claude-code",
+        "desktop-app",
+        "electron",
+        "harness",
+        "llm",
+        "local-llm",
+        "memory",
+        "voice-assistant"
+      ],
+      "category": "Communications",
+      "icon": {
+        "monogram": "5H",
         "background": "#0F766E",
         "foreground": "#FFFFFF"
       }
@@ -4181,6 +4230,27 @@
       "icon": {
         "monogram": "AR",
         "background": "#0F766E",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "AccessDevops.S3Explorer",
+      "name": "S3 Explorer",
+      "publisher": "AccessDevops",
+      "version": "0.3.11",
+      "description": "Desktop client for Amazon S3 and S3-compatible storage.",
+      "tags": [
+        "aws",
+        "cloud-storage",
+        "file-manager",
+        "minio",
+        "object-storage",
+        "s3"
+      ],
+      "category": "Cloud & Storage",
+      "icon": {
+        "monogram": "SE",
+        "background": "#BE123C",
         "foreground": "#FFFFFF"
       }
     },
@@ -9435,7 +9505,7 @@
       "id": "aimotrens.impulsar",
       "name": "impulsar",
       "publisher": "aimotrens",
-      "version": "0.19.18",
+      "version": "0.19.19",
       "description": "impulsar is a tool, to run named tasks with different backends from your shell.",
       "tags": [
         "command-line-tool",
@@ -9471,6 +9541,25 @@
       }
     },
     {
+      "id": "AinurNishanov.MeetingNote",
+      "name": "Meeting Note",
+      "publisher": "Ainur Nishanov",
+      "version": "0.4.0",
+      "description": "Turn calls into searchable transcripts, decisions, and action items.",
+      "tags": [
+        "ai",
+        "meeting-notes",
+        "transcription",
+        "windows"
+      ],
+      "category": "Productivity",
+      "icon": {
+        "monogram": "MN",
+        "background": "#BE123C",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "AIONS.TriEdit",
       "name": "TriEdit",
       "publisher": "Animated Interactive Objects and Neural Software",
@@ -9497,7 +9586,7 @@
       "id": "AIPOCH.Open-Science",
       "name": "Open-Science",
       "publisher": "aipoch",
-      "version": "1.4.7",
+      "version": "1.4.8",
       "description": "Open-source AI research workbench for scientific discovery.",
       "tags": [],
       "category": "Others",
@@ -10417,6 +10506,31 @@
       }
     },
     {
+      "id": "Akev.Akev",
+      "name": "Akev",
+      "publisher": "Akev",
+      "version": "0.1.0",
+      "description": "Fast HTTP(S) debugging proxy to intercept, inspect, mock and replay traffic.",
+      "tags": [
+        "debugging",
+        "developer-tools",
+        "grpc",
+        "har",
+        "http",
+        "https",
+        "mitm",
+        "mock",
+        "proxy",
+        "websocket"
+      ],
+      "category": "Development",
+      "icon": {
+        "monogram": "AK",
+        "background": "#047857",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "Akiflow.Akiflow",
       "name": "Akiflow",
       "publisher": "Akiflow Inc.",
@@ -10521,6 +10635,51 @@
       "category": "Utilities",
       "icon": {
         "monogram": "RE",
+        "background": "#BE123C",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "AKStudio.KubeDrive",
+      "name": "KubeDrive",
+      "publisher": "AKStudio",
+      "version": "0.6.23",
+      "description": "Desktop client for Kubernetes",
+      "tags": [
+        "containers",
+        "devops",
+        "helm",
+        "k8s",
+        "kubectl",
+        "kubernetes"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "KU",
+        "background": "#7C3AED",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "AKStudio.OTDeck",
+      "name": "OTDeck",
+      "publisher": "AKStudio",
+      "version": "0.13.7",
+      "description": "MQTT, Modbus TCP/RTU and OPC UA client with an MCP server for AI agents that asks you before any write.",
+      "tags": [
+        "iiot",
+        "mcp",
+        "modbus",
+        "mqtt",
+        "opc-ua",
+        "opcua",
+        "plc",
+        "scada",
+        "sparkplug"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "OT",
         "background": "#BE123C",
         "foreground": "#FFFFFF"
       }
@@ -10812,6 +10971,27 @@
       "icon": {
         "monogram": "TB",
         "background": "#0F766E",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "ALDACO.HangarAICockpit",
+      "name": "Hangar AI Cockpit",
+      "publisher": "ALDACO",
+      "version": "1.1.2",
+      "description": "Local manager for AI agents and models on Windows: a real console per agent, sessions side by side, no account and no telemetry.",
+      "tags": [
+        "agents",
+        "ai",
+        "cli",
+        "developer-tools",
+        "ollama",
+        "terminal"
+      ],
+      "category": "Development",
+      "icon": {
+        "monogram": "HA",
+        "background": "#BE123C",
         "foreground": "#FFFFFF"
       }
     },
@@ -11839,7 +12019,7 @@
       "id": "AlexsJones.llmfit",
       "name": "llmfit",
       "publisher": "AlexsJones",
-      "version": "1.1.27",
+      "version": "1.1.28",
       "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
       "tags": [
         "gguf",
@@ -12328,7 +12508,7 @@
       "id": "Alibaba.OpenCodeReview",
       "name": "Open Code Review",
       "publisher": "Alibaba",
-      "version": "1.15.4",
+      "version": "1.15.5",
       "description": "The open source AI code review agent.",
       "tags": [
         "ai",
@@ -12920,7 +13100,7 @@
       "id": "Alineteam.GitFolio",
       "name": "GitFolio",
       "publisher": "Alineteam Inc.",
-      "version": "0.1.3",
+      "version": "1.0.1",
       "description": "Tray app that turns your git history into a verified developer portfolio",
       "tags": [
         "developer-tools",
@@ -12962,7 +13142,7 @@
       "id": "Alirul.Aideo",
       "name": "Aideo",
       "publisher": "Alirul",
-      "version": "0.9.10",
+      "version": "0.9.12",
       "description": "Modern, lightweight open-source desktop music player",
       "tags": [
         "audio",
@@ -13713,7 +13893,7 @@
       "id": "AlperHan.CrossMacro",
       "name": "CrossMacro",
       "publisher": "Alper Han",
-      "version": "1.5.3",
+      "version": "1.6.0",
       "description": "Cross-platform keyboard and mouse macro application",
       "tags": [
         "autoclicker",
@@ -17786,7 +17966,7 @@
       "id": "AmekoProject.Ameko",
       "name": "Ameko",
       "publisher": "AmekoProject",
-      "version": "1.2.2",
+      "version": "1.3.0",
       "description": "Cross-platform editor for Advanced Substation Alpha (ASS) subtitles",
       "tags": [
         "accessibility",
@@ -19078,7 +19258,7 @@
       "id": "andre12230-png.Pecule",
       "name": "Pécule",
       "publisher": "andre12230-png",
-      "version": "1.41.28",
+      "version": "1.42.29",
       "description": "Free desktop app to track bank accounts and budgets on Windows. Local data; French interface.",
       "tags": [
         "accounting",
@@ -20549,7 +20729,7 @@
       "id": "AntiMicroX.antimicroxPortable",
       "name": "AntiMicroX",
       "publisher": "Humanity",
-      "version": "3.5.1",
+      "version": "3.6.2",
       "description": "Graphical program used to map keyboard buttons and mouse controls to a gamepad. Useful for playing games with no gamepad support.",
       "tags": [
         "controller",
@@ -20638,7 +20818,7 @@
       "id": "AntonioOrionus.Arroxy",
       "name": "Arroxy",
       "publisher": "Antonio Orionus",
-      "version": "1.3.1",
+      "version": "1.3.3",
       "description": "Video and audio downloader for YouTube and 2000+ other sites",
       "tags": [
         "audio-downloader",
@@ -21135,7 +21315,7 @@
       "id": "Anysphere.Cursor",
       "name": "Cursor",
       "publisher": "Anysphere",
-      "version": "3.36.17",
+      "version": "3.36.19",
       "description": "The AI Code Editor",
       "tags": [
         "ai",
@@ -21298,7 +21478,7 @@
       "id": "AoharuCat.Closure",
       "name": "Closure",
       "publisher": "AoharuCat",
-      "version": "0.4.0",
+      "version": "0.5.3",
       "description": "An open-source, local-first AI novel-writing IDE",
       "tags": [
         "ai",
@@ -22581,6 +22761,30 @@
       }
     },
     {
+      "id": "AppoMobi.DrawnCamera",
+      "name": "DrawnCamera",
+      "publisher": "AppoMobi",
+      "version": "1.0.5",
+      "description": "Virtual camera for Windows 11 video calls",
+      "tags": [
+        "background-blur",
+        "discord",
+        "green-screen",
+        "obs",
+        "teams",
+        "virtual-background",
+        "virtual-camera",
+        "webcam",
+        "zoom"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "DR",
+        "background": "#4338CA",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "Approximatrix.SimplyFortran",
       "name": "Simply Fortran 3",
       "publisher": "Approximatrix, LLC",
@@ -23276,7 +23480,7 @@
       "id": "ARCEDInternational.DataFlow",
       "name": "DataFlow",
       "publisher": "ARCED International LLC",
-      "version": "1.0.13",
+      "version": "1.0.14",
       "description": "Checks field survey data the moment it syncs, on your own computer.",
       "tags": [
         "data-cleaning",
@@ -23604,7 +23808,7 @@
       "id": "Areka.Areka.Portable",
       "name": "areka (portable)",
       "publisher": "ekicyou",
-      "version": "0.4.1",
+      "version": "0.4.3",
       "description": "An ukagaka-compatible desktop mascot baseware for Windows (alpha). Portable edition distributed as a zip.",
       "tags": [
         "desktop-mascot",
@@ -24770,6 +24974,34 @@
       }
     },
     {
+      "id": "arostad.IPbind",
+      "name": "IPbind",
+      "publisher": "Andy Rostad",
+      "version": "2.3.166",
+      "description": "Bind multiple static IPv4 addresses to one Ethernet adapter simultaneously with a single click, then return to DHCP just as fast.",
+      "tags": [
+        "air-gapped",
+        "dhcp",
+        "ethernet",
+        "field-service",
+        "industrial",
+        "industrial-automation",
+        "ip-address",
+        "netsh",
+        "network",
+        "network-adapter",
+        "plc",
+        "static-ip",
+        "subnet"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "IP",
+        "background": "#4338CA",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "aroum.che",
       "name": "che",
       "publisher": "aroum",
@@ -24855,6 +25087,47 @@
       "icon": {
         "monogram": "匿名",
         "background": "#C2410C",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "Arsentev.Arsminal",
+      "name": "Arsminal",
+      "publisher": "Evgenii Arsentev",
+      "version": "1.0.1",
+      "description": "A free AI terminal for agentic coding. Run Claude Code, Codex, Gemini and other coding agents side by side.",
+      "tags": [
+        "agentic-coding",
+        "ai",
+        "claude-code",
+        "coding-agents",
+        "terminal"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "AR",
+        "background": "#2563EB",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "ArshPunisher.Fuselane",
+      "name": "Fuselane",
+      "publisher": "ClearCraft Labs",
+      "version": "1.2.0",
+      "description": "Downloads over every network at once",
+      "tags": [
+        "bonding",
+        "download-manager",
+        "downloader",
+        "multi-network",
+        "tethering",
+        "torrent"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "FU",
+        "background": "#2563EB",
         "foreground": "#FFFFFF"
       }
     },
@@ -25269,7 +25542,7 @@
       "id": "ArtemChepurnyi.Keyguard",
       "name": "Keyguard",
       "publisher": "Unknown",
-      "version": "3.15.0",
+      "version": "4.0.0",
       "description": "An alternative client for the Bitwarden® platform",
       "tags": [
         "credential",
@@ -25404,7 +25677,7 @@
       "id": "ArtisticStyle.ArtisticStyle",
       "name": "Artistic Style",
       "publisher": "Artistic Style",
-      "version": "3.6.27",
+      "version": "3.6.30",
       "description": "A Free, Fast, and Small Automatic Formatter for C, C++, C++/CLI, Objective-C, C#, and Java Source Code",
       "tags": [],
       "category": "Development",
@@ -26074,7 +26347,7 @@
       "id": "Asdmir786.HalalDL",
       "name": "HalalDL",
       "publisher": "Asdmir786",
-      "version": "0.6.0",
+      "version": "0.6.1",
       "description": "yt-dlp GUI for Windows built with Tauri",
       "tags": [
         "desktop-app",
@@ -26505,6 +26778,93 @@
       "icon": {
         "monogram": "SE",
         "background": "#4338CA",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "Asoftis.3DBoxCreator",
+      "name": "Asoftis 3D Box Creator",
+      "publisher": "Asoftis",
+      "version": "1.4.1",
+      "description": "Turns your 2D artwork into a realistic 3D software box with a single click. Templates, Windows logos, barcode, text on the box and export to JPEG, PNG, WebP and AVIF with transparent background.",
+      "tags": [
+        "3d-box",
+        "box-shot",
+        "ecover",
+        "mockup",
+        "packaging",
+        "product-image",
+        "software-box"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "A3",
+        "background": "#4338CA",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "Asoftis.BurningStudio",
+      "name": "Asoftis Burning Studio",
+      "publisher": "Asoftis",
+      "version": "1.8.3",
+      "description": "Burns data, video DVD, Blu-ray and Audio CD, copies discs 1:1 and creates ISO or BIN/CUE images. Simple, just a few clicks, with advanced settings for demanding users.",
+      "tags": [
+        "audio-cd",
+        "blu-ray",
+        "burn-dvd",
+        "burning",
+        "cd-burner",
+        "copy-disc",
+        "iso"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "AB",
+        "background": "#0F766E",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "Asoftis.FAT32Format",
+      "name": "Asoftis FAT32 Format",
+      "publisher": "Asoftis",
+      "version": "1.0.2",
+      "description": "Formats a USB flash drive or memory card to FAT32 even above 32 GB, up to 2 TB, so your car radio, speaker or TV can read it. One click, no command line. Free.",
+      "tags": [
+        "car-radio",
+        "exfat",
+        "fat32",
+        "format",
+        "format-usb",
+        "sd-card",
+        "usb"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "AF",
+        "background": "#0F766E",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "Asoftis.LayoutKeeper",
+      "name": "Asoftis LayoutKeeper",
+      "publisher": "Asoftis",
+      "version": "1.0.1",
+      "description": "Remembers where your windows are on each monitor and puts them back after docking your laptop, waking from sleep or connecting via Remote Desktop. Free, no registration and no ads.",
+      "tags": [
+        "docking-station",
+        "multi-monitor",
+        "remote-desktop",
+        "restore-windows",
+        "window-layout",
+        "window-manager"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "AL",
+        "background": "#047857",
         "foreground": "#FFFFFF"
       }
     },
@@ -27232,7 +27592,7 @@
       "id": "athrvk.Vayu",
       "name": "Vayu",
       "publisher": "Atharva Kusumbia",
-      "version": "0.54.0",
+      "version": "0.54.1",
       "description": "Open-source API client with a native C++ load-testing engine - Postman-style requests and k6-level load tests in one local app.",
       "tags": [
         "api",
@@ -30339,7 +30699,7 @@
       "id": "AwesomeDog.MaxLaunchpad",
       "name": "MaxLaunchpad",
       "publisher": "AwesomeDog",
-      "version": "1.1.4",
+      "version": "1.1.6",
       "description": "A simple, reliable launcher that makes your most-used applications instantly accessible from the keyboard",
       "tags": [],
       "category": "Utilities",
@@ -35251,6 +35611,27 @@
       }
     },
     {
+      "id": "Bellows.Bellows",
+      "name": "Bellows",
+      "publisher": "Bellows",
+      "version": "1.26.0",
+      "description": "A desktop workspace for coding agents, with team policy and an audit trail.",
+      "tags": [
+        "agents",
+        "ai",
+        "claude",
+        "codex",
+        "coding-agent",
+        "developer-tools"
+      ],
+      "category": "Development",
+      "icon": {
+        "monogram": "BE",
+        "background": "#C2410C",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "BellSoft.LibericaJDK.11",
       "name": "Liberica JDK 11",
       "publisher": "BellSoft",
@@ -36956,6 +37337,28 @@
       }
     },
     {
+      "id": "Bellvenor.Pouncify",
+      "name": "Pouncify",
+      "publisher": "Bellvenor LLC",
+      "version": "0.0.161",
+      "description": "Marketplace alerts for Facebook Marketplace, Craigslist, OfferUp and Kijiji",
+      "tags": [
+        "classifieds",
+        "craigslist",
+        "deal-alerts",
+        "facebook-marketplace",
+        "kijiji",
+        "marketplace-alerts",
+        "offerup"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "PO",
+        "background": "#4338CA",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "Belphemur.ObsidianHeadless",
       "name": "obsidian-headless",
       "publisher": "Belphemur",
@@ -38467,6 +38870,29 @@
       "icon": {
         "monogram": "XL",
         "background": "#BE123C",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "BhanuprasadThandra.DiskAnalyzer",
+      "name": "Disk Analyzer",
+      "publisher": "Bhanuprasad Thandra",
+      "version": "1.0.1",
+      "description": "A fast, read-only disk space analyzer for Windows with an interactive treemap heatmap.",
+      "tags": [
+        "disk-space-analyzer",
+        "disk-usage",
+        "disk-usage-analyzer",
+        "duplicate-detection",
+        "ntfs",
+        "storage",
+        "treemap",
+        "wpf"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "DA",
+        "background": "#4338CA",
         "foreground": "#FFFFFF"
       }
     },
@@ -41019,6 +41445,27 @@
       }
     },
     {
+      "id": "BitDM.BitDM",
+      "name": "BitDM",
+      "publisher": "BitDM",
+      "version": "2.2.0",
+      "description": "End-to-end encrypted messenger without phone number, e-mail or account.",
+      "tags": [
+        "chat",
+        "e2ee",
+        "encryption",
+        "messenger",
+        "privacy",
+        "signal-protocol"
+      ],
+      "category": "Security & Privacy",
+      "icon": {
+        "monogram": "BI",
+        "background": "#4338CA",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "Bitfocus.Companion",
       "name": "Companion",
       "publisher": "Bitfocus",
@@ -41261,6 +41708,31 @@
       "category": "Others",
       "icon": {
         "monogram": "BC",
+        "background": "#7C3AED",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "BitSpring.BitSpring",
+      "name": "BitSpring",
+      "publisher": "BitSpring",
+      "version": "0.18.5",
+      "description": "Free, open-source bit-perfect music player.",
+      "tags": [
+        "audio",
+        "audio-player",
+        "audiophile",
+        "bit-perfect",
+        "dsd",
+        "equalizer",
+        "flac",
+        "hi-res-audio",
+        "music",
+        "music-player"
+      ],
+      "category": "Multimedia",
+      "icon": {
+        "monogram": "BI",
         "background": "#7C3AED",
         "foreground": "#FFFFFF"
       }
@@ -43203,6 +43675,26 @@
       }
     },
     {
+      "id": "Boardtone.Boardtone",
+      "name": "Boardtone",
+      "publisher": "Boardtone",
+      "version": "0.1.0",
+      "description": "Mechanical keyboard sounds for every keystroke on Windows.",
+      "tags": [
+        "asmr",
+        "keyboard",
+        "mechanical-keyboard",
+        "sound",
+        "typing"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "BO",
+        "background": "#BE123C",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "BoazCohenJ.MntWatch",
       "name": "MntWatch",
       "publisher": "Boaz Cohen",
@@ -45100,7 +45592,7 @@
       "id": "BRFTech.filex",
       "name": "filex",
       "publisher": "BRF Tech",
-      "version": "0.75.2",
+      "version": "0.75.3",
       "description": "filex server, folder sync and command-line client in one binary",
       "tags": [
         "artificial-intelligence",
@@ -45124,7 +45616,7 @@
       "id": "BRFTech.filex-app",
       "name": "filex",
       "publisher": "BRF Tech",
-      "version": "0.75.2",
+      "version": "0.75.3",
       "description": "Desktop app for filex, the self-hosted file manager - browse your server, sync folders, open Office documents.",
       "tags": [
         "cloud-storage",
@@ -45285,6 +45777,29 @@
       "icon": {
         "monogram": "UW",
         "background": "#4338CA",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "Briard.Briard",
+      "name": "Briard",
+      "publisher": "Briard",
+      "version": "3.26111720.8b1c4d5",
+      "description": "Self-hosting. Just the fun part. Run self-hosted apps like Home Assistant on the PC you already have.",
+      "tags": [
+        "home-assistant",
+        "home-automation",
+        "home-server",
+        "homelab",
+        "mealie",
+        "self-hosted",
+        "self-hosting",
+        "virtual-machine"
+      ],
+      "category": "System Tools",
+      "icon": {
+        "monogram": "BR",
+        "background": "#BE123C",
         "foreground": "#FFFFFF"
       }
     },
@@ -45501,6 +46016,27 @@
       "icon": {
         "monogram": "BR",
         "background": "#047857",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "BrilliantHQ.Brilliant",
+      "name": "Brilliant",
+      "publisher": "Brilliant",
+      "version": "1.0.0-beta.114",
+      "description": "Professional vector design tool where you and your coding agent work on the same canvas.",
+      "tags": [
+        "design",
+        "figma-alternative",
+        "mcp",
+        "ui-design",
+        "vector",
+        "vector-graphics"
+      ],
+      "category": "Design & Creation",
+      "icon": {
+        "monogram": "BR",
+        "background": "#7C3AED",
         "foreground": "#FFFFFF"
       }
     },
@@ -50342,7 +50878,7 @@
       "id": "calibre.calibre.portable",
       "name": "calibre portable",
       "publisher": "calibre-ebook.com",
-      "version": "8.12.0.0",
+      "version": "9.21.0.0",
       "description": "Portable version of Calibre, a powerful and easy to use e-book manager",
       "tags": [
         "calibre",
@@ -50584,7 +51120,7 @@
       "id": "can1357.oh-my-pi",
       "name": "oh-my-pi",
       "publisher": "Can Bölük",
-      "version": "19.8.15",
+      "version": "19.8.16",
       "description": "⌥ AI Coding agent for the terminal — hash-anchored edits, optimized tool harness, LSP, Python, browser, subagents, and more",
       "tags": [
         "agent",
@@ -50719,6 +51255,20 @@
       "icon": {
         "monogram": "VI",
         "background": "#2563EB",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "Canokeys.Ckman",
+      "name": "ckman",
+      "publisher": "Canokeys",
+      "version": "0.2.0",
+      "description": "CanoKey management CLI",
+      "tags": [],
+      "category": "Others",
+      "icon": {
+        "monogram": "CK",
+        "background": "#BE123C",
         "foreground": "#FFFFFF"
       }
     },
@@ -51232,6 +51782,48 @@
       "icon": {
         "monogram": "CA",
         "background": "#2563EB",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "Capybar.Capybar",
+      "name": "Capybar",
+      "publisher": "Capybar",
+      "version": "1.0.1",
+      "description": "Customizable Windows dock with live widgets.",
+      "tags": [
+        "customization",
+        "desktop",
+        "dock",
+        "productivity",
+        "taskbar",
+        "widgets"
+      ],
+      "category": "Productivity",
+      "icon": {
+        "monogram": "CA",
+        "background": "#4338CA",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "CapyWatcher.CapyWatcher",
+      "name": "CapyWatcher",
+      "publisher": "CapyWatcher",
+      "version": "1.1.7",
+      "description": "Right-click a new file in Windows and see which program created it, and which AI agent started that program.",
+      "tags": [
+        "ai-agents",
+        "developer-tools",
+        "file-history",
+        "file-monitor",
+        "file-provenance",
+        "system-utilities"
+      ],
+      "category": "Development",
+      "icon": {
+        "monogram": "CA",
+        "background": "#047857",
         "foreground": "#FFFFFF"
       }
     },
@@ -52459,7 +53051,7 @@
       "id": "CCGnomes.VaultManager",
       "name": "Vault Manager",
       "publisher": "CCGnomes",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "description": "Flash a Vault Node USB stick, then set the node up and manage it",
       "tags": [
         "flasher",
@@ -52781,7 +53373,7 @@
       "name": "CEmu",
       "publisher": "CE Programming",
       "version": "3.0.2",
-      "description": "Third-party TI-84 Plus CE / TI-83 Premium CE emulator, focused on developer features",
+      "description": "Third-party TI-84 Plus CE / TI-83 Premium CE emulator, focused on developer features.",
       "tags": [
         "calculator",
         "emulation",
@@ -53511,7 +54103,7 @@
       "id": "cfmleditor.clif",
       "name": "clif",
       "publisher": "cfmleditor",
-      "version": "0.9.10",
+      "version": "0.9.11",
       "description": "CFML language server and command-line checks",
       "tags": [
         "cflint",
@@ -53854,7 +54446,7 @@
       "id": "ChangYo.Dela",
       "name": "Dela",
       "publisher": "ChangYo",
-      "version": "3.7.3",
+      "version": "3.7.4",
       "description": "Agent harness for SJTU students with campus services, an AI coding agent, and workspace tools.",
       "tags": [
         "agent",
@@ -54143,7 +54735,7 @@
       "id": "charmbracelet.glow",
       "name": "glow",
       "publisher": "charmbracelet",
-      "version": "3.1.0",
+      "version": "3.1.1",
       "description": "Render markdown on the CLI, with pizzazz!",
       "tags": [],
       "category": "Others",
@@ -55487,6 +56079,28 @@
       "icon": {
         "monogram": "CX",
         "background": "#7C3AED",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "ChinthanaSathyajith.QPaste",
+      "name": "QPaste",
+      "publisher": "QPaste Project",
+      "version": "1.2.0",
+      "description": "A clipboard queue for Windows. Copy several things in a row, then paste them back in the same order.",
+      "tags": [
+        "clipboard",
+        "clipboard-manager",
+        "copy-paste",
+        "hotkeys",
+        "open-source",
+        "productivity",
+        "queue"
+      ],
+      "category": "Utilities",
+      "icon": {
+        "monogram": "QP",
+        "background": "#BE123C",
         "foreground": "#FFFFFF"
       }
     },
@@ -58374,6 +58988,27 @@
       }
     },
     {
+      "id": "Clearcove.LogViewPlus",
+      "name": "LogViewPlus",
+      "publisher": "Clearcove Limited",
+      "version": "3.2.10",
+      "description": "Log file viewer that parses, tails, merges and analyzes log files in any format, with SQL queries.",
+      "tags": [
+        "log",
+        "log-analysis",
+        "log-viewer",
+        "sftp",
+        "sql",
+        "tail"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "LO",
+        "background": "#2563EB",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "CLechasseur.PathCopyCopy",
       "name": "Path Copy Copy",
       "publisher": "Charles Lechasseur",
@@ -58549,7 +59184,7 @@
       "id": "CleverRaven.CataclysmDarkDaysAhead",
       "name": "Cataclysm: Dark Days Ahead",
       "publisher": "Kevin Granade",
-      "version": "0.H",
+      "version": "0.I-1",
       "description": "A turn-based survival game set in a post-apocalyptic world. While some have described it as a \"zombie game\", there is far more to Cataclysm than that. Struggle to survive in a harsh, persistent, procedurally generated world.",
       "tags": [
         "2dgame",
@@ -60131,6 +60766,25 @@
       }
     },
     {
+      "id": "codai.codai",
+      "name": "codai",
+      "publisher": "Interactive Media Solutions S.R.L.",
+      "version": "0.8.12",
+      "description": "AI that does the work and checks it. Watch and steer codai agent sessions running on any of your devices.",
+      "tags": [
+        "agent",
+        "ai",
+        "assistant",
+        "developer-tools"
+      ],
+      "category": "Development",
+      "icon": {
+        "monogram": "CO",
+        "background": "#0F766E",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "Code-iX.Brieffenster",
       "name": "Brieffenster",
       "publisher": "Code-iX",
@@ -60676,6 +61330,29 @@
       "icon": {
         "monogram": "VI",
         "background": "#0F766E",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "CodeForFire.Freizeichen",
+      "name": "Freizeichen",
+      "publisher": "CodeForFire",
+      "version": "0.1.4",
+      "description": "Dials tel: links on a Bluetooth phone",
+      "tags": [
+        "bluetooth",
+        "dialer",
+        "elw",
+        "feuerwehr",
+        "fire-department",
+        "gigaset",
+        "tel",
+        "telephony"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "FR",
+        "background": "#BE123C",
         "foreground": "#FFFFFF"
       }
     },
@@ -61816,6 +62493,31 @@
       }
     },
     {
+      "id": "Coinetic.CoineticAISecurity",
+      "name": "Coinetic AI Security",
+      "publisher": "Salus Alpha Group AG",
+      "version": "1.0.9846.24860",
+      "description": "Firewall and intrusion protection for Windows Servers and PCs - bans password guessers and port scanners automatically.",
+      "tags": [
+        "abuseipdb",
+        "brute-force",
+        "firewall",
+        "intrusion-prevention",
+        "ips",
+        "network-security",
+        "port-scan",
+        "rdp",
+        "security",
+        "windows-server"
+      ],
+      "category": "Security & Privacy",
+      "icon": {
+        "monogram": "CA",
+        "background": "#BE123C",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "Coinomi.CoinomiWallet",
       "name": "Coinomi Wallet",
       "publisher": "Coinomi Holdings Ltd",
@@ -61847,7 +62549,7 @@
       "id": "Cojudge.Cojudge",
       "name": "Cojudge",
       "publisher": "Cojudge",
-      "version": "0.17.0",
+      "version": "0.17.2",
       "description": "Offline-first code judge",
       "tags": [
         "cpp",
@@ -62394,6 +63096,27 @@
       }
     },
     {
+      "id": "ColorVivo.MboxViewerPro",
+      "name": "Mbox Viewer Pro",
+      "publisher": "Color Vivo Internet, SL",
+      "version": "2.12.0.0",
+      "description": "Reader for MBOX and EML email archives.",
+      "tags": [
+        "email",
+        "eml",
+        "gmail",
+        "mbox",
+        "takeout",
+        "thunderbird"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "MV",
+        "background": "#047857",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "Coloryr.ColorMC",
       "name": "ColorMC",
       "publisher": "Coloryr",
@@ -62934,6 +63657,25 @@
       }
     },
     {
+      "id": "Compass.Browser",
+      "name": "Compass",
+      "publisher": "The Compass Authors",
+      "version": "20261119.1431",
+      "description": "Open-source Arc alternative built on Chromium.",
+      "tags": [
+        "arc",
+        "browser",
+        "chromium",
+        "web-browser"
+      ],
+      "category": "Browsers",
+      "icon": {
+        "monogram": "CO",
+        "background": "#047857",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "CompeGPS.TwoNavLand",
       "name": "TwoNav Land",
       "publisher": "CompeGPS Team SL",
@@ -63065,6 +63807,49 @@
       "icon": {
         "monogram": "CA",
         "background": "#BE123C",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "CompuTec.AppEngine.Preview",
+      "name": "CompuTec AppEngine Preview",
+      "publisher": "CompuTec S.A.",
+      "version": "3.2610.3-rc-01",
+      "description": "Central platform for running CompuTec and custom business apps for SAP Business One.",
+      "tags": [
+        "appengine",
+        "business-one",
+        "computec",
+        "erp",
+        "pdc",
+        "processforce",
+        "sap",
+        "sapui5",
+        "webup"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "CA",
+        "background": "#047857",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "ComputoraAI.FoldoraAI",
+      "name": "Foldora AI",
+      "publisher": "Computora AI",
+      "version": "1.0.4",
+      "description": "Organize files locally with AI, date or type sorting. Paid license required.",
+      "tags": [
+        "file-management",
+        "file-organizer",
+        "folders",
+        "productivity"
+      ],
+      "category": "Productivity",
+      "icon": {
+        "monogram": "FA",
+        "background": "#C2410C",
         "foreground": "#FFFFFF"
       }
     },
@@ -63468,6 +64253,27 @@
       "icon": {
         "monogram": "PO",
         "background": "#4338CA",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "ConsoleNoPC.ConsoleNoPC",
+      "name": "Console no PC",
+      "publisher": "Console no PC",
+      "version": "75",
+      "description": "Play on your PlayStation or Xbox with keyboard and mouse from your PC.",
+      "tags": [
+        "gaming",
+        "keyboard",
+        "mouse",
+        "playstation",
+        "remote-play",
+        "xbox"
+      ],
+      "category": "Gaming",
+      "icon": {
+        "monogram": "CN",
+        "background": "#2563EB",
         "foreground": "#FFFFFF"
       }
     },
@@ -63912,7 +64718,7 @@
       "id": "Cookieboty.Nomi",
       "name": "Nomi",
       "publisher": "Cookieboty",
-      "version": "2.6.11",
+      "version": "2.6.12",
       "description": "A desktop AI companion that connects any model, does the work itself, and delegates specialist jobs to coding agents.",
       "tags": [
         "agent",
@@ -66137,6 +66943,25 @@
       }
     },
     {
+      "id": "CrafterStation.Muelle",
+      "name": "Muelle",
+      "publisher": "Muelle",
+      "version": "0.1.17",
+      "description": "A macOS-style dock and menu bar for Windows 10 and 11.",
+      "tags": [
+        "dock",
+        "launcher",
+        "macos",
+        "taskbar"
+      ],
+      "category": "Utilities",
+      "icon": {
+        "monogram": "MU",
+        "background": "#C2410C",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "CraftimonStudio.CraftimonStudio",
       "name": "Craftimon Studio",
       "publisher": "Craftimon Studio",
@@ -66334,7 +67159,7 @@
       "id": "CrazyRabbit.Harbor",
       "name": "Harbor",
       "publisher": "CrazyRabbit",
-      "version": "0.9.250",
+      "version": "0.9.251",
       "description": "A desktop Stremio client with a native libmpv player.",
       "tags": [
         "media-player",
@@ -66491,6 +67316,26 @@
       "category": "Design & Creation",
       "icon": {
         "monogram": "CA",
+        "background": "#4338CA",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "CREALOGIX.Giromat",
+      "name": "Giromat",
+      "publisher": "CREALOGIX AG",
+      "version": "1.7.3",
+      "description": "Software for the CREALOGIX QR GiroMat G400 / G130 Swiss QR code reader.",
+      "tags": [
+        "e-bankin",
+        "payment",
+        "qr-bill",
+        "scanner",
+        "swiss-qr-code"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "GI",
         "background": "#4338CA",
         "foreground": "#FFFFFF"
       }
@@ -67194,6 +68039,37 @@
       }
     },
     {
+      "id": "CrowSoStudio.AppGrabbit",
+      "name": "AppGrabbit",
+      "publisher": "CrowSo Studio",
+      "version": "3.5.0",
+      "description": "Download, transcribe and convert videos, and enhance images with AI, on your Windows PC.",
+      "tags": [
+        "ai-image-upscaler",
+        "dnxhr",
+        "image-to-svg",
+        "image-upscaler",
+        "playlist-downloader",
+        "prores",
+        "speech-to-text",
+        "subtitles",
+        "tiktok-downloader",
+        "transcription",
+        "vectorizer",
+        "video-converter",
+        "video-downloader",
+        "whisper",
+        "youtube-downloader",
+        "youtube-to-mp3"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "AP",
+        "background": "#047857",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "Crucial.PortableSSDUtilitySoftware",
       "name": "Crucial Portable SSD Utility Software",
       "publisher": "Micron Technology / Crucial",
@@ -67719,7 +68595,7 @@
       "id": "CrystalLang.Crystal",
       "name": "Crystal",
       "publisher": "Manas Technology Solutions",
-      "version": "1.22.2",
+      "version": "1.22.3",
       "description": "A language for humans and computers",
       "tags": [
         "language",
@@ -69723,6 +70599,33 @@
       }
     },
     {
+      "id": "Dabadoro.Dabadoro",
+      "name": "Dabadoro",
+      "publisher": "dabadoro",
+      "version": "1.2.5",
+      "description": "Free planner with tasks, habit streaks, a Pomodoro focus timer, drag-and-drop time blocking and rewards you set.",
+      "tags": [
+        "daily-planner",
+        "focus-timer",
+        "gamification",
+        "habit-tracker",
+        "planner",
+        "pomodoro",
+        "pomodoro-timer",
+        "productivity",
+        "streaks",
+        "study",
+        "time-blocking",
+        "todo"
+      ],
+      "category": "Productivity",
+      "icon": {
+        "monogram": "DA",
+        "background": "#4338CA",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "dabrain34.GstPipelineStudio",
       "name": "GstPipelineStudio",
       "publisher": "dabrain34",
@@ -69745,7 +70648,7 @@
       "id": "DABWorx.SimpleMarkdownViewer",
       "name": "Simple Markdown Viewer",
       "publisher": "DAB Worx Inc.",
-      "version": "1.7.4",
+      "version": "1.7.5",
       "description": "A lightweight markdown and Mermaid viewer and editor with live preview",
       "tags": [
         "editor",
@@ -70319,7 +71222,7 @@
       "id": "Danerus23.DSHPanel",
       "name": "DSH Panel",
       "publisher": "Danerus23",
-      "version": "2.6.1",
+      "version": "2.6.2",
       "description": "A Windows tray panel for the DeepSeek Harness agent — runs the local dsh web server, shows peak-hour pricing and the account balance, keeps and restores backups of the DSH data.",
       "tags": [
         "avalonia",
@@ -72316,6 +73219,20 @@
       }
     },
     {
+      "id": "DavePeace.PLAINGuide",
+      "name": "PLAINGuide",
+      "publisher": "Dave Peace",
+      "version": "0.1.8",
+      "description": "Step-by-step help inside Windows apps",
+      "tags": [],
+      "category": "Others",
+      "icon": {
+        "monogram": "PL",
+        "background": "#C2410C",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "DaveWeaver.Silo",
       "name": "Silo",
       "publisher": "Dave Weaver",
@@ -73322,7 +74239,7 @@
       "id": "Dcouple.Pane",
       "name": "Pane",
       "publisher": "Dcouple Inc",
-      "version": "2.4.294",
+      "version": "2.4.295",
       "description": "Terminal-first, open-source AI agent manager for running multiple coding agents in parallel on any computer.",
       "tags": [
         "agent",
@@ -73587,7 +74504,7 @@
       "id": "Deckloud.Deckloud",
       "name": "Deckloud",
       "publisher": "Deckloud",
-      "version": "0.12.0",
+      "version": "0.12.2",
       "description": "Nextcloud Deck boards on Windows. Works offline. Free with one account.",
       "tags": [
         "kanban",
@@ -74559,7 +75476,7 @@
       "id": "degoya.rCommander",
       "name": "rCommander",
       "publisher": "DEGOYA.digital",
-      "version": "0.58.0",
+      "version": "0.59.0",
       "description": "Two-panel file manager with terminals, SSH and SFTP",
       "tags": [
         "file-manager",
@@ -75578,6 +76495,20 @@
       "icon": {
         "monogram": "K9",
         "background": "#047857",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "derasd.2fc",
+      "name": "2 Format Converter",
+      "publisher": "derasd",
+      "version": "1.0.2.3",
+      "description": "This tool can make a 2 Format file.",
+      "tags": [],
+      "category": "Others",
+      "icon": {
+        "monogram": "2F",
+        "background": "#C2410C",
         "foreground": "#FFFFFF"
       }
     },
@@ -76873,6 +77804,25 @@
       }
     },
     {
+      "id": "Devolutions.Jiffshot",
+      "name": "Devolutions Jiffshot",
+      "publisher": "Devolutions Inc.",
+      "version": "0.4.0",
+      "description": "Fast screenshot, screen recording and annotation tool.",
+      "tags": [
+        "annotation",
+        "devolutions",
+        "screen-recorder",
+        "screenshot"
+      ],
+      "category": "Multimedia",
+      "icon": {
+        "monogram": "DJ",
+        "background": "#0F766E",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "Devolutions.Launcher",
       "name": "Launcher",
       "publisher": "Devolutions inc.",
@@ -76930,6 +77880,44 @@
       "icon": {
         "monogram": "PI",
         "background": "#0F766E",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "Devolutions.PowerShell",
+      "name": "Devolutions PowerShell",
+      "publisher": "Devolutions",
+      "version": "7.7.0.2",
+      "description": "PowerShell distribution built and signed by Devolutions, installed side by side with Microsoft PowerShell.",
+      "tags": [
+        "devolutions",
+        "powershell",
+        "pwsh",
+        "shell"
+      ],
+      "category": "System Tools",
+      "icon": {
+        "monogram": "DP",
+        "background": "#047857",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "Devolutions.PowerShell.Vanilla",
+      "name": "PowerShell (repackaged by Devolutions)",
+      "publisher": "Devolutions",
+      "version": "7.7.0.2",
+      "description": "Unmodified Microsoft PowerShell binaries in an MSI signed by Devolutions. Installs to C:\\Program Files\\PowerShell\\7 and upgrades an existing Microsoft PowerShell MSI installation.",
+      "tags": [
+        "devolutions",
+        "powershell",
+        "pwsh",
+        "shell"
+      ],
+      "category": "System Tools",
+      "icon": {
+        "monogram": "PR",
+        "background": "#4338CA",
         "foreground": "#FFFFFF"
       }
     },
@@ -77201,6 +78189,28 @@
       "icon": {
         "monogram": "DE",
         "background": "#C2410C",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "devutku.Akinci",
+      "name": "Akıncı",
+      "publisher": "Akıncı",
+      "version": "1.1.1",
+      "description": "Free, open-source multi-connection download manager with resume, VirusTotal scanning and browser integration.",
+      "tags": [
+        "download-manager",
+        "downloader",
+        "idm-alternative",
+        "multi-connection",
+        "open-source",
+        "resume",
+        "virustotal"
+      ],
+      "category": "Browsers",
+      "icon": {
+        "monogram": "AK",
+        "background": "#BE123C",
         "foreground": "#FFFFFF"
       }
     },
@@ -77720,6 +78730,27 @@
       }
     },
     {
+      "id": "Dictivo.Dictivo",
+      "name": "Dictivo",
+      "publisher": "Dictivo",
+      "version": "0.3.57",
+      "description": "Offline dictation for Windows and Mac. Press a shortcut, speak, and Dictivo pastes the text into the app you are using.",
+      "tags": [
+        "dictation",
+        "offline",
+        "privacy",
+        "speech-recognition",
+        "speech-to-text",
+        "voice-typing"
+      ],
+      "category": "Security & Privacy",
+      "icon": {
+        "monogram": "DI",
+        "background": "#2563EB",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "DictoKey.DictoKey",
       "name": "DictoKey",
       "publisher": "DictoKey",
@@ -77801,7 +78832,7 @@
       "id": "DifferentAI.OpenWork",
       "name": "OpenWork",
       "publisher": "differentai",
-      "version": "0.18.83",
+      "version": "0.18.84",
       "description": "An open-source alternative to Claude Cowork, powered by OpenCode",
       "tags": [
         "agent",
@@ -80251,6 +81282,27 @@
       }
     },
     {
+      "id": "DistillAI.FileSquirrelAI",
+      "name": "FileSquirrelAI",
+      "publisher": "DistillAI",
+      "version": "1.0.4",
+      "description": "See which AI agent changed your files, and undo its whole session. Everything stays on your PC.",
+      "tags": [
+        "ai",
+        "ai-agent",
+        "file-history",
+        "file-monitor",
+        "undo",
+        "version-history"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "FI",
+        "background": "#7C3AED",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "DISTRHO.Cardinal",
       "name": "Cardinal",
       "publisher": "DISTRHO",
@@ -80645,7 +81697,7 @@
       "id": "DIYgod.Pinky",
       "name": "Pinky",
       "publisher": "DIYgod",
-      "version": "2026.1228.5",
+      "version": "2026.1229.2",
       "description": "Let any AI agent use your iPhone or Android phone from your computer, with you in the loop.",
       "tags": [
         "ai",
@@ -81078,7 +82130,7 @@
       "id": "DLSLabs.Daylo",
       "name": "Daylo",
       "publisher": "DLSLabs",
-      "version": "1.6.4",
+      "version": "1.6.5",
       "description": "Track your habits and watch your whole year fill in with color.",
       "tags": [
         "calendar",
@@ -82333,15 +83385,24 @@
       "id": "DonislawDev.BeanNetworkTester",
       "name": "Bean Network Tester",
       "publisher": "DonislawDev",
-      "version": "1.1.0",
-      "description": "Simulate a bad network on Windows",
+      "version": "1.3.0",
+      "description": "Simulate a bad network (lag, packet loss, jitter, speed limits, outages) for the apps you choose or the whole computer. Comes with network tools, a command line and an MCP server for AI assistants.",
       "tags": [
         "bandwidth",
+        "cli",
+        "jitter",
         "latency",
+        "mcp",
+        "nat",
         "network",
+        "network-simulator",
         "packet-loss",
+        "ping",
+        "port-scanner",
         "qa",
         "testing",
+        "throttle",
+        "traffic-shaping",
         "windivert"
       ],
       "category": "Others",
@@ -82511,18 +83572,27 @@
       "id": "DonislawDev.TestingFilesGenerator",
       "name": "Testing Files Generator",
       "publisher": "DonislawDev",
-      "version": "0.7.0",
-      "description": "Real test files at any exact size, with a manifest saying how your system should react. The desktop window.",
+      "version": "1.0.0",
+      "description": "Real test files in 46 formats at any exact size, whole or broken on purpose, with a manifest saying how your system should react. The desktop window.",
       "tags": [
+        "api-testing",
+        "boundary-testing",
+        "checksum",
+        "corrupt-files",
+        "duplicate-finder",
         "file-generator",
+        "file-upload",
         "fixtures",
         "gui",
+        "image-compression",
+        "mcp",
         "qa",
+        "test-automation",
         "test-data",
         "test-files",
         "testing"
       ],
-      "category": "Others",
+      "category": "Utilities",
       "icon": {
         "monogram": "TF",
         "background": "#2563EB",
@@ -84447,7 +85517,7 @@
       "id": "dspv.CaprockDesktop",
       "name": "Caprock",
       "publisher": "caprock",
-      "version": "0.250.14",
+      "version": "0.250.15",
       "description": "Desktop app that runs and tracks every Claude Code, Codex, OpenCode and Gemini CLI session on your machine.",
       "tags": [
         "agent",
@@ -84557,6 +85627,27 @@
       "icon": {
         "monogram": "FR",
         "background": "#7C3AED",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "dtwinuz.bitg",
+      "name": "bitg",
+      "publisher": "dtwinuz",
+      "version": "0.3.0",
+      "description": "Uzbek keyboard that converts text to the new 2026 Latin alphabet (ö ğ ş ç) as you type.",
+      "tags": [
+        "alphabet",
+        "ime",
+        "input-method",
+        "keyboard",
+        "transliteration",
+        "uzbek"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "BI",
+        "background": "#C2410C",
         "foreground": "#FFFFFF"
       }
     },
@@ -86026,7 +87117,7 @@
       "id": "DynoTable.DynoTable",
       "name": "DynoTable",
       "publisher": "DynoTable",
-      "version": "1.26.17",
+      "version": "1.26.18",
       "description": "A DynamoDB desktop client with a SQL Workbench for JOIN, GROUP BY and aggregates.",
       "tags": [
         "aws",
@@ -86410,7 +87501,7 @@
       "id": "EaseUS.PartitionMaster",
       "name": "EaseUS Partition Master",
       "publisher": "EaseUS",
-      "version": "20.11",
+      "version": "2013",
       "description": "A free partition software that can partition hard drive and reoragnize the disk space for better performance",
       "tags": [
         "boot",
@@ -88426,6 +89517,48 @@
       "icon": {
         "monogram": "RS",
         "background": "#0F766E",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "Edenware.SnapAway",
+      "name": "SnapAway",
+      "publisher": "Edenware",
+      "version": "1.2.6",
+      "description": "Hide selected Windows apps instantly with one hotkey, with nothing left in Alt+Tab or the taskbar.",
+      "tags": [
+        "boss-key",
+        "hide-windows",
+        "privacy",
+        "productivity",
+        "security",
+        "window-hider"
+      ],
+      "category": "Security & Privacy",
+      "icon": {
+        "monogram": "SN",
+        "background": "#047857",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "Edenware.SonicAura",
+      "name": "SonicAura",
+      "publisher": "Edenware",
+      "version": "1.0.6",
+      "description": "Audio-reactive auras drawn above the Windows desktop, made from the audio your PC is already playing.",
+      "tags": [
+        "audio",
+        "customization",
+        "desktop-enhancement",
+        "music",
+        "overlay",
+        "visualizer"
+      ],
+      "category": "Multimedia",
+      "icon": {
+        "monogram": "SO",
+        "background": "#047857",
         "foreground": "#FFFFFF"
       }
     },
@@ -94149,10 +95282,13 @@
       "version": "2.0.5",
       "description": "A Sony PlayStation Emulator for the PC.",
       "tags": [
-        "emulation",
-        "emulator",
-        "playstation",
-        "psx"
+        "playstation-1-emulator",
+        "playstation-one",
+        "playstation1",
+        "ps1",
+        "psone",
+        "psx-emulation",
+        "sony-playstation-1"
       ],
       "category": "Others",
       "icon": {
@@ -94527,7 +95663,7 @@
       "name": "Vidiot",
       "publisher": "Eric Raijmakers",
       "version": "2.2.0",
-      "description": "Vidiot is a non-linear video editor targeted for home video editing. It supports operations like compositing, scaling/rotating, adding transitions and titles, trimming, etc.",
+      "description": "A non-linear video editor targeted for home video editing. It supports operations like compositing, scaling/rotating, adding transitions and titles, trimming, etc.",
       "tags": [
         "clip",
         "creative",
@@ -95468,6 +96604,50 @@
       }
     },
     {
+      "id": "EsteemWorks.DynaTones",
+      "name": "DynaTones",
+      "publisher": "EsteemWorks",
+      "version": "0.4.0",
+      "description": "Your desktop follows the sun: wallpapers through the day and light and dark mode from one plan.",
+      "tags": [
+        "dark-mode",
+        "dynamic-wallpaper",
+        "light-mode",
+        "lock-screen",
+        "sun",
+        "theme",
+        "wallpaper"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "DY",
+        "background": "#7C3AED",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "EsteemWorks.StartQueue",
+      "name": "StartQueue",
+      "publisher": "EsteemWorks",
+      "version": "1.6.0",
+      "description": "One startup order for every app that starts with Windows, with profiles and quiet starts.",
+      "tags": [
+        "autostart",
+        "boot",
+        "profiles",
+        "services",
+        "startup",
+        "startup-manager",
+        "tray"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "ST",
+        "background": "#C2410C",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "Estmob.SendAnywhere",
       "name": "Send Anywhere",
       "publisher": "Estmob Inc.",
@@ -95584,7 +96764,7 @@
       "id": "EthanYoQ.Pagekin",
       "name": "Pagekin",
       "publisher": "EthanYoQ",
-      "version": "1.5.6",
+      "version": "1.6.0",
       "description": "A local-first AI studio for long-form fiction.",
       "tags": [
         "ai",
@@ -96305,7 +97485,7 @@
       "id": "EvercraftLabs.Maestri",
       "name": "Maestri",
       "publisher": "Evercraft Labs",
-      "version": "0.35.6",
+      "version": "0.35.8",
       "description": "The infinite canvas for orchestrating AI agents.",
       "tags": [
         "agent",
@@ -96383,7 +97563,7 @@
       "id": "Everless321.dYm",
       "name": "dYm",
       "publisher": "Everless321",
-      "version": "3.4.0",
+      "version": "3.5.0",
       "description": "Douyin Video Download and Intelligent Analysis Management Tool",
       "tags": [
         "douyin",
@@ -97928,6 +99108,29 @@
       }
     },
     {
+      "id": "F2cepalm.DesktopDimension",
+      "name": "Desktop Dimension",
+      "publisher": "F2cepalm",
+      "version": "0.1.0",
+      "description": "Draw a space of any shape over your apps or desktop, then sketch and write notes on it.",
+      "tags": [
+        "annotation",
+        "desktop",
+        "drawing",
+        "ink",
+        "markdown",
+        "notes",
+        "overlay",
+        "sticky-notes"
+      ],
+      "category": "Productivity",
+      "icon": {
+        "monogram": "DD",
+        "background": "#2563EB",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "f3d-app.f3d",
       "name": "F3D",
       "publisher": "F3D-app",
@@ -98757,6 +99960,31 @@
       "icon": {
         "monogram": "VM",
         "background": "#7C3AED",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "FallsCityLabs.Thumbtile",
+      "name": "Thumbtile",
+      "publisher": "Falls City Labs",
+      "version": "1.2.1",
+      "description": "Hold a mouse thumb button, point at a zone on any monitor, let go to snap the window. 7-day free trial, then a one-time purchase.",
+      "tags": [
+        "fancyzones",
+        "logitech",
+        "mouse",
+        "multi-monitor",
+        "mx-master",
+        "productivity",
+        "snap",
+        "tiling",
+        "window-manager",
+        "window-snapping"
+      ],
+      "category": "Productivity",
+      "icon": {
+        "monogram": "TH",
+        "background": "#2563EB",
         "foreground": "#FFFFFF"
       }
     },
@@ -99603,6 +100831,27 @@
       }
     },
     {
+      "id": "fedintsevqq.Govorilka",
+      "name": "Говорилка",
+      "publisher": "fedintsevqq",
+      "version": "0.3.3",
+      "description": "Расшифровка созвонов на русском на вашем компьютере, без облака",
+      "tags": [
+        "dictation",
+        "meeting-notes",
+        "offline",
+        "russian",
+        "speech-to-text",
+        "transcription"
+      ],
+      "category": "Productivity",
+      "icon": {
+        "monogram": "ГО",
+        "background": "#4338CA",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "Fedora.CoreOS.butane",
       "name": "butane",
       "publisher": "Fedora Project",
@@ -100388,6 +101637,29 @@
       "icon": {
         "monogram": "DA",
         "background": "#C2410C",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "FernandoErazo.PDFRapid",
+      "name": "PDFRapid",
+      "publisher": "Fernando Erazo",
+      "version": "1.0.4",
+      "description": "Free, open-source PDF editor for Windows that works fully offline.",
+      "tags": [
+        "annotate",
+        "digital-signature",
+        "forms",
+        "ocr",
+        "offline",
+        "open-source",
+        "pdf",
+        "pdf-editor"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "PD",
+        "background": "#4338CA",
         "foreground": "#FFFFFF"
       }
     },
@@ -102145,7 +103417,7 @@
       "id": "FKeysCreative.KeyJ",
       "name": "Key-J",
       "publisher": "F-Keys Creative LLC",
-      "version": "1.6.1",
+      "version": "2.0.0",
       "description": "Turns your keyboard into an instrument - every keystroke plays a note, in any application.",
       "tags": [
         "audio",
@@ -103813,7 +105085,7 @@
       "id": "Flowscripter.example-host-application",
       "name": "Example Host Application",
       "publisher": "Flowscripter",
-      "version": "1.2.61",
+      "version": "1.2.62",
       "description": "Example host application executable for the dynamic-plugin-framework",
       "tags": [
         "bun",
@@ -104021,7 +105293,7 @@
       "id": "Fluxer.Fluxer",
       "name": "Fluxer",
       "publisher": "Fluxer Platform AB",
-      "version": "2026.1228.173155",
+      "version": "2026.1228.220037",
       "description": "A chat app that puts you first.",
       "tags": [
         "chat",
@@ -104041,7 +105313,7 @@
       "id": "Fluxer.Fluxer.Canary",
       "name": "Fluxer Canary",
       "publisher": "Fluxer Platform AB",
-      "version": "2026.1228.173701",
+      "version": "2026.1228.214257",
       "description": "Preview release of the Fluxer desktop chat app",
       "tags": [
         "chat",
@@ -105546,7 +106818,7 @@
       "id": "FrameScale.FrameScaleAI",
       "name": "FrameScale AI",
       "publisher": "FrameScale AI",
-      "version": "0.1.3",
+      "version": "0.2.1",
       "description": "Free, open-source AI video upscaler and enhancer that runs on your own GPU.",
       "tags": [
         "ai",
@@ -105556,6 +106828,8 @@
         "open-source",
         "real-esrgan",
         "rife",
+        "slow-motion",
+        "stabilization",
         "upscaler",
         "video",
         "video-enhancer",
@@ -106513,10 +107787,27 @@
       "id": "frequency403.OpenSSHGUI",
       "name": "OpenSSH_GUI",
       "publisher": "frequency403",
-      "version": "3.3.1",
+      "version": "3.4.0",
       "description": "A simple GUI front-end for OpenSSH for Windows, Linux and Mac!",
-      "tags": [],
-      "category": "Others",
+      "tags": [
+        "avalonia",
+        "avaloniaui",
+        "avaloniaui-app",
+        "cross-platform",
+        "cross-platform-app",
+        "cross-platform-gui",
+        "csharp",
+        "csharp-app",
+        "desktop-app",
+        "desktop-application",
+        "desktop-utility",
+        "dotnet",
+        "dotnet-core",
+        "dotnetcore",
+        "known-hosts",
+        "openssh"
+      ],
+      "category": "Utilities",
       "icon": {
         "monogram": "OG",
         "background": "#4338CA",
@@ -107432,7 +108723,7 @@
       "id": "fwilhe2.Grind",
       "name": "grind",
       "publisher": "Florian Wilhelm",
-      "version": "0.11.0",
+      "version": "0.11.1",
       "description": "An ODF-native office suite with native clients for Windows, macOS, GTK, the browser, the terminal and the command line.",
       "tags": [
         "docs",
@@ -108453,7 +109744,7 @@
       "id": "GAM-Team.gam.Portable",
       "name": "gam.portable",
       "publisher": "GAM Team - google-apps-manager@googlegroups.com",
-      "version": "7.57.04",
+      "version": "7.57.05",
       "description": "command line management for Google Workspace",
       "tags": [
         "gam",
@@ -109978,7 +111269,7 @@
       "id": "GeneralAction.Emdash",
       "name": "Emdash",
       "publisher": "General Action",
-      "version": "1.2.29",
+      "version": "1.2.30",
       "description": "Open-source agentic development environment for running coding agents in parallel.",
       "tags": [
         "agent",
@@ -110733,6 +112024,31 @@
       "icon": {
         "monogram": "NI",
         "background": "#4338CA",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "Geslar.Vezar",
+      "name": "Geslar Vezar",
+      "publisher": "Geslar d.o.o.",
+      "version": "1.0.15",
+      "description": "One VPN client for Windows - IKEv2, IPsec, L2TP/IPsec, SSTP, OpenVPN, WireGuard and SSL VPN in one app.",
+      "tags": [
+        "anyconnect",
+        "fortinet",
+        "ikev2",
+        "ipsec",
+        "l2tp",
+        "openvpn",
+        "sslvpn",
+        "sstp",
+        "vpn",
+        "wireguard"
+      ],
+      "category": "Security & Privacy",
+      "icon": {
+        "monogram": "GV",
+        "background": "#7C3AED",
         "foreground": "#FFFFFF"
       }
     },
@@ -112005,7 +113321,7 @@
       "id": "git-cola.git-cola",
       "name": "git-cola",
       "publisher": "git-cola",
-      "version": "4.20.1",
+      "version": "4.21.0",
       "description": "The highly caffeinated Git GUI",
       "tags": [
         "cross-platform-gui",
@@ -112226,6 +113542,24 @@
       "icon": {
         "monogram": "GI",
         "background": "#047857",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "Gitea.CLI",
+      "name": "Gitea CLI",
+      "publisher": "The Gitea Authors",
+      "version": "2.3.0",
+      "description": "Official command-line tool for Gitea",
+      "tags": [
+        "cli",
+        "git",
+        "gitea"
+      ],
+      "category": "Development",
+      "icon": {
+        "monogram": "GC",
+        "background": "#7C3AED",
         "foreground": "#FFFFFF"
       }
     },
@@ -115455,7 +116789,7 @@
       "id": "gonwan.M3U8-Downloader",
       "name": "M3U8 Downloader",
       "publisher": "gonwan",
-      "version": "0.10.0",
+      "version": "0.12.0",
       "description": "Yet another m3u8 downloader built with vue3/vite, element-plus, and electron.",
       "tags": [
         "bilibili",
@@ -115719,7 +117053,7 @@
       "id": "Google.AntigravityCLI",
       "name": "Antigravity CLI",
       "publisher": "Google",
-      "version": "1.6.4",
+      "version": "1.6.5",
       "description": "Work with Antigravity directly in your codebase. Build, debug, and ship from your terminal. Describe what you need, and Antigravity handles the rest.",
       "tags": [
         "agent",
@@ -115854,7 +117188,7 @@
       "id": "Google.Chrome.Canary",
       "name": "Google Chrome Canary",
       "publisher": "Google LLC",
-      "version": "162.0.8244.0",
+      "version": "162.0.8245.0",
       "description": "Nightly build for developers",
       "tags": [
         "browser",
@@ -119930,7 +121264,7 @@
       "id": "guoyongchang.WorktreeManager",
       "name": "WorktreeManager",
       "publisher": "guoyongchang",
-      "version": "0.20261228.102611",
+      "version": "0.20261229.33836",
       "description": "An elegant Git Worktree managemer with visualization",
       "tags": [
         "branch",
@@ -120454,7 +121788,7 @@
       "id": "h3poteto.fedistar",
       "name": "fedistar",
       "publisher": "h3poteto",
-      "version": "1.13.4",
+      "version": "1.13.5",
       "description": "Multi-column Fediverse client for desktop",
       "tags": [
         "app",
@@ -120509,7 +121843,7 @@
       "id": "HaBaDEDE.Peek",
       "name": "Peek",
       "publisher": "HaBaDEDE",
-      "version": "0.1.0",
+      "version": "1.0.2",
       "description": "A tiny native Windows utility for transient processes, file locks, and UI inspection.",
       "tags": [
         "file-lock",
@@ -121256,6 +122590,26 @@
       "icon": {
         "monogram": "BO",
         "background": "#2563EB",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "Hanbi.Pazuzu",
+      "name": "Pazuzu",
+      "publisher": "Hanbi LLC",
+      "version": "0.1.625",
+      "description": "Sets up an OPNsense firewall step by step, safely, from your browser.",
+      "tags": [
+        "firewall",
+        "network",
+        "opnsense",
+        "security",
+        "setup"
+      ],
+      "category": "Security & Privacy",
+      "icon": {
+        "monogram": "PA",
+        "background": "#BE123C",
         "foreground": "#FFFFFF"
       }
     },
@@ -122612,7 +123966,7 @@
       "id": "Havysoft.MassTube",
       "name": "MassTube",
       "publisher": "Havy Alegria",
-      "version": "22.3.0.240",
+      "version": "22.3.0.242",
       "description": "Video and music downloader for YouTube with support for 4K, 8K, and multiple audio formats.",
       "tags": [
         "downloader",
@@ -123510,7 +124864,7 @@
       "id": "hegsie.Gitnado",
       "name": "Gitnado",
       "publisher": "hegsie",
-      "version": "1.3.0",
+      "version": "1.3.1",
       "description": "Fast, privacy-first Git GUI client",
       "tags": [
         "git",
@@ -123672,7 +125026,7 @@
       "id": "HELIOSOFT.Subnetlens",
       "name": "Subnetlens",
       "publisher": "HELIOSOFT LTD",
-      "version": "1.2.3",
+      "version": "1.2.5",
       "description": "Local-first Windows LAN scanner with live discovery, topology mapping, per-device port history, and 26 built-in IT tools.",
       "tags": [
         "ip-scanner",
@@ -123881,7 +125235,7 @@
       "id": "Helvesec.RMUX",
       "name": "RMUX",
       "publisher": "Helvesec",
-      "version": "0.10.0",
+      "version": "0.11.1",
       "description": "Terminal multiplexer with a tmux-style CLI, daemon runtime, and native Windows support.",
       "tags": [
         "cli",
@@ -124921,6 +126275,30 @@
       }
     },
     {
+      "id": "hexadecimaltime.pingo-tui",
+      "name": "Pingo CLI",
+      "publisher": "hexadecimaltime",
+      "version": "0.3.0",
+      "description": "A Go TUI client for Pingo, an Audience Response Tool",
+      "tags": [
+        "audience-response",
+        "cli",
+        "go",
+        "golang",
+        "pingo",
+        "poll",
+        "survey",
+        "terminal",
+        "tui"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "PC",
+        "background": "#4338CA",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "hexajohnny.Rusty",
       "name": "Rusty",
       "publisher": "hexajohnny",
@@ -125664,6 +127042,28 @@
       }
     },
     {
+      "id": "HighkeepLabs.Highkeep",
+      "name": "Highkeep",
+      "publisher": "Highkeep Labs",
+      "version": "0.21.17",
+      "description": "Free antivirus, scam site blocker and link checker for Windows.",
+      "tags": [
+        "ad-blocker",
+        "anti-malware",
+        "antivirus",
+        "link-checker",
+        "phishing",
+        "ransomware",
+        "security"
+      ],
+      "category": "Security & Privacy",
+      "icon": {
+        "monogram": "HI",
+        "background": "#BE123C",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "HighLevel.HighLevel",
       "name": "HighLevel",
       "publisher": "HighLevel",
@@ -126391,6 +127791,26 @@
       }
     },
     {
+      "id": "hlogdev.hlog",
+      "name": "hlog",
+      "publisher": "hlog",
+      "version": "0.4.0",
+      "description": "A log for humans. Append, tail and grep your hlog.dev log from the terminal.",
+      "tags": [
+        "cli",
+        "journal",
+        "log",
+        "notes",
+        "til"
+      ],
+      "category": "Productivity",
+      "icon": {
+        "monogram": "HL",
+        "background": "#7C3AED",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "HLPlanet.RTSOCDTester",
       "name": "Rapid Trigger & SOCD Tester",
       "publisher": "HLPlanet",
@@ -126831,7 +128251,7 @@
       "id": "Hofknecht.SystemTrayMenu",
       "name": "SystemTrayMenu",
       "publisher": "Hofknecht",
-      "version": "3.1.155",
+      "version": "3.2.152",
       "description": "Your folders as a menu in the notification area, opened with Ctrl+Win and searchable by typing.",
       "tags": [
         "file-launcher",
@@ -126946,7 +128366,7 @@
       "id": "holland-built.Bloxsmith",
       "name": "Bloxsmith",
       "publisher": "holland-built",
-      "version": "3.271.0",
+      "version": "3.273.0",
       "description": "Self-contained Infoblox BloxOne NOC dashboard.",
       "tags": [],
       "category": "Others",
@@ -126973,6 +128393,76 @@
       "icon": {
         "monogram": "HB",
         "background": "#047857",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "HollowbitStudio.Diskshaper",
+      "name": "Diskshaper",
+      "publisher": "Hollowbit Studio",
+      "version": "1.0.2",
+      "description": "Storage cleaner that shows what is eating your drive and only moves safe items to the Recycle Bin.",
+      "tags": [
+        "cleanup",
+        "disk-cleaner",
+        "duplicate-photos",
+        "open-source",
+        "privacy",
+        "shader-cache",
+        "steam",
+        "storage"
+      ],
+      "category": "Security & Privacy",
+      "icon": {
+        "monogram": "DI",
+        "background": "#0F766E",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "HollowbitStudio.Fileshaper",
+      "name": "Fileshaper",
+      "publisher": "Hollowbit Studio",
+      "version": "1.2.1",
+      "description": "Offline file toolbox: compress video, convert photos, merge and sign PDFs.",
+      "tags": [
+        "converter",
+        "gif",
+        "heic",
+        "offline",
+        "open-source",
+        "pdf",
+        "privacy",
+        "video-compressor"
+      ],
+      "category": "Security & Privacy",
+      "icon": {
+        "monogram": "FI",
+        "background": "#047857",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "HollowbitStudio.Writeshaper",
+      "name": "Writeshaper",
+      "publisher": "Hollowbit Studio",
+      "version": "1.0.0",
+      "description": "Private writing assistant: fix and polish your writing in any app, offline.",
+      "tags": [
+        "grammar",
+        "offline",
+        "open-source",
+        "privacy",
+        "proofreading",
+        "rewrite",
+        "spell-checker",
+        "translate",
+        "writing"
+      ],
+      "category": "Security & Privacy",
+      "icon": {
+        "monogram": "WR",
+        "background": "#BE123C",
         "foreground": "#FFFFFF"
       }
     },
@@ -128083,7 +129573,7 @@
       "id": "hrzlgnm.mdns-browser",
       "name": "mdns-browser",
       "publisher": "hrzlgnm",
-      "version": "2.11.4",
+      "version": "2.11.5",
       "description": "mDNS Browser",
       "tags": [
         "auto-update",
@@ -128124,7 +129614,7 @@
       "id": "hrzlgnm.zux",
       "name": "zux",
       "publisher": "hrzlgnm",
-      "version": "1.25.3",
+      "version": "1.25.4",
       "description": "zux",
       "tags": [
         "mdns-sd",
@@ -133103,7 +134593,7 @@
       "id": "ihou.DiffCode",
       "name": "DiffCode",
       "publisher": "DiffCode",
-      "version": "0.73.0",
+      "version": "0.74.0",
       "description": "A lightweight native Git diff viewer for reviewing changes and committing exactly what you choose, without an IDE.",
       "tags": [
         "code-review",
@@ -134365,7 +135855,7 @@
       "id": "InfiniteRed.Reactotron",
       "name": "Reactotron",
       "publisher": "Infinite Red",
-      "version": "3.11.0",
+      "version": "3.11.1",
       "description": "A desktop app for inspecting your React JS and React Native projects",
       "tags": [
         "debug",
@@ -135204,7 +136694,7 @@
       "id": "instaloader.instaloader",
       "name": "instaloader",
       "publisher": "instaloader",
-      "version": "4.16.1",
+      "version": "4.16.2",
       "description": "Download pictures (or videos) along with their captions and other metadata from Instagram.",
       "tags": [
         "downloader",
@@ -136811,7 +138301,7 @@
       "id": "iOfficeAI.OfficeCLI",
       "name": "OfficeCLI",
       "publisher": "AionUi",
-      "version": "1.0.167",
+      "version": "1.0.168",
       "description": "The first and best command-line tool purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required.",
       "tags": [
         "docx",
@@ -136841,6 +138331,37 @@
       "icon": {
         "monogram": "SI",
         "background": "#047857",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "IoSonoPiero.EyeCanSee",
+      "name": "EyeCanSee",
+      "publisher": "Pierluigi Montinaro",
+      "version": "0.75.0",
+      "description": "A viewer and manager for photos, videos, 3D models and CAD drawings, with an image editor.",
+      "tags": [
+        "3d-viewer",
+        "avif",
+        "cad",
+        "dwg",
+        "file-manager",
+        "heic",
+        "image-editor",
+        "image-viewer",
+        "jpeg-xl",
+        "open-source",
+        "photo-viewer",
+        "psd",
+        "raw",
+        "rust",
+        "sftp",
+        "video-player"
+      ],
+      "category": "Design & Creation",
+      "icon": {
+        "monogram": "EY",
+        "background": "#7C3AED",
         "foreground": "#FFFFFF"
       }
     },
@@ -138385,7 +139906,7 @@
       "id": "iTop.iTopEasyDesktop",
       "name": "iTop Easy Desktop",
       "publisher": "iTop Inc.",
-      "version": "5.0.0.403",
+      "version": "5.0.0.407",
       "description": "Free Desktop Organizer and Lively Wallpapers - iTop Easy Desktop",
       "tags": [],
       "category": "Others",
@@ -138556,6 +140077,46 @@
       "icon": {
         "monogram": "JA",
         "background": "#2563EB",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "ItsCrazyAmazing.TheSTACKSApp",
+      "name": "The STACKS App",
+      "publisher": "STACKS",
+      "version": "26.1.2",
+      "description": "Device buyback, repair and resale operations for phone stores.",
+      "tags": [
+        "buyback",
+        "device",
+        "imei",
+        "inventory",
+        "repair",
+        "trade-in"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "TS",
+        "background": "#2563EB",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "ITSIO.SecureVPN",
+      "name": "ITSIO Secure VPN",
+      "publisher": "ITSIO GmbH",
+      "version": "0.3.13",
+      "description": "WireGuard VPN client for Windows that connects automatically when you are away from the office.",
+      "tags": [
+        "remote-access",
+        "tunnel",
+        "vpn",
+        "wireguard"
+      ],
+      "category": "Security & Privacy",
+      "icon": {
+        "monogram": "IS",
+        "background": "#7C3AED",
         "foreground": "#FFFFFF"
       }
     },
@@ -140551,6 +142112,29 @@
       }
     },
     {
+      "id": "jamdaniels.Fing",
+      "name": "Fing",
+      "publisher": "jamdaniels",
+      "version": "1.4.1",
+      "description": "Privacy-first local speech-to-text. Hold a hotkey, speak, release, and the text is pasted.",
+      "tags": [
+        "dictation",
+        "local-first",
+        "offline",
+        "privacy",
+        "speech-to-text",
+        "transcription",
+        "voice-typing",
+        "whisper"
+      ],
+      "category": "Security & Privacy",
+      "icon": {
+        "monogram": "FI",
+        "background": "#4338CA",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "jamerst.autotag",
       "name": "autotag",
       "publisher": "James Tattersall",
@@ -140949,6 +142533,29 @@
       "category": "Others",
       "icon": {
         "monogram": "UL",
+        "background": "#C2410C",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "JamSQL.JamSQLStudio",
+      "name": "Jam SQL Studio",
+      "publisher": "Jam SQL Studio",
+      "version": "1.5.10",
+      "description": "Desktop SQL IDE for SQL Server, PostgreSQL, MySQL, Oracle and SQLite.",
+      "tags": [
+        "database",
+        "mssql",
+        "mysql",
+        "oracle",
+        "postgresql",
+        "sql",
+        "sql-server",
+        "sqlite"
+      ],
+      "category": "Development",
+      "icon": {
+        "monogram": "JS",
         "background": "#C2410C",
         "foreground": "#FFFFFF"
       }
@@ -145463,6 +147070,26 @@
       }
     },
     {
+      "id": "JHWorks.ShowMeTheFile",
+      "name": "Show Me the File",
+      "publisher": "JH Works",
+      "version": "1.1.1",
+      "description": "Fast file search for Windows that works without administrator rights.",
+      "tags": [
+        "content-search",
+        "desktop-search",
+        "file-search",
+        "find-files",
+        "search"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "SM",
+        "background": "#C2410C",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "JIACHENG135.JCPlayer",
       "name": "JCPlayer",
       "publisher": "Jiacheng",
@@ -145784,7 +147411,7 @@
       "id": "JimLiu.BaoCut.CPU",
       "name": "BaoCut (CPU)",
       "publisher": "BaoCut",
-      "version": "3.25.0-build.118",
+      "version": "3.26.0-build.119",
       "description": "Your AI agent for subtitles & video",
       "tags": [
         "ai",
@@ -145805,7 +147432,7 @@
       "id": "JimLiu.BaoCut.CUDA",
       "name": "BaoCut (CUDA)",
       "publisher": "BaoCut",
-      "version": "3.25.0-build.118",
+      "version": "3.26.0-build.119",
       "description": "Your AI agent for subtitles & video",
       "tags": [
         "ai",
@@ -145826,7 +147453,7 @@
       "id": "JimLiu.BaoCut.Vulkan",
       "name": "BaoCut (Vulkan)",
       "publisher": "BaoCut",
-      "version": "3.25.0-build.118",
+      "version": "3.26.0-build.119",
       "description": "Your AI agent for subtitles & video",
       "tags": [
         "ai",
@@ -147403,6 +149030,27 @@
       }
     },
     {
+      "id": "JollyKrampus.LogLens",
+      "name": "LogLens",
+      "publisher": "JollyKrampus",
+      "version": "1.5.4",
+      "description": "Portable real-time log viewer with saved views, a merged timeline and per-view error tracking.",
+      "tags": [
+        "log-viewer",
+        "logs",
+        "nlog",
+        "serilog",
+        "tail",
+        "wpf"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "LO",
+        "background": "#4338CA",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "JonahFintzDEV.CmdPal-RandomDataGenerator",
       "name": "Command Palette - Random Data Generator",
       "publisher": "Jonah Fintz DEV",
@@ -147805,6 +149453,25 @@
       }
     },
     {
+      "id": "JordanSoft.Pellucid",
+      "name": "Pellucid",
+      "publisher": "JordanSoft LLC",
+      "version": "1.0.3",
+      "description": "Annotate, fill, and organize PDFs in a native desktop workspace.",
+      "tags": [
+        "annotate",
+        "cross-platform",
+        "forms",
+        "pdf"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "PE",
+        "background": "#4338CA",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "JordanTX21.LlamaForgeManager",
       "name": "LlamaForge Manager",
       "publisher": "JordanTX21",
@@ -148088,7 +149755,7 @@
       "id": "jozuern.Tunero",
       "name": "Tunero",
       "publisher": "Joshua Zürn",
-      "version": "1.8.5",
+      "version": "2.0.25",
       "description": "PC optimizer for Windows 11, gaming first, with usage profiles. It explains every check and change with sources, backs up what it changes and can undo it.",
       "tags": [
         "cleanup",
@@ -148354,7 +150021,7 @@
       "id": "JRpersonal.STReborn",
       "name": "ST Reborn",
       "publisher": "JRpersonal",
-      "version": "1.21.0",
+      "version": "1.26.1",
       "description": "Cloud-free revival for Bose SoundTouch speakers. Unofficial community project, not affiliated with Bose.",
       "tags": [
         "bose",
@@ -148885,6 +150552,30 @@
       "icon": {
         "monogram": "VT",
         "background": "#7C3AED",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "JuanP-G.MC-ServerLauncher",
+      "name": "MC Server Launcher",
+      "publisher": "JuanP-G",
+      "version": "1.24.1",
+      "description": "Create and run your own Minecraft server with a few clicks, no command line or config files.",
+      "tags": [
+        "fabric",
+        "forge",
+        "minecraft",
+        "minecraft-server",
+        "mod-manager",
+        "modrinth",
+        "open-source",
+        "paper",
+        "server-manager"
+      ],
+      "category": "Utilities",
+      "icon": {
+        "monogram": "MS",
+        "background": "#2563EB",
         "foreground": "#FFFFFF"
       }
     },
@@ -150437,6 +152128,28 @@
       }
     },
     {
+      "id": "Kairia.Decktype",
+      "name": "Decktype",
+      "publisher": "Kairia",
+      "version": "1.6.0",
+      "description": "The AI-native presentation editor: your AI builds the deck in your templates, you refine it by hand.",
+      "tags": [
+        "ai",
+        "deck",
+        "editor",
+        "pitch-deck",
+        "presentation",
+        "slides",
+        "slideshow"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "DE",
+        "background": "#0F766E",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "kairoaraujo.tufie",
       "name": "tufie",
       "publisher": "kairoaraujo",
@@ -150753,6 +152466,25 @@
       "icon": {
         "monogram": "IP",
         "background": "#7C3AED",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "KameasAI.Kenaz",
+      "name": "Kenaz",
+      "publisher": "Kameas AI, Inc.",
+      "version": "0.9.0",
+      "description": "Connects Claude Code and Codex to Kameas Fleet (Kenaz, a Kameas AI product).",
+      "tags": [
+        "ai-agents",
+        "cli",
+        "fleet",
+        "kameas"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "KE",
+        "background": "#4338CA",
         "foreground": "#FFFFFF"
       }
     },
@@ -151578,7 +153310,7 @@
       "id": "Kataruna.Lemon",
       "name": "Lemon",
       "publisher": "Kataruna",
-      "version": "0.4.1",
+      "version": "0.6.1",
       "description": "Drag-and-drop file converter with a pop-up conversion wheel.",
       "tags": [
         "converter",
@@ -154070,6 +155802,25 @@
       }
     },
     {
+      "id": "KDLTECH.PrivacyBrowser",
+      "name": "KDL Privacy Browser",
+      "publisher": "KDL TECH",
+      "version": "1.8.2",
+      "description": "Free private browser for Windows, macOS and Linux: built-in tracker and ad blocker, developer tools, page audit, optional local AI. No telemetry, private by default.",
+      "tags": [
+        "browser",
+        "developer",
+        "privacy",
+        "tracker-blocker"
+      ],
+      "category": "Browsers",
+      "icon": {
+        "monogram": "KP",
+        "background": "#BE123C",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "keathmilligan.stunt",
       "name": "stunt",
       "publisher": "keathmilligan",
@@ -154353,7 +156104,7 @@
       "id": "KeeperSecurity.PasswordImporterStandalone",
       "name": "Password Importer Standalone",
       "publisher": "Keeper Security, Inc.",
-      "version": "17.0.5.0",
+      "version": "17.0.6.0",
       "description": "Standalone version of the password importer tool used in Keeper Desktop.",
       "tags": [
         "keeper-desktop",
@@ -154565,7 +156316,7 @@
       "id": "KellyElton.Max.Backup",
       "name": "MaxBackup",
       "publisher": "Kelly Elton",
-      "version": "0.2.37",
+      "version": "0.2.38",
       "description": "backup service",
       "tags": [],
       "category": "Cloud & Storage",
@@ -154814,6 +156565,29 @@
       "category": "System Tools",
       "icon": {
         "monogram": "OC",
+        "background": "#2563EB",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "KerrAndCompany.Crisp",
+      "name": "Crisp Video",
+      "publisher": "Kerr & Company LLC",
+      "version": "1.0.2130",
+      "description": "Restore, denoise and upscale old video, up to 4K, on your own PC, offline.",
+      "tags": [
+        "4k",
+        "denoise",
+        "offline",
+        "restore",
+        "upscaler",
+        "vhs",
+        "video",
+        "video-enhancer"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "CV",
         "background": "#2563EB",
         "foreground": "#FFFFFF"
       }
@@ -157497,7 +159271,7 @@
       "id": "KnightAIAV.Ringside",
       "name": "Ringside",
       "publisher": "Knight AI+AV",
-      "version": "2.0.0",
+      "version": "2.9.2",
       "description": "Your Claude Code and Codex limits, always in view on Windows. Reads local usage logs, never your login.",
       "tags": [
         "claude",
@@ -158249,6 +160023,51 @@
       "icon": {
         "monogram": "KC",
         "background": "#BE123C",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "Kosa8Labs.kosa8",
+      "name": "kosa8",
+      "publisher": "Kosa8 Labs",
+      "version": "0.36.0",
+      "description": "Secure sandboxes for AI agents, each a sealed microVM or container with keys kept outside.",
+      "tags": [
+        "ai",
+        "ai-agents",
+        "cli",
+        "containers",
+        "mcp",
+        "microvm",
+        "sandbox",
+        "security"
+      ],
+      "category": "Security & Privacy",
+      "icon": {
+        "monogram": "KO",
+        "background": "#7C3AED",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "Kosa8Labs.llamay",
+      "name": "llamay",
+      "publisher": "Kosa8 Labs",
+      "version": "0.4.15",
+      "description": "Run open models locally behind Ollama-, OpenAI- and Anthropic-compatible APIs.",
+      "tags": [
+        "ai",
+        "gguf",
+        "inference",
+        "llm",
+        "local-llm",
+        "ollama",
+        "openai"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "LL",
+        "background": "#C2410C",
         "foreground": "#FFFFFF"
       }
     },
@@ -160751,7 +162570,7 @@
       "id": "LAIJiangFeng.Fynvra",
       "name": "Fynvra",
       "publisher": "LAIJiangFeng",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "description": "Fynvra is an open-source, Pi-powered AI coding workspace featuring parallel multi-agent execution, customizable roles, MCP, Skills, and prompts.",
       "tags": [
         "agent",
@@ -161345,7 +163164,7 @@
       "id": "LaRevueGeeK.RustMusic",
       "name": "RustMusic",
       "publisher": "LaRevueGeeK",
-      "version": "0.5.14",
+      "version": "0.5.15",
       "description": "Free, open-source Hi-Res music player: bit-perfect playback, native DSD, DLNA",
       "tags": [
         "audiophile",
@@ -163089,7 +164908,7 @@
       "id": "lemueldls.typbase",
       "name": "Typbase",
       "publisher": "Typbase",
-      "version": "0.7.2",
+      "version": "0.7.3",
       "description": "Local-first knowledge base made for Typst and the Atmosphere.",
       "tags": [
         "atproto",
@@ -164625,7 +166444,7 @@
       "id": "LibreSpeed.librespeed-cli",
       "name": "librespeed-cli",
       "publisher": "LibreSpeed",
-      "version": "1.0.15",
+      "version": "1.0.16",
       "description": "Command line client for LibreSpeed",
       "tags": [
         "html5-speedtest",
@@ -165004,6 +166823,28 @@
       }
     },
     {
+      "id": "Lightnet.freePDF",
+      "name": "freePDF",
+      "publisher": "lightnet multimedia gmbh",
+      "version": "0.2.0",
+      "description": "Read, annotate, redact and sign PDFs, locally and without an account (German user interface)",
+      "tags": [
+        "annotation",
+        "digital-signature",
+        "ocr",
+        "pdf",
+        "pdf-editor",
+        "privacy",
+        "redaction"
+      ],
+      "category": "Security & Privacy",
+      "icon": {
+        "monogram": "FR",
+        "background": "#7C3AED",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "lightnet.lightbench",
       "name": "lightBench",
       "publisher": "lightnet multimedia gmbh",
@@ -165315,6 +167156,25 @@
       "icon": {
         "monogram": "CP",
         "background": "#C2410C",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "Limatura.Tess",
+      "name": "Tess",
+      "publisher": "Limatura",
+      "version": "1.0.2",
+      "description": "Send and fetch Tessera shares from a terminal, end-to-end encrypted when asked",
+      "tags": [
+        "cli",
+        "encryption",
+        "file-sharing",
+        "tessera"
+      ],
+      "category": "Security & Privacy",
+      "icon": {
+        "monogram": "TE",
+        "background": "#2563EB",
         "foreground": "#FFFFFF"
       }
     },
@@ -165814,6 +167674,28 @@
       "icon": {
         "monogram": "LI",
         "background": "#C2410C",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "LinkLoreSoftware.LinkLore",
+      "name": "LinkLore",
+      "publisher": "LinkLore Software",
+      "version": "2.10.422",
+      "description": "Find any photo, screenshot or PDF on your Windows PC by what's in it. Private and local.",
+      "tags": [
+        "local-first",
+        "memory",
+        "ocr",
+        "privacy",
+        "productivity",
+        "screenshots",
+        "search"
+      ],
+      "category": "Productivity",
+      "icon": {
+        "monogram": "LI",
+        "background": "#2563EB",
         "foreground": "#FFFFFF"
       }
     },
@@ -166547,6 +168429,27 @@
       }
     },
     {
+      "id": "LiteScribe.LiteScribe",
+      "name": "LiteScribe",
+      "publisher": "LiteScribe Ltd",
+      "version": "2.6.321",
+      "description": "AI meeting notes and transcription with no bot in the call.",
+      "tags": [
+        "ai",
+        "dictation",
+        "meeting-notes",
+        "productivity",
+        "speech-to-text",
+        "transcription"
+      ],
+      "category": "Productivity",
+      "icon": {
+        "monogram": "LI",
+        "background": "#BE123C",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "LiteXLTeam.LiteXL",
       "name": "Lite XL",
       "publisher": "Lite XL Team",
@@ -167001,7 +168904,7 @@
       "id": "lkurcak.gud",
       "name": "gud",
       "publisher": "lkurcak",
-      "version": "0.1.9",
+      "version": "0.1.11",
       "description": "Interactive git helper",
       "tags": [
         "cli",
@@ -167229,7 +169132,7 @@
       "id": "Loafer19.Vivi",
       "name": "Vivi",
       "publisher": "Loafer19",
-      "version": "0.16.8",
+      "version": "0.17.0",
       "description": "Fast, minimal media player built on mpv",
       "tags": [
         "media-player",
@@ -168309,7 +170212,7 @@
       "id": "lollipopkit.serverbox",
       "name": "ServerBox",
       "publisher": "lollipopkit",
-      "version": "1.0.2129",
+      "version": "1.0.2304",
       "description": "Server status and toolbox, with an SSH terminal, SFTP and container management",
       "tags": [
         "monitoring",
@@ -168323,6 +170226,29 @@
       "icon": {
         "monogram": "SE",
         "background": "#2563EB",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "lompii.lompii",
+      "name": "lompii",
+      "publisher": "lompii",
+      "version": "0.1.1",
+      "description": "A private visual library for everything that inspires you. Save from anywhere, find it by describing it.",
+      "tags": [
+        "bookmarks",
+        "design",
+        "image-organizer",
+        "inspiration",
+        "moodboard",
+        "offline",
+        "privacy",
+        "semantic-search"
+      ],
+      "category": "Design & Creation",
+      "icon": {
+        "monogram": "LO",
+        "background": "#7C3AED",
         "foreground": "#FFFFFF"
       }
     },
@@ -170871,6 +172797,30 @@
       }
     },
     {
+      "id": "LunaDock.LunaDock",
+      "name": "LunaDock",
+      "publisher": "LunaDock",
+      "version": "0.4.95",
+      "description": "A macOS-style dock, top menu bar and dynamic island that replace the Windows taskbar.",
+      "tags": [
+        "customization",
+        "desktop",
+        "dock",
+        "dynamic-island",
+        "launcher",
+        "macos",
+        "menu-bar",
+        "taskbar",
+        "widgets"
+      ],
+      "category": "Utilities",
+      "icon": {
+        "monogram": "LU",
+        "background": "#0F766E",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "LunarWerxs.SageThumbs2K",
       "name": "SageThumbs 2K",
       "publisher": "LunarWerx",
@@ -171127,7 +173077,7 @@
       "id": "LURIP.Boxjay",
       "name": "Boxjay",
       "publisher": "LURIP",
-      "version": "1.0.2896",
+      "version": "1.0.2906",
       "description": "Email client with a unified inbox, calendar, tasks and boards.",
       "tags": [
         "calendar",
@@ -172477,6 +174427,60 @@
       }
     },
     {
+      "id": "MADTOOLS.Madconfig",
+      "name": "Madconfig",
+      "publisher": "MADTOOLS",
+      "version": "1.5.1",
+      "description": "Network scanner for Windows that finds every device, IP camera and firewall on a LAN, maps the network and audits its security.",
+      "tags": [
+        "cctv",
+        "ip-camera",
+        "ip-scanner",
+        "lan-scanner",
+        "msp",
+        "network",
+        "network-map",
+        "network-scanner",
+        "port-scanner",
+        "security-audit",
+        "topology",
+        "wake-on-lan"
+      ],
+      "category": "Security & Privacy",
+      "icon": {
+        "monogram": "MA",
+        "background": "#7C3AED",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "MADTOOLS.MadPDF",
+      "name": "MadPDF",
+      "publisher": "MADTOOLS",
+      "version": "1.3.0",
+      "description": "Offline PDF editor for Windows in English and Arabic. Edit, sign, convert, OCR and protect PDFs without uploading them.",
+      "tags": [
+        "arabic",
+        "merge-pdf",
+        "ocr",
+        "offline",
+        "pdf",
+        "pdf-editor",
+        "pdf-reader",
+        "pdf-to-word",
+        "pdfa",
+        "redaction",
+        "sign-pdf",
+        "split-pdf"
+      ],
+      "category": "Productivity",
+      "icon": {
+        "monogram": "MA",
+        "background": "#7C3AED",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "MaestroSoft.MaestroAarsoppgjoer.2023",
       "name": "2023",
       "publisher": "MaestroSoft",
@@ -172543,7 +174547,7 @@
       "id": "maforget.ComicRackCE.Nightly",
       "name": "ComicRack Community Edition",
       "publisher": "maforget",
-      "version": "nightly-2d2e03a",
+      "version": "nightly-09f529a",
       "description": "A Community Edition for the legendary Comic Book Manager ComicRack. ComicRack is back from the dead.",
       "tags": [
         "comicrack"
@@ -172754,6 +174758,27 @@
       "icon": {
         "monogram": "TE",
         "background": "#2563EB",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "MAGOZ.MoneyMagic",
+      "name": "MoneyMagic",
+      "publisher": "MANUEL VICENTE GOZALBO MONTSERRAT",
+      "version": "0.9.2",
+      "description": "Finanzas personales para Windows, en español, con tus datos en tu equipo.",
+      "tags": [
+        "contabilidad",
+        "cuentas",
+        "finanzas",
+        "microsoft-money",
+        "personal-finance",
+        "presupuesto"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "MO",
+        "background": "#7C3AED",
         "foreground": "#FFFFFF"
       }
     },
@@ -173023,6 +175048,30 @@
       "icon": {
         "monogram": "MO",
         "background": "#047857",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "MailVault.MailVaultPro",
+      "name": "MailVault Pro",
+      "publisher": "MailVault",
+      "version": "0.2.1",
+      "description": "Local-first Microsoft 365 and Outlook email archiver to SQLite FTS5 and Obsidian Markdown.",
+      "tags": [
+        "archive",
+        "backup",
+        "email",
+        "markdown",
+        "microsoft-365",
+        "obsidian",
+        "offline",
+        "outlook",
+        "sqlite"
+      ],
+      "category": "Microsoft Tools",
+      "icon": {
+        "monogram": "MP",
+        "background": "#2563EB",
         "foreground": "#FFFFFF"
       }
     },
@@ -175128,6 +177177,32 @@
       }
     },
     {
+      "id": "MarkSPowell.VioLens",
+      "name": "VioLens",
+      "publisher": "VioLens",
+      "version": "1.0.0-rc.3",
+      "description": "Free, open source HTTPS debugging proxy and Fiddler Classic alternative for Windows, macOS and Linux.",
+      "tags": [
+        "debugging",
+        "fiddler",
+        "fiddler-alternative",
+        "har",
+        "http",
+        "http-debugger",
+        "https",
+        "network",
+        "proxy",
+        "saz",
+        "web-debugger"
+      ],
+      "category": "Development",
+      "icon": {
+        "monogram": "VI",
+        "background": "#7C3AED",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "MarkText.MarkText",
       "name": "MarkText",
       "publisher": "Jocs",
@@ -176814,8 +178889,11 @@
       "name": "Geppetto",
       "publisher": "Matthijs Groen",
       "version": "1.3.1",
-      "description": "Geppetto is a free and open animation tool to embed webGL animations in a web site.",
-      "tags": [],
+      "description": "A free and open animation tool to embed webGL animations in a web site.",
+      "tags": [
+        "webgl-animations",
+        "website-embedding-of-animations"
+      ],
       "category": "Design & Creation",
       "icon": {
         "monogram": "GE",
@@ -177561,7 +179639,7 @@
       "id": "MayDay.SnowApp",
       "name": "Snow App",
       "publisher": "MayDay",
-      "version": "0.6.9",
+      "version": "0.6.10",
       "description": "Developer-focused desktop workspace that integrates AI chat, terminal emulation, SSH remote management, Git tooling, and a built-in browser panel.",
       "tags": [
         "ai",
@@ -178070,7 +180148,7 @@
       "name": "Picto-Selector",
       "publisher": "M.C. van der Kooij",
       "version": "1.8.35",
-      "description": "Picto-Selector is a free tool for creating visual schedules.",
+      "description": "A free tool for creating visual schedules.",
       "tags": [
         "pictogram"
       ],
@@ -178212,6 +180290,25 @@
       }
     },
     {
+      "id": "Meauxsoft.MoSearch",
+      "name": "Mo-Search",
+      "publisher": "Meauxsoft",
+      "version": "26.1.0",
+      "description": "Full-text desktop search for Windows that indexes locally and ranks results in milliseconds.",
+      "tags": [
+        "desktop-search",
+        "full-text",
+        "index",
+        "search"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "MS",
+        "background": "#BE123C",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "Meazure.GuardianBrowser",
       "name": "Guardian Browser",
       "publisher": "Meazure Learning",
@@ -178247,6 +180344,27 @@
       "category": "Others",
       "icon": {
         "monogram": "AS",
+        "background": "#BE123C",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "mechanicsunlocked.phiwm",
+      "name": "phiwm",
+      "publisher": "mechanicsunlocked",
+      "version": "0.3.2",
+      "description": "Dwindle tiling window manager for Windows 11, halves clockwise, nothing to configure.",
+      "tags": [
+        "dwindle",
+        "hyprland",
+        "keyboard",
+        "tiling",
+        "tiling-window-manager",
+        "window-manager"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "PH",
         "background": "#BE123C",
         "foreground": "#FFFFFF"
       }
@@ -178545,6 +180663,27 @@
       }
     },
     {
+      "id": "MediSync.Dictate",
+      "name": "MediSync Dictate",
+      "publisher": "MediSync GmbH",
+      "version": "0.4.5",
+      "description": "Dictation for Windows and Mac that runs on your computer.",
+      "tags": [
+        "dictation",
+        "offline",
+        "productivity",
+        "speech-to-text",
+        "transcription",
+        "voice-typing"
+      ],
+      "category": "Productivity",
+      "icon": {
+        "monogram": "MD",
+        "background": "#4338CA",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "Medixant.RadiAntDICOMViewer",
       "name": "RadiAnt DICOM Viewer",
       "publisher": "Medixant",
@@ -178820,7 +180959,7 @@
       "id": "megamega39.doujin-player",
       "name": "doujin-player",
       "publisher": "megamega39",
-      "version": "0.3.3",
+      "version": "0.3.4",
       "description": "Desktop player for local doujin audio works with library, loop points, and sleep timer.",
       "tags": [
         "audio-player",
@@ -178858,6 +180997,26 @@
       "icon": {
         "monogram": "KA",
         "background": "#BE123C",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "MegaProxy.WindowsMegaProxy",
+      "name": "MegaProxy",
+      "publisher": "MegaProxy",
+      "version": "0.7.0",
+      "description": "Route Windows applications through HTTPS, SOCKS5, SSH and MASQUE proxies.",
+      "tags": [
+        "networking",
+        "proxy",
+        "socks5",
+        "ssh",
+        "tun"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "ME",
+        "background": "#C2410C",
         "foreground": "#FFFFFF"
       }
     },
@@ -179683,7 +181842,7 @@
       "id": "mercy123xz.Pulse",
       "name": "Pulse",
       "publisher": "Pulse",
-      "version": "1.2.4",
+      "version": "1.7.0",
       "description": "A fast, native music player for Windows, written in Rust.",
       "tags": [
         "audio",
@@ -179758,6 +181917,27 @@
       "icon": {
         "monogram": "AL",
         "background": "#047857",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "MertTopuz.Aktar",
+      "name": "Aktar",
+      "publisher": "Mert Topuz",
+      "version": "0.15.1",
+      "description": "Upload files and screenshots to your own S3-compatible storage and copy a shareable link.",
+      "tags": [
+        "cloudflare-r2",
+        "file-sharing",
+        "s3",
+        "screenshot",
+        "sharex-alternative",
+        "upload"
+      ],
+      "category": "Cloud & Storage",
+      "icon": {
+        "monogram": "AK",
+        "background": "#C2410C",
         "foreground": "#FFFFFF"
       }
     },
@@ -180157,7 +182337,7 @@
       "id": "MetalBear.mirrord",
       "name": "mirrord",
       "publisher": "MetalBear",
-      "version": "3.300.1",
+      "version": "3.301.0",
       "description": "Connect your local process and your cloud environment, and run local code in cloud conditions.",
       "tags": [
         "api",
@@ -180482,7 +182662,7 @@
       "id": "mg-chao.snow-shot",
       "name": "Snow Shot",
       "publisher": "Snow Apps",
-      "version": "1.9.8",
+      "version": "1.9.9",
       "description": "A screenshot utility for capturing, annotating, pinning, and recognizing screen content.",
       "tags": [
         "annotation",
@@ -180969,6 +183149,26 @@
       }
     },
     {
+      "id": "MichaelScrivo.OutlookOnTheDesktop",
+      "name": "Outlook on the Desktop",
+      "publisher": "Michael Scrivo",
+      "version": "5.8.1",
+      "description": "Pin a live Outlook calendar, inbox, tasks or any folder to your Windows desktop.",
+      "tags": [
+        "calendar",
+        "desktop",
+        "outlook",
+        "productivity",
+        "tasks"
+      ],
+      "category": "Productivity",
+      "icon": {
+        "monogram": "OO",
+        "background": "#2563EB",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "MichaelSolioz.Cometsnap",
       "name": "Cometsnap",
       "publisher": "Michael Solioz",
@@ -181162,6 +183362,26 @@
       "icon": {
         "monogram": "MI",
         "background": "#4338CA",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "MichalSarna.PenCreator",
+      "name": "PenCreator",
+      "publisher": "Michał Sarna",
+      "version": "1.3.2",
+      "description": "Pen plotter software with pens as layers, plot preview and G-code.",
+      "tags": [
+        "gcode",
+        "grbl",
+        "pen-plotter",
+        "plotter",
+        "svg"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "PE",
+        "background": "#0F766E",
         "foreground": "#FFFFFF"
       }
     },
@@ -181737,7 +183957,7 @@
       "id": "Microsoft.AppInstaller",
       "name": "App Installer",
       "publisher": "Microsoft Corporation",
-      "version": "1.29.380",
+      "version": "1.30.320",
       "description": "Microsoft App Installer lets you easily install Windows apps with a double-click. It also includes WinGet for powerful command-line app management.",
       "tags": [
         "command-line",
@@ -185853,7 +188073,7 @@
       "id": "Microsoft.IronPython.3",
       "name": "IronPython 3",
       "publisher": ".NET Foundation",
-      "version": "3.4.2.1000",
+      "version": "3.4.3.1000",
       "description": "The Python programming language for .NET",
       "tags": [
         "language",
@@ -187427,7 +189647,7 @@
       "id": "Microsoft.SafetyScanner",
       "name": "Microsoft Safety Scanner",
       "publisher": "Microsoft Corporation",
-      "version": "1.469.11.0",
+      "version": "1.469.15.0",
       "description": "A scan tool designed to find and remove malware from Windows computers. Download it and run a scan to find malware and try to reverse changes made by identified threats.",
       "tags": [
         "microsoft-defender-antivirus",
@@ -188566,7 +190786,7 @@
       "id": "Microsoft.Sysinternals.Suite",
       "name": "Sysinternals Suite",
       "publisher": "Sysinternals",
-      "version": "2026-10-15",
+      "version": "2026-12-15",
       "description": "Sysinternals Suite is a bundle of the Sysinternals utilities including Process Explorer, Process Monitor, Sysmon, Autoruns, ProcDump, all of the PsTools, and many more.",
       "tags": [
         "sysinternals"
@@ -189376,7 +191596,8 @@
         "vc",
         "vc++",
         "vcruntime140.dll",
-        "visual-c++"
+        "visual-c++",
+        "xp8bw25mr8vkkq"
       ],
       "category": "Microsoft Tools",
       "icon": {
@@ -191143,7 +193364,7 @@
       "id": "Microstockr.Desktopapp",
       "name": "Microstockr",
       "publisher": "Microstockr",
-      "version": "3.4.34",
+      "version": "3.4.35",
       "description": "Microstock photography made easy",
       "tags": [],
       "category": "Others",
@@ -191906,7 +194127,7 @@
       "id": "Milomilo777.WhisperTranscriberSuite",
       "name": "Whisper Transcriber Suite",
       "publisher": "translation-robot",
-      "version": "2.7.0",
+      "version": "2.8.0",
       "description": "Free transcription and subtitles for audio and video on your own computer, with speaker labels and link downloads.",
       "tags": [
         "audio-to-text",
@@ -192211,7 +194432,7 @@
       "id": "mingchen666.Reviva",
       "name": "Reviva",
       "publisher": "mingchen666",
-      "version": "1.6.1",
+      "version": "1.6.2",
       "description": "Local-first AI learning workspace — ask, note, review and create around your own materials. Wiki KB, Agents, Skills, creation tools.",
       "tags": [
         "agent",
@@ -192241,6 +194462,20 @@
       "icon": {
         "monogram": "MI",
         "background": "#4338CA",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "minhtrn98.EnvDeck",
+      "name": "EnvDeck",
+      "publisher": "Trần Công Minh",
+      "version": "0.5.0",
+      "description": "Manage Windows environment variables with versioned profiles, PATH support, backup, and restore.",
+      "tags": [],
+      "category": "Cloud & Storage",
+      "icon": {
+        "monogram": "EN",
+        "background": "#2563EB",
         "foreground": "#FFFFFF"
       }
     },
@@ -194667,6 +196902,26 @@
       }
     },
     {
+      "id": "Modhyt.Pexer",
+      "name": "Pexer",
+      "publisher": "Modhyt",
+      "version": "0.5.0-alpha",
+      "description": "GPU terminal host for Windows with panes, agent alerts and a built-in editor.",
+      "tags": [
+        "conpty",
+        "console",
+        "developer-tools",
+        "shell",
+        "terminal"
+      ],
+      "category": "System Tools",
+      "icon": {
+        "monogram": "PE",
+        "background": "#0F766E",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "ModOrganizer2.modorganizer",
       "name": "Mod Organizer",
       "publisher": "ModOrganizer2",
@@ -196486,6 +198741,26 @@
       }
     },
     {
+      "id": "mormitech.mormiprint",
+      "name": "mormiPrint",
+      "publisher": "mormitech",
+      "version": "1.0.0",
+      "description": "Scan pages of documents from network scanners into one PDF.",
+      "tags": [
+        "airscan",
+        "escl",
+        "pdf",
+        "scanner",
+        "scanning"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "MO",
+        "background": "#C2410C",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "morning-start.silk",
       "name": "silk",
       "publisher": "morning-start",
@@ -196846,7 +199121,7 @@
       "id": "MouseOS.MouseOS",
       "name": "MouseOS",
       "publisher": "MouseOS",
-      "version": "2.28.1",
+      "version": "2.29.0",
       "description": "Use your Android phone as the trackpad, keyboard and remote of this PC.",
       "tags": [
         "air-mouse",
@@ -207100,6 +209375,26 @@
       }
     },
     {
+      "id": "MPAssist.Realtime",
+      "name": "MPAssist Realtime",
+      "publisher": "MPAssist AG",
+      "version": "1.9.0",
+      "description": "Real-time speech-to-text dictation app for medical professionals.",
+      "tags": [
+        "dictation",
+        "healthcare",
+        "medical",
+        "speech-to-text",
+        "transcription"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "MR",
+        "background": "#2563EB",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "MPC-BE.MPC-BE",
       "name": "MPC-BE",
       "publisher": "MPC-BE Team",
@@ -207326,8 +209621,8 @@
       "id": "MrErrorSan.ThinkVisionControl",
       "name": "ThinkVision Control",
       "publisher": "MrErrorSan",
-      "version": "0.0.7",
-      "description": "Control a Lenovo ThinkVision P32p-20 monitor from Windows over DDC/CI - brightness, contrast, input, colour modes, presets and hotkeys. Unofficial.",
+      "version": "0.0.9",
+      "description": "Change your monitors' brightness, contrast, input and colour from your computer, over DDC/CI. One display or several, any brand. Unofficial.",
       "tags": [
         "brightness",
         "contrast",
@@ -207336,6 +209631,7 @@
         "display",
         "lenovo",
         "monitor",
+        "multi-monitor",
         "thinkvision"
       ],
       "category": "Others",
@@ -208882,10 +211178,10 @@
       "name": "Mupen64",
       "publisher": "Mupen64",
       "version": "0.5.1.0",
-      "description": "Mupen64 is a Nintendo 64 Emulator. Note that since this version is extremely outdated (2005), there are many much newer N64 emulators that have been made since.",
+      "description": "Mupen64 is a Nintendo 64 Emulator. Note that since this app is extremely outdated (2005), there are many much newer N64 emulators that have been made since.",
       "tags": [
-        "emulator",
         "n64",
+        "nintendo-64-emulator",
         "nintendo64"
       ],
       "category": "Others",
@@ -211015,7 +213311,7 @@
       "id": "napxlexn.AILimits",
       "name": "AI Limits",
       "publisher": "napxlexn",
-      "version": "0.7.0",
+      "version": "0.7.1",
       "description": "A tiny native Windows 11 overlay showing your AI provider usage limits.",
       "tags": [
         "ai",
@@ -211023,7 +213319,9 @@
         "claude",
         "codex",
         "copilot",
+        "cursor",
         "gemini",
+        "grok",
         "monitor",
         "overlay",
         "tray",
@@ -211500,6 +213798,23 @@
       "icon": {
         "monogram": "KL",
         "background": "#BE123C",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "Natdal.Natdal",
+      "name": "natdal",
+      "publisher": "Natdal",
+      "version": "0.2.0",
+      "description": "Your natdal account and apps, in the tray.",
+      "tags": [
+        "natdal",
+        "tray"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "NA",
+        "background": "#C2410C",
         "foreground": "#FFFFFF"
       }
     },
@@ -213896,6 +216211,27 @@
       }
     },
     {
+      "id": "NetherstoneHQ.Netherstone",
+      "name": "Netherstone",
+      "publisher": "Netherstone",
+      "version": "0.6.0-beta.2",
+      "description": "Your knowledge, set in stone.",
+      "tags": [
+        "excalidraw",
+        "knowledge-base",
+        "local-first",
+        "markdown",
+        "note-taking",
+        "offline-first"
+      ],
+      "category": "Productivity",
+      "icon": {
+        "monogram": "NE",
+        "background": "#BE123C",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "Nethesis.NethLink",
       "name": "NethLink",
       "publisher": "NethesisSRL",
@@ -214083,6 +216419,31 @@
       }
     },
     {
+      "id": "NetSarangComputer.Xcasca",
+      "name": "Xcasca",
+      "publisher": "NetSarang Computer, Inc.",
+      "version": "1.1.2",
+      "description": "SSH terminal and SFTP file transfer client",
+      "tags": [
+        "bash",
+        "iterm",
+        "putty",
+        "sftp",
+        "shell",
+        "ssh",
+        "telnet",
+        "terminal",
+        "xshell",
+        "zsh"
+      ],
+      "category": "System Tools",
+      "icon": {
+        "monogram": "XC",
+        "background": "#2563EB",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "Netsdk.RdpGuard",
       "name": "RdpGuard",
       "publisher": "Netsdk Software FZE",
@@ -214220,7 +216581,7 @@
       "id": "NetSurf.NetSurf",
       "name": "NetSurf",
       "publisher": "NetSurf",
-      "version": "3.12.0",
+      "version": "3.13.0",
       "description": "A multi-platform web browser for RISC OS, UNIX-like platforms (including Linux), Mac OS X, and more.",
       "tags": [
         "internet",
@@ -215091,6 +217452,20 @@
       "icon": {
         "monogram": "NE",
         "background": "#7C3AED",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "Nextcloud.Office",
+      "name": "Nextcloud Office",
+      "publisher": "Nextcloud GmbH",
+      "version": "9.3.8",
+      "description": "Edit files locally and collaborate with others through Nextcloud.",
+      "tags": [],
+      "category": "Productivity",
+      "icon": {
+        "monogram": "NO",
+        "background": "#047857",
         "foreground": "#FFFFFF"
       }
     },
@@ -216919,7 +219294,7 @@
       "id": "NimbusAgent.Nimbus",
       "name": "Nimbus",
       "publisher": "NimbusAgent",
-      "version": "12.25.0",
+      "version": "12.25.1",
       "description": "Local-first AI agent framework (headless gateway + CLI)",
       "tags": [
         "agent",
@@ -218424,8 +220799,8 @@
       "id": "nkdAgility.AzureDevOpsMigrationTools",
       "name": "Azure DevOps Migration Tools",
       "publisher": "naked Agility with Martin Hinshelwood & Co.",
-      "version": "16.3.3",
-      "description": "Azure DevOps Migration Tools allow you to migrate Teams, Backlogs, Tasks, Test Cases, and Plans & Suits from one Project to another in Azure DevOps / TFS both within the same Organization, and between Organizations.",
+      "version": "16.3.5",
+      "description": "Azure DevOps Migration Tools allow you to migrate Teams, Backlogs, Tasks, Test Cases, and Plans & Suites from one Project to another in Azure DevOps / TFS both within the same Organisation, and between Organisations.",
       "tags": [
         "azure-devops",
         "azure-devops-extension",
@@ -219479,7 +221854,7 @@
       "id": "NorseHorse.PGPony",
       "name": "PGPony",
       "publisher": "NorseHorse",
-      "version": "3.1.1",
+      "version": "4.0.1",
       "description": "OpenPGP for macOS, Linux and Windows.",
       "tags": [
         "encrypt",
@@ -220864,6 +223239,26 @@
       }
     },
     {
+      "id": "ntwind.DesktopRemote",
+      "name": "Desktop Remote",
+      "publisher": "NTWIND LLC",
+      "version": "1.0.1",
+      "description": "View, record, and control a paired computer's screen over Wi-Fi.",
+      "tags": [
+        "ntwind",
+        "remote-control",
+        "remote-desktop",
+        "screen-capture",
+        "screen-recording"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "DR",
+        "background": "#2563EB",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "ntwind.GalleryRemote",
       "name": "Gallery Remote",
       "publisher": "NTWIND LLC",
@@ -220936,6 +223331,46 @@
         "wake-on-lan"
       ],
       "category": "Others",
+      "icon": {
+        "monogram": "PR",
+        "background": "#047857",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "ntwind.PresentationRemote",
+      "name": "Presentation Remote",
+      "publisher": "NTWIND LLC",
+      "version": "1.0.1",
+      "description": "Present PDFs, photos, and documents on paired computers using your phone.",
+      "tags": [
+        "ntwind",
+        "pdf",
+        "presentation",
+        "remote",
+        "slideshow"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "PR",
+        "background": "#7C3AED",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "ntwind.PrintRemote",
+      "name": "Print Remote",
+      "publisher": "NTWIND LLC",
+      "version": "1.0.1",
+      "description": "Print to printers connected to a paired computer over your local network.",
+      "tags": [
+        "file-sharing",
+        "ntwind",
+        "printer",
+        "printing",
+        "remote"
+      ],
+      "category": "Cloud & Storage",
       "icon": {
         "monogram": "PR",
         "background": "#047857",
@@ -221058,6 +223493,26 @@
       "icon": {
         "monogram": "VS",
         "background": "#C2410C",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "ntwind.WebcamRemote",
+      "name": "Webcam Remote",
+      "publisher": "NTWIND LLC",
+      "version": "1.0.2",
+      "description": "View webcams, take photos, and record video on paired computers over Wi-Fi.",
+      "tags": [
+        "camera",
+        "ntwind",
+        "remote",
+        "video-recording",
+        "webcam"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "WR",
+        "background": "#2563EB",
         "foreground": "#FFFFFF"
       }
     },
@@ -221630,7 +224085,7 @@
       "id": "Nuphos.Nuphos",
       "name": "Nuphos",
       "publisher": "Nuphos, Inc.",
-      "version": "0.184.0",
+      "version": "0.185.0",
       "description": "Open source AI agent workspace that runs always-on agents on your Claude Code or Codex subscription.",
       "tags": [
         "agent",
@@ -222458,6 +224913,33 @@
       }
     },
     {
+      "id": "Nyxiontech.PDFTools",
+      "name": "Nyxiontech PDF Tools",
+      "publisher": "Nyxiontech",
+      "version": "1.1.0",
+      "description": "Twenty-five PDF and image tools that run on your own computer. No upload, no account, no internet needed.",
+      "tags": [
+        "compress-pdf",
+        "convert",
+        "merge-pdf",
+        "metadata",
+        "ocr",
+        "offline",
+        "pdf",
+        "pdf-editor",
+        "privacy",
+        "redact",
+        "signature",
+        "split-pdf"
+      ],
+      "category": "Security & Privacy",
+      "icon": {
+        "monogram": "NP",
+        "background": "#4338CA",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "NyxiYT.YTDownloadManager",
       "name": "Tapedeck",
       "publisher": "NyxiYT",
@@ -222899,7 +225381,7 @@
       "id": "OBSProject.OBSStudio.Pre-release",
       "name": "OBS Studio Beta",
       "publisher": "OBS Project",
-      "version": "32.0.0-rc1",
+      "version": "33.1.0-beta1",
       "description": "Free and open source software for video recording and live streaming.",
       "tags": [
         "foss",
@@ -223000,7 +225482,7 @@
       "id": "Ocenaudio.Ocenaudio",
       "name": "ocenaudio",
       "publisher": "Ocenaudio Team",
-      "version": "3.22.5",
+      "version": "3.22.6",
       "description": "ocenaudio is a cross-platform, easy to use, fast and functional audio editor.",
       "tags": [
         "audio",
@@ -223607,6 +226089,30 @@
       }
     },
     {
+      "id": "OdysseanLLC.AlphaDictate",
+      "name": "AlphaDictate",
+      "publisher": "Odyssean LLC",
+      "version": "0.17.0",
+      "description": "Press a shortcut, talk, and the text is pasted where you were typing. Speech recognition runs on your own GPU; audio is never uploaded.",
+      "tags": [
+        "accessibility",
+        "dictation",
+        "offline",
+        "privacy",
+        "speech-recognition",
+        "speech-to-text",
+        "transcription",
+        "voice-to-text",
+        "voice-typing"
+      ],
+      "category": "Security & Privacy",
+      "icon": {
+        "monogram": "AL",
+        "background": "#7C3AED",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "OEClassic.OEClassic",
       "name": "OE Classic",
       "publisher": "Infobyte",
@@ -223675,6 +226181,27 @@
       "icon": {
         "monogram": "AR",
         "background": "#C2410C",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "Offnote.Offnote",
+      "name": "Offnote",
+      "publisher": "Offnote",
+      "version": "1.0.0",
+      "description": "A scratchpad for notes you are going to throw away. Hotkey, type, done.",
+      "tags": [
+        "calculator",
+        "notepad",
+        "notes",
+        "plain-text",
+        "productivity",
+        "scratchpad"
+      ],
+      "category": "Productivity",
+      "icon": {
+        "monogram": "OF",
+        "background": "#7C3AED",
         "foreground": "#FFFFFF"
       }
     },
@@ -224436,7 +226963,7 @@
       "id": "Oleafly.Oleafly",
       "name": "Oleafly",
       "publisher": "Oleafly",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "description": "LaTeX and Typst editor with live collaboration and AI agents.",
       "tags": [
         "collaborate",
@@ -225581,6 +228108,32 @@
       }
     },
     {
+      "id": "OneMira.OneMiraDesktop",
+      "name": "OneMira Desktop",
+      "publisher": "OneMira",
+      "version": "1.0.25",
+      "description": "Local AI transcription, speaker labeling, Markdown Wiki, and MCP context companion for OneMira C1.",
+      "tags": [
+        "ai",
+        "local-ai",
+        "markdown",
+        "mcp",
+        "meeting-notes",
+        "note-taking",
+        "offline",
+        "speech-to-text",
+        "transcription",
+        "voice-recorder",
+        "wiki"
+      ],
+      "category": "Productivity",
+      "icon": {
+        "monogram": "OD",
+        "background": "#047857",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "OnePartRain.Buckets",
       "name": "Buckets",
       "publisher": "Buckets",
@@ -225985,6 +228538,27 @@
       }
     },
     {
+      "id": "Ontiqo.Sonalize",
+      "name": "Sonalize",
+      "publisher": "Ontiqo Pty Ltd",
+      "version": "1.0.7.0",
+      "description": "Compares two songs by harmony, melody, rhythm, sound and shared audio, and shows where they match.",
+      "tags": [
+        "audio-analysis",
+        "cover-song",
+        "music",
+        "music-similarity",
+        "sample-detection",
+        "song-comparison"
+      ],
+      "category": "Multimedia",
+      "icon": {
+        "monogram": "SO",
+        "background": "#0F766E",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "OO-Software.AppBuster",
       "name": "O&O AppBuster",
       "publisher": "O&O Software GmbH",
@@ -226151,11 +228725,13 @@
       "name": "O&O DiskImage Premium",
       "publisher": "O&O Software GmbH",
       "version": "23.2.26060",
-      "description": "Creates full or incremental system images and enables recovery of entire PCs or individual files with just a few clicks.",
+      "description": "Backs up entire PCs, drives or individual files and restores them in a few clicks, even if Windows no longer starts.",
       "tags": [
         "Backup Software",
+        "Cloud Backup",
         "Data Protection",
         "Disaster Recovery",
+        "Drive Cloning",
         "File Backup",
         "System Backup",
         "System Recovery"
@@ -226172,12 +228748,12 @@
       "name": "O&O DiskRecovery",
       "publisher": "O&O Software GmbH",
       "version": "14.0.17",
-      "description": "Professional data recovery tool that locates and restores lost or deleted files using advanced algorithms.",
+      "description": "Recovers deleted files from hard drives, partitions and USB sticks, even after emptying the Recycle Bin or formatting.",
       "tags": [
         "Data Recovery",
-        "Data Restoration",
+        "Deep Scan",
         "File Recovery",
-        "Storage",
+        "Recover Deleted Files",
         "Undelete"
       ],
       "category": "Others",
@@ -226588,7 +229164,7 @@
       "id": "OpenAI.ChatGPT",
       "name": "ChatGPT",
       "publisher": "OpenAI",
-      "version": "26.1218.6710.0",
+      "version": "26.1218.14179.0",
       "description": "Bring ChatGPT to your desktop with ChatGPT Work and Codex, plus context from your email, screenshots, files, and anything on your screen.",
       "tags": [
         "agent",
@@ -228909,7 +231485,7 @@
       "id": "OpenMedia.4KVideoDownloaderPlus",
       "name": "4K Video Downloader+",
       "publisher": "InterPromo GMBH",
-      "version": "26.4.1.409",
+      "version": "26.4.3.413",
       "description": "Download video and audio from YouTube and similar services.",
       "tags": [
         "downloader",
@@ -229545,7 +232121,7 @@
       "id": "OpenSCAD.OpenSCAD.Nightly",
       "name": "OpenSCAD (Nightly)",
       "publisher": "The OpenSCAD Developers",
-      "version": "2026.12.27",
+      "version": "2026.12.29",
       "description": "OpenSCAD is software for creating solid 3D CAD objects.",
       "tags": [
         "3d",
@@ -231424,7 +234000,7 @@
       "id": "OrchestratorInc.AgentOrchestrator",
       "name": "Agent Orchestrator",
       "publisher": "Orchestrator.inc",
-      "version": "0.16.2",
+      "version": "0.16.3",
       "description": "Run and supervise teams of coding agents from planning to merge.",
       "tags": [
         "agent",
@@ -231887,6 +234463,25 @@
       "icon": {
         "monogram": "BW",
         "background": "#4338CA",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "Orynex.Orynex",
+      "name": "Orynex",
+      "publisher": "Orynex",
+      "version": "1.20.0",
+      "description": "A Windows 11 desktop assistant that answers, acts on the machine and keeps what it learns on the machine.",
+      "tags": [
+        "ai",
+        "assistant",
+        "desktop-assistant",
+        "llm"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "OR",
+        "background": "#047857",
         "foreground": "#FFFFFF"
       }
     },
@@ -232495,7 +235090,7 @@
       "id": "Outcasts.Fuseforks",
       "name": "Outcasts Fuseforks",
       "publisher": "Outcasts",
-      "version": "0.9.2",
+      "version": "0.9.3",
       "description": "Desktop multi-agent AI orchestration - connect agents into workflows, delegate tasks in parallel, and integrate MCP tools.",
       "tags": [
         "agent",
@@ -233406,11 +236001,10 @@
       "name": "Oxolan",
       "publisher": "Oxolan",
       "version": "1.6.4",
-      "description": "LAN file sharing for Windows and Mac offices - no cloud.",
+      "description": "Remote control and file sharing for the PCs on your own network, with no cloud in between.",
       "tags": [
         "cross-platform",
         "file-sharing",
-        "file-sync",
         "file-transfer",
         "lan",
         "large-files",
@@ -233422,6 +236016,7 @@
         "offline",
         "p2p",
         "peer-to-peer",
+        "remote-control",
         "smb-alternative"
       ],
       "category": "Cloud & Storage",
@@ -236353,7 +238948,7 @@
       "id": "payhereinc.PayhereSeller",
       "name": "Payhere Seller",
       "publisher": "payhere inc.",
-      "version": "3.7.8",
+      "version": "3.7.9",
       "description": "Payhere Seller for desktop",
       "tags": [],
       "category": "Others",
@@ -236410,7 +239005,7 @@
       "id": "PaytaLab.PassOrder",
       "name": "Pass Order",
       "publisher": "PaytaLab",
-      "version": "3.5.4.0",
+      "version": "3.5.5.0",
       "description": "Relay for Pass Order",
       "tags": [],
       "category": "Others",
@@ -239910,6 +242505,28 @@
       }
     },
     {
+      "id": "PixaLabs.PixaFind",
+      "name": "PixaFind",
+      "publisher": "PixaLabs",
+      "version": "0.8.0",
+      "description": "Local AI file search. Find photos, documents and files by what is in them, on your own PC.",
+      "tags": [
+        "ai",
+        "desktop-search",
+        "file-search",
+        "offline",
+        "photo-search",
+        "search",
+        "semantic-search"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "PI",
+        "background": "#2563EB",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "PixCake.PixCake",
       "name": "PixCake",
       "publisher": "PixCake",
@@ -243360,7 +245977,7 @@
       "id": "PowerUserZ.OpenTokenUsage",
       "name": "OpenTokenUsage",
       "publisher": "PowerUserZ",
-      "version": "0.10.1",
+      "version": "0.10.2",
       "description": "Track all your AI coding subscription usage from the Windows system tray.",
       "tags": [
         "ai",
@@ -244992,6 +247609,27 @@
       "icon": {
         "monogram": "BT",
         "background": "#7C3AED",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "Proaltes.ProAlSat",
+      "name": "ProAlSat Agent",
+      "publisher": "Proaltes",
+      "version": "0.3.39",
+      "description": "Windows'ta CPU, RAM, VRAM, ekran kartı ve diski gerçek yük altında ölçer; sonucu QR kodlu rapora yazar. Ücretsizdir, onay olmadan veri toplamaz.",
+      "tags": [
+        "disk",
+        "donanim-testi",
+        "ekran-karti",
+        "fps",
+        "ram",
+        "vram"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "PA",
+        "background": "#047857",
         "foreground": "#FFFFFF"
       }
     },
@@ -246888,6 +249526,28 @@
       "icon": {
         "monogram": "UI",
         "background": "#047857",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "PubStudio.PubStudio",
+      "name": "PubStudio",
+      "publisher": "PubStudio",
+      "version": "1.0.7",
+      "description": "Desktop publishing for Windows that opens, edits and prints Microsoft Publisher .pub files.",
+      "tags": [
+        "desktop-publishing",
+        "flyer",
+        "newsletter",
+        "pub",
+        "pub-to-pdf",
+        "pub-viewer",
+        "publisher"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "PU",
+        "background": "#C2410C",
         "foreground": "#FFFFFF"
       }
     },
@@ -249419,6 +252079,31 @@
       }
     },
     {
+      "id": "QoreDB.QoreDB",
+      "name": "QoreDB",
+      "publisher": "QoreDB",
+      "version": "0.1.41",
+      "description": "Desktop database client for SQL and NoSQL databases.",
+      "tags": [
+        "clickhouse",
+        "database",
+        "duckdb",
+        "mongodb",
+        "mysql",
+        "nosql",
+        "postgresql",
+        "redis",
+        "sql",
+        "sqlite"
+      ],
+      "category": "Development",
+      "icon": {
+        "monogram": "QO",
+        "background": "#BE123C",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "QPDF.QPDF",
       "name": "QPDF",
       "publisher": "QPDF",
@@ -250586,6 +253271,27 @@
       }
     },
     {
+      "id": "Quierapro.Quiera",
+      "name": "Quiera",
+      "publisher": "Quiera contributors",
+      "version": "0.1.5",
+      "description": "A Dynamic Island for Windows",
+      "tags": [
+        "clipboard",
+        "dynamic-island",
+        "launcher",
+        "lyrics",
+        "music",
+        "productivity"
+      ],
+      "category": "Utilities",
+      "icon": {
+        "monogram": "QU",
+        "background": "#047857",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "QuietHoursSoftware.MemoryScreenSaverPlus",
       "name": "Memory Screen Saver Plus",
       "publisher": "Quiet Hours Software",
@@ -250961,6 +253667,33 @@
       "icon": {
         "monogram": "QV",
         "background": "#2563EB",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "qwen.qwen-code.desktop",
+      "name": "Qwen Code Desktop",
+      "publisher": "QwenLM",
+      "version": "0.26.1",
+      "description": "Official desktop app for Qwen Code",
+      "tags": [
+        "agentic",
+        "ai",
+        "ai-agent",
+        "ai-coding",
+        "cli",
+        "coding-agent",
+        "developer-tools",
+        "llm",
+        "mcp",
+        "qwen",
+        "terminal",
+        "typescript"
+      ],
+      "category": "Development",
+      "icon": {
+        "monogram": "QC",
+        "background": "#047857",
         "foreground": "#FFFFFF"
       }
     },
@@ -251924,7 +254657,7 @@
       "id": "RainbowRobotics.RBQ.Nightly",
       "name": "RBQ Nightly",
       "publisher": "Rainbow Robotics",
-      "version": "1.2612.1.1862",
+      "version": "1.2612.1.1974",
       "description": "Controller app for the RBQ quadruped robot (nightly build)",
       "tags": [
         "controller",
@@ -251943,7 +254676,7 @@
       "id": "Rainmeter.Rainmeter",
       "name": "Rainmeter",
       "publisher": "Rainmeter",
-      "version": "5.0.2.5423",
+      "version": "5.0.3.5430",
       "description": "Desktop Customization Tool",
       "tags": [
         "gadget",
@@ -253005,6 +255738,28 @@
       }
     },
     {
+      "id": "Rapidemo.Rapidemo",
+      "name": "Rapidemo",
+      "publisher": "Tim Konieczny",
+      "version": "1.34.0",
+      "description": "Screen recorder for Windows that adds zooms, cursor smoothing and subtitles automatically.",
+      "tags": [
+        "demo",
+        "screen-capture",
+        "screen-recorder",
+        "screen-recording",
+        "screencast",
+        "tutorial",
+        "video"
+      ],
+      "category": "Multimedia",
+      "icon": {
+        "monogram": "RA",
+        "background": "#C2410C",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "RapidFixEastTexas.RapidFixPCOptimizer",
       "name": "RapidFix PC Optimizer",
       "publisher": "RapidFix East Texas",
@@ -253149,6 +255904,23 @@
       "icon": {
         "monogram": "RX",
         "background": "#4338CA",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "Ratgirl.Thoughtfall",
+      "name": "Thoughtfall",
+      "publisher": "ratgirl",
+      "version": "0.2.0",
+      "description": "A quiet local diary for thoughts as they happen.",
+      "tags": [
+        "diary",
+        "journal"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "TH",
+        "background": "#2563EB",
         "foreground": "#FFFFFF"
       }
     },
@@ -253508,7 +256280,7 @@
       "id": "Rayforge.Rayforge",
       "name": "Rayforge",
       "publisher": "Samuel Abels",
-      "version": "1.13.0",
+      "version": "1.15.0",
       "description": "A desktop application for laser cutting and engraving",
       "tags": [
         "cnc",
@@ -255368,8 +258140,8 @@
       "version": "1.5.0",
       "description": "Sega Dreamcast emulator that can render games in HD and 4K.",
       "tags": [
-        "dreamcast",
-        "emulator"
+        "dreamcast-emulator",
+        "sega-dreamcast"
       ],
       "category": "Gaming",
       "icon": {
@@ -256128,6 +258900,26 @@
       }
     },
     {
+      "id": "RelytWorks.Naytto",
+      "name": "Naytto",
+      "publisher": "Relyt Works LLC",
+      "version": "0.1.36",
+      "description": "Use your own Windows PC from a web browser anywhere, as if you were sitting in front of it.",
+      "tags": [
+        "remote-access",
+        "remote-control",
+        "remote-desktop",
+        "screen-sharing",
+        "unattended-access"
+      ],
+      "category": "Browsers",
+      "icon": {
+        "monogram": "NA",
+        "background": "#C2410C",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "Rem0o.FanControl",
       "name": "FanControl",
       "publisher": "Remi Mercier Software Inc",
@@ -256704,6 +259496,28 @@
       }
     },
     {
+      "id": "ReplayRyan.Uoink",
+      "name": "Uoink",
+      "publisher": "ReplayRyan",
+      "version": "3.12.0",
+      "description": "Save the YouTube videos, podcasts and articles you study. Your AI searches them and cites the timestamp.",
+      "tags": [
+        "ai",
+        "markdown",
+        "mcp",
+        "podcast",
+        "research",
+        "transcript",
+        "youtube"
+      ],
+      "category": "Multimedia",
+      "icon": {
+        "monogram": "UO",
+        "background": "#047857",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "Replit.Replit",
       "name": "Replit",
       "publisher": "Replit",
@@ -257247,10 +260061,10 @@
       "description": "A headless terminal emulator that keeps isatty() returning true.",
       "tags": [
         "console",
-        "emulator",
         "headless-console",
+        "isatty",
         "pty",
-        "terminal",
+        "terminal-emulator",
         "tui"
       ],
       "category": "Others",
@@ -257748,7 +260562,7 @@
       "id": "rgdevment.CoPanda",
       "name": "CoPanda",
       "publisher": "rgdevment",
-      "version": "3.17.0",
+      "version": "3.18.0",
       "description": "Local-first clipboard manager. Searchable history of text, images and files that stays on your PC. No ads, no account.",
       "tags": [
         "clipboard",
@@ -257809,7 +260623,7 @@
       "id": "rgdevment.Tisty",
       "name": "Tisty",
       "publisher": "rgdevment",
-      "version": "1.60.0",
+      "version": "1.61.0",
       "description": "Shared working memory for you and your AI agent: notes, documents and tasks in local Markdown, with an MCP server for Claude Code, GitHub Copilot, Codex and Cursor.",
       "tags": [
         "ai-agent",
@@ -258265,6 +261079,26 @@
       }
     },
     {
+      "id": "richie-rich90454.agent-db-doctor",
+      "name": "agent-db-doctor",
+      "publisher": "richie-rich90454",
+      "version": "1.0.0",
+      "description": "A doctor for AI coding agent databases.",
+      "tags": [
+        "ai",
+        "database",
+        "developer-tools",
+        "diagnostics",
+        "sqlite"
+      ],
+      "category": "Development",
+      "icon": {
+        "monogram": "AD",
+        "background": "#0F766E",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "richscripts.JavaScriptObfuscator",
       "name": "JavaScript Obfuscator",
       "publisher": "richscripts inc",
@@ -258497,6 +261331,28 @@
       }
     },
     {
+      "id": "RidoyFarhad.Unhoard",
+      "name": "Unhoard",
+      "publisher": "Ridoy Farhad",
+      "version": "0.1.0",
+      "description": "See what is filling your drive, what each thing is, and how to remove it safely.",
+      "tags": [
+        "cleanup",
+        "disk-space",
+        "disk-usage",
+        "go",
+        "svelte",
+        "wails",
+        "windows"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "UN",
+        "background": "#2563EB",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "RightNow-AI.OpenFang",
       "name": "OpenFang",
       "publisher": "RightNow AI, Inc.",
@@ -258678,6 +261534,27 @@
       "icon": {
         "monogram": "RO",
         "background": "#047857",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "RigwiseNL.Rigwise",
+      "name": "Rigwise",
+      "publisher": "Rigwise",
+      "version": "1.2.0",
+      "description": "Shows what slows down your gaming PC, what you can speed up for free and which upgrade gives the most fps.",
+      "tags": [
+        "benchmark",
+        "bottleneck",
+        "gaming",
+        "hardware",
+        "pc",
+        "upgrade"
+      ],
+      "category": "Gaming",
+      "icon": {
+        "monogram": "RI",
+        "background": "#7C3AED",
         "foreground": "#FFFFFF"
       }
     },
@@ -260007,6 +262884,24 @@
       "icon": {
         "monogram": "LI",
         "background": "#047857",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "RNGDesenvolvimento.Remvya",
+      "name": "Remvya",
+      "publisher": "RNG Desenvolvimento",
+      "version": "0.2.0",
+      "description": "Remote access to another computer, with the right keyboard across layouts, direct connection, sound and clipboard.",
+      "tags": [
+        "remote-access",
+        "remote-desktop",
+        "support"
+      ],
+      "category": "Utilities",
+      "icon": {
+        "monogram": "RE",
+        "background": "#BE123C",
         "foreground": "#FFFFFF"
       }
     },
@@ -261510,7 +264405,7 @@
       "id": "roeehrl.hopsesh",
       "name": "hopsesh",
       "publisher": "roeehrl",
-      "version": "0.6.4",
+      "version": "0.12.2",
       "description": "Move Claude Code and Codex sessions between machines and agents",
       "tags": [
         "claude-code",
@@ -263712,7 +266607,7 @@
       "id": "Ruffle.Ruffle.Nightly",
       "name": "Ruffle (Nightly)",
       "publisher": "Ruffle",
-      "version": "0.4.0.26180",
+      "version": "0.9.0.26363",
       "description": "A Flash Player emulator written in Rust.",
       "tags": [
         "emulator",
@@ -264037,7 +266932,7 @@
       "id": "RunTheWall.Constly",
       "name": "Constly",
       "publisher": "Run The Wall",
-      "version": "4.22.2",
+      "version": "4.23.1",
       "description": "A WYSIWYG Markdown editor that renders as you type and never rewrites a byte you didn't touch.",
       "tags": [
         "editor",
@@ -264438,7 +267333,7 @@
       "id": "Rustle3D.Rustle3D",
       "name": "Rustle3D",
       "publisher": "The Rustle3D authors",
-      "version": "26.12.15",
+      "version": "26.12.28",
       "description": "Draft sewing patterns, sew them and drape them on a body in 3D.",
       "tags": [
         "3d",
@@ -264905,6 +267800,29 @@
       "category": "Productivity",
       "icon": {
         "monogram": "QU",
+        "background": "#4338CA",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "S3Agents.eKirana",
+      "name": "e-Kirana",
+      "publisher": "S3 Agents",
+      "version": "2026.1102.130",
+      "description": "Billing, stock and home delivery for kirana shops.",
+      "tags": [
+        "billing",
+        "grocery",
+        "gst",
+        "inventory",
+        "kirana",
+        "pos",
+        "retail",
+        "shop"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "EK",
         "background": "#4338CA",
         "foreground": "#FFFFFF"
       }
@@ -268002,10 +270920,31 @@
       }
     },
     {
+      "id": "sasou-web.Mira",
+      "name": "Mira",
+      "publisher": "sasou-web",
+      "version": "0.9.8",
+      "description": "A cinema-style Jellyfin client for Windows, with mpv built in.",
+      "tags": [
+        "jellyfin",
+        "media-player",
+        "movies",
+        "mpv",
+        "video",
+        "watch-together"
+      ],
+      "category": "Multimedia",
+      "icon": {
+        "monogram": "MI",
+        "background": "#BE123C",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "sasselin.tcanvas",
       "name": "tcanvas",
       "publisher": "Sebastien Asselin",
-      "version": "0.1.0",
+      "version": "0.2.1",
       "description": "WSL terminals as cards on an infinite canvas.",
       "tags": [
         "canvas",
@@ -268391,6 +271330,27 @@
       "icon": {
         "monogram": "WI",
         "background": "#C2410C",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "SawirStudio.LazySVN",
+      "name": "LazySVN",
+      "publisher": "Sawir Studio",
+      "version": "0.4.2",
+      "description": "LazyGit-style terminal UI for Subversion (SVN).",
+      "tags": [
+        "cli",
+        "subversion",
+        "svn",
+        "terminal",
+        "tui",
+        "version-control"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "LA",
+        "background": "#4338CA",
         "foreground": "#FFFFFF"
       }
     },
@@ -269175,6 +272135,27 @@
       "icon": {
         "monogram": "SE",
         "background": "#7C3AED",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "SCIENindustries.RadiacodeCompanion",
+      "name": "Radiacode Companion",
+      "publisher": "SCIENindustries",
+      "version": "0.1.1",
+      "description": "Unofficial open-source companion app for RadiaCode radiation detectors.",
+      "tags": [
+        "dosimeter",
+        "gamma-spectrometer",
+        "geiger-counter",
+        "radiacode",
+        "radiation",
+        "spectrum"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "RC",
+        "background": "#C2410C",
         "foreground": "#FFFFFF"
       }
     },
@@ -270343,13 +273324,37 @@
       "id": "SeasaltAI.SeaMeetSnapRecorder",
       "name": "SeaMeet Snap Recorder",
       "publisher": "Seasalt.ai",
-      "version": "6.7.1",
+      "version": "6.7.2",
       "description": "SeaMeet: record screen and audio, take screenshot and OCR, and transcribe meetings.",
       "tags": [],
       "category": "Others",
       "icon": {
         "monogram": "SS",
         "background": "#BE123C",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "Seayora.Bridge",
+      "name": "Seayora Bridge",
+      "publisher": "Seayora",
+      "version": "1.8.8",
+      "description": "Connects the security cameras on your network to Seayora.",
+      "tags": [
+        "camera",
+        "cctv",
+        "nvr",
+        "onvif",
+        "property-management",
+        "rtsp",
+        "security",
+        "surveillance",
+        "video"
+      ],
+      "category": "Security & Privacy",
+      "icon": {
+        "monogram": "SB",
+        "background": "#4338CA",
         "foreground": "#FFFFFF"
       }
     },
@@ -271656,6 +274661,28 @@
       }
     },
     {
+      "id": "SENPRINTS.WorldTivi",
+      "name": "World Tivi",
+      "publisher": "SENPRINTS LLC",
+      "version": "1.0.3",
+      "description": "Simple, fast IPTV player for your own M3U playlists, Xtream Codes and Stalker portals. Provides no channels or content.",
+      "tags": [
+        "iptv",
+        "m3u",
+        "player",
+        "stalker",
+        "tv",
+        "xmltv",
+        "xtream"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "WT",
+        "background": "#047857",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "SenseTime.ads-cli",
       "name": "ads-cli",
       "publisher": "Beijing Sensetime Technology Development Co., Ltd.",
@@ -272572,7 +275599,7 @@
       "id": "SerZhyAle.StreamsPlayer",
       "name": "STREAMS Player",
       "publisher": "SerZhyAle",
-      "version": "26.1213.0121",
+      "version": "26.1217.1751",
       "description": "Browse internet radio and live video in a focused Windows stream catalog.",
       "tags": [
         "ip-camera",
@@ -273153,6 +276180,28 @@
       "icon": {
         "monogram": "WH",
         "background": "#4338CA",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "ShakeelIrfan.EmojiAnywhere",
+      "name": "Emoji Anywhere",
+      "publisher": "Shakeel Irfan",
+      "version": "0.1.0",
+      "description": "Discord style emoji autocomplete for Windows. Type :fire: and get 🔥.",
+      "tags": [
+        "autocomplete",
+        "discord",
+        "emoji",
+        "keyboard",
+        "productivity",
+        "shortcodes",
+        "tray"
+      ],
+      "category": "Productivity",
+      "icon": {
+        "monogram": "EA",
+        "background": "#BE123C",
         "foreground": "#FFFFFF"
       }
     },
@@ -273989,8 +277038,8 @@
       "version": "0.38",
       "description": "An emulator of the Sega Saturn video game console.",
       "tags": [
-        "emulator",
-        "segasaturn"
+        "sega-saturn-emulator",
+        "segasaturnemulator"
       ],
       "category": "Gaming",
       "icon": {
@@ -274893,6 +277942,23 @@
       }
     },
     {
+      "id": "SiakHooi.FiboPlanner",
+      "name": "FiboPlanner",
+      "publisher": "Siak Hooi",
+      "version": "0.8.0",
+      "description": "Single-binary web server for real-time planning poker",
+      "tags": [
+        "FiboPlanner",
+        "PlanningPoker"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "FI",
+        "background": "#047857",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "SiakHooi.JexlExecutor",
       "name": "JexlExecutor",
       "publisher": "Siak Hooi",
@@ -274972,7 +278038,7 @@
       "id": "SiarheiKuchuk.BUtil",
       "name": "BUtil",
       "publisher": "Siarhei Kuchuk",
-      "version": "2026.11.22",
+      "version": "2026.12.28",
       "description": "Incremental file backup, folder sync, and restore. Deduplication, schedules, and photo import. Local folder, NAS, S3, SFTP, or WebDAV. No account and no ads.",
       "tags": [
         "deduplication version history",
@@ -274991,10 +278057,29 @@
       }
     },
     {
+      "id": "SiarheiKuchuk.ConferenceAudioRecorder",
+      "name": "Conference Audio Recorder",
+      "publisher": "Siarhei Kuchuk",
+      "version": "2026.11.14",
+      "description": "First, select audio devices that are used in conference software you'd like to record.",
+      "tags": [
+        "conference recorder",
+        "microphone speaker",
+        "mp3",
+        "teams viber skype"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "CA",
+        "background": "#C2410C",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "SiarheiKuchuk.FtpsServer",
       "name": "FTPS Server",
       "publisher": "Siarhei Kuchuk",
-      "version": "2026.11.13",
+      "version": "2026.12.28",
       "description": "Run a secure FTP server and share files on your local network, with no ads.",
       "tags": [
         "file-sharing",
@@ -276088,6 +279173,26 @@
       }
     },
     {
+      "id": "SilviuVlasceanu.AnthropicProxyRSWin",
+      "name": "Anthropic-Proxy-RS-Win",
+      "publisher": "Silviu Vlasceanu",
+      "version": "1.6.1",
+      "description": "Native Windows settings app for an Anthropic-to-OpenAI API proxy.",
+      "tags": [
+        "anthropic",
+        "api",
+        "developer-tools",
+        "openai",
+        "proxy"
+      ],
+      "category": "Development",
+      "icon": {
+        "monogram": "AP",
+        "background": "#0F766E",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "SimbaTechnologies.SimbaODBCDriverforGoogleBigQuery",
       "name": "Simba ODBC Driver for Google BigQuery",
       "publisher": "Simba Technologies",
@@ -276381,7 +279486,7 @@
       "id": "SimonThorpe.Octomon",
       "name": "octomon",
       "publisher": "Simon Thorpe",
-      "version": "0.12.1",
+      "version": "0.12.2",
       "description": "Btop-style terminal network monitor: latency, bandwidth, and Wi-Fi signal",
       "tags": [
         "bandwidth",
@@ -276519,7 +279624,7 @@
       "id": "SimplyCA.Typeless",
       "name": "Typeless",
       "publisher": "Simply CA LLC",
-      "version": "2.17.0",
+      "version": "2.18.0",
       "description": "Speak, don't type",
       "tags": [
         "dictate",
@@ -277694,7 +280799,7 @@
       "id": "skyhook-io.Radar",
       "name": "Radar",
       "publisher": "skyhook-io",
-      "version": "1.25.0",
+      "version": "1.25.1",
       "description": "Make sense of a live Kubernetes cluster - topology, events, Helm, GitOps, image internals, audits - over two surfaces: a UI optimized for humans, and an MCP server optimized for AI agents. Open source, on your laptop or in your cluster.",
       "tags": [
         "argocd",
@@ -278730,6 +281835,29 @@
       }
     },
     {
+      "id": "Smarteknoloji.Whisperlane",
+      "name": "Whisperlane",
+      "publisher": "Smarteknoloji",
+      "version": "0.8.6",
+      "description": "Hold a key, talk, and it is typed - local-first dictation for Windows.",
+      "tags": [
+        "dictation",
+        "local-first",
+        "privacy",
+        "productivity",
+        "speech",
+        "speech-to-text",
+        "voice",
+        "whisper"
+      ],
+      "category": "Productivity",
+      "icon": {
+        "monogram": "WH",
+        "background": "#2563EB",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "smartfrigde.Legcord",
       "name": "Legcord",
       "publisher": "smartfrigde",
@@ -279006,7 +282134,7 @@
       "id": "smirsyad.Downtrail",
       "name": "Downtrail",
       "publisher": "smirsyad",
-      "version": "0.5.7",
+      "version": "0.6.1",
       "description": "Fast multi-connection download manager with an animated interface and a browser extension.",
       "tags": [
         "accelerator",
@@ -279794,9 +282922,15 @@
       "name": "Annotator",
       "publisher": "snijderlab",
       "version": "1.2.1",
-      "description": "Discover the depths of your spectra one spectrum at a time",
+      "description": "Discover the depths of your spectra one spectrum at a time.",
       "tags": [
-        "spectrum"
+        "casanovo",
+        "maxnovo-de-novo",
+        "proteoscape",
+        "spectra",
+        "spectrums",
+        "π-helixnovo",
+        "π-primenovo"
       ],
       "category": "Others",
       "icon": {
@@ -279871,6 +283005,26 @@
       "version": "2.1",
       "description": "Sniptool is a screen capture tool that lets you capture one or more selected areas on your desktop and save it with optional annotations.",
       "tags": [],
+      "category": "Others",
+      "icon": {
+        "monogram": "SN",
+        "background": "#0F766E",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "SnishaperTeam.SniShaper",
+      "name": "SniShaper",
+      "publisher": "SnishaperTeam",
+      "version": "1.30.3.3",
+      "description": "Windows local proxy tool with ECH injection, TLS fragmentation, QUIC connection rebuilding and lightweight server relay.",
+      "tags": [
+        "ech",
+        "mitm",
+        "network",
+        "proxy",
+        "tls"
+      ],
       "category": "Others",
       "icon": {
         "monogram": "SN",
@@ -279975,7 +283129,7 @@
       "id": "Snowflake.CortexCode",
       "name": "Cortex Code",
       "publisher": "Snowflake Inc.",
-      "version": "2.2.2",
+      "version": "2.2.3",
       "description": "Accelerate your data lifecycle with Cortex Code, a Snowflake-native AI coding agent. Simplify data engineering, ML, and agent-building with natural language.",
       "tags": [
         "code",
@@ -285677,6 +288831,27 @@
       }
     },
     {
+      "id": "Source191.Cader",
+      "name": "Cader",
+      "publisher": "Source191",
+      "version": "0.21.0",
+      "description": "Cader keeps every Claude Code session on Windows in one place: one tab that lists every session on the machine, rings when one needs you, and opens any of them in its own coloured tab.",
+      "tags": [
+        "claude",
+        "claude-code",
+        "git-worktree",
+        "terminal",
+        "windows",
+        "windows-terminal"
+      ],
+      "category": "Microsoft Tools",
+      "icon": {
+        "monogram": "CA",
+        "background": "#047857",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "SourceBox.SearchBox",
       "name": "SearchBox",
       "publisher": "SourceBox LLC",
@@ -285751,7 +288926,7 @@
       "id": "Sourcegraph.Amp",
       "name": "Amp CLI",
       "publisher": "Sourcegraph, Inc.",
-      "version": "0.0.1798488040-g0490f4",
+      "version": "0.0.1798502459-gb9954b",
       "description": "The frontier coding agent for your terminal and editor.",
       "tags": [
         "agent",
@@ -285840,7 +289015,7 @@
       "id": "SouthboundSoftware.Matteshot",
       "name": "Matteshot",
       "publisher": "Southbound Software",
-      "version": "0.21.0",
+      "version": "0.22.0",
       "description": "Free, open source Windows screenshot and screen recording tool that turns one PrtScn into six polished, ready-to-paste looks.",
       "tags": [
         "annotation",
@@ -286483,6 +289658,26 @@
       "icon": {
         "monogram": "SP",
         "background": "#047857",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "SpecStream.SpecStream",
+      "name": "SpecStream",
+      "publisher": "SpecStream",
+      "version": "0.1.0",
+      "description": "The live web data engine.",
+      "tags": [
+        "api",
+        "data-extraction",
+        "datasets",
+        "web-data",
+        "web-search"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "SP",
+        "background": "#2563EB",
         "foreground": "#FFFFFF"
       }
     },
@@ -287782,7 +290977,7 @@
       "id": "Squirrels.AirParrot3",
       "name": "AirParrot 3",
       "publisher": "Squirrels LLC",
-      "version": "3.1.11",
+      "version": "3.1.12",
       "description": "Advanced screen-mirroring and media-streaming software that enables Windows and macOS devices to mirror and cast displays to Apple TV, Chromecast, and other receivers.",
       "tags": [],
       "category": "Multimedia",
@@ -288236,7 +291431,7 @@
       "id": "StablyAI.Orca",
       "name": "Orca",
       "publisher": "stablyai",
-      "version": "1.4.325",
+      "version": "1.4.326",
       "description": "Ship 100x With The Agent IDE",
       "tags": [
         "agent",
@@ -290779,7 +293974,7 @@
       "id": "SteveTheKiller.Killendar",
       "name": "Killendar",
       "publisher": "Steve the Killer",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "description": "Encrypted calendar for Windows. Install or run portable. GPLv3. No account, no sync, no telemetry.",
       "tags": [
         "calendar",
@@ -290800,10 +293995,37 @@
       }
     },
     {
+      "id": "SteveTheKiller.KillerBench",
+      "name": "KillerBench",
+      "publisher": "Steve the Killer",
+      "version": "2.0.0",
+      "description": "Windows diagnostics, guarded repairs, and maintenance tools with readable reports and command-line support.",
+      "tags": [
+        "cli",
+        "csharp",
+        "developer-tools",
+        "diagnostics",
+        "dotnet",
+        "maintenance",
+        "repair",
+        "retro",
+        "system-administration",
+        "troubleshooting",
+        "windows",
+        "wpf"
+      ],
+      "category": "Development",
+      "icon": {
+        "monogram": "KI",
+        "background": "#C2410C",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "SteveTheKiller.KillerNotes",
       "name": "KillerNotes",
       "publisher": "Steve the Killer",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "description": "A searchable, encrypted notepad for techs - rich text, inline images, real tables, full-text search, and tear-off .knote sharing.",
       "tags": [
         "csharp",
@@ -290833,7 +294055,7 @@
       "id": "SteveTheKiller.KillerPDF",
       "name": "KillerPDF",
       "publisher": "Steve the Killer",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "description": "PDF editor for Windows that also reads EPUB and DjVu. No account, no subscription, no telemetry.",
       "tags": [
         "djvu",
@@ -290860,7 +294082,7 @@
       "id": "SteveTheKiller.KillerScan",
       "name": "KillerScan",
       "publisher": "Steve the Killer",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "description": "Open-source network scanner for Windows with device discovery, port scanning, service identification and live monitoring.",
       "tags": [
         "arp",
@@ -290889,8 +294111,8 @@
       "id": "SteveTheKiller.KillerShell",
       "name": "KillerShell",
       "publisher": "Steve the Killer",
-      "version": "1.8.2",
-      "description": "Open-source file manager for Windows with tiled panes, a terminal, a text editor, file search, system administration tools and an optional taskbar and desktop.",
+      "version": "1.8.3",
+      "description": "Free and open-source Windows shell for power users and admins, with a file manager, terminals, a text editor, search, and administration tools.",
       "tags": [
         "csharp",
         "dotnet",
@@ -290920,7 +294142,7 @@
       "id": "SteveTheKiller.KillerShot",
       "name": "KillerShot",
       "publisher": "Steve the Killer",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "description": "Encrypted screenshot album and screen capture tool, with an editor, text search inside pictures and MP4 or GIF recording.",
       "tags": [
         "encrypted",
@@ -291751,7 +294973,7 @@
       "id": "Streetwriters.Notesnook",
       "name": "Notesnook",
       "publisher": "Streetwriters",
-      "version": "3.4.14",
+      "version": "3.4.15",
       "description": "A fully end-to-end encrypted note taking alternative to Evernote.",
       "tags": [
         "asp-net-core",
@@ -293390,7 +296612,7 @@
       "id": "sunuuc.mpv-AnimeFusion",
       "name": "mpv-AnimeFusion",
       "publisher": "sunuuc",
-      "version": "1.3.8",
+      "version": "1.3.9",
       "description": "A Windows anime player built on mpv with AI upscaling, frame interpolation, danmaku, and Bangumi sync.",
       "tags": [
         "anime",
@@ -293600,7 +296822,7 @@
       "id": "SuperGness.Codey",
       "name": "Codey",
       "publisher": "SuperGness",
-      "version": "1.8.1",
+      "version": "1.8.2",
       "description": "An enhancement launcher for the Codex desktop client",
       "tags": [
         "agent",
@@ -293796,7 +297018,7 @@
       "id": "SurcoApp.Surco",
       "name": "Surco",
       "publisher": "Surco App",
-      "version": "1.58.0",
+      "version": "1.59.0",
       "description": "Free track organizer for DJs",
       "tags": [
         "audio",
@@ -294393,6 +297615,26 @@
       }
     },
     {
+      "id": "Swarmfile.Desktop",
+      "name": "Swarmfile",
+      "publisher": "Swarmfile",
+      "version": "0.3.16",
+      "description": "Mount your Swarmfile repositories as a native drive and sync them with the hub.",
+      "tags": [
+        "collaboration",
+        "drive",
+        "file-sync",
+        "git",
+        "swarmfile"
+      ],
+      "category": "Development",
+      "icon": {
+        "monogram": "SW",
+        "background": "#BE123C",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "SwastikSagar.sFirewall.PreRelease",
       "name": "sFirewall",
       "publisher": "Swastik Sagar",
@@ -294403,6 +297645,29 @@
       "icon": {
         "monogram": "SF",
         "background": "#7C3AED",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "swe-mux.swe-mux",
+      "name": "swe-mux",
+      "publisher": "swe-mux",
+      "version": "0.2.9",
+      "description": "Run your coding agents together. Know which ones need you.",
+      "tags": [
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "opencode",
+        "tailscale",
+        "terminal",
+        "terminal-multiplexer"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "SM",
+        "background": "#2563EB",
         "foreground": "#FFFFFF"
       }
     },
@@ -294607,6 +297872,27 @@
       "icon": {
         "monogram": "ST",
         "background": "#7C3AED",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "SwiftWin.SwiftWin",
+      "name": "SwiftWin",
+      "publisher": "SwiftWin",
+      "version": "0.1.1",
+      "description": "Build, run and test SwiftUI iPhone apps on Windows, on your real iPhone, with no Mac.",
+      "tags": [
+        "ios",
+        "iphone",
+        "mcp",
+        "swift",
+        "swiftui",
+        "xcode-alternative"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "SW",
+        "background": "#C2410C",
         "foreground": "#FFFFFF"
       }
     },
@@ -295000,6 +298286,26 @@
       "icon": {
         "monogram": "S6",
         "background": "#047857",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "Symmatrics.Symmatrics",
+      "name": "Symmatrics",
+      "publisher": "Symmatrics, Inc.",
+      "version": "1.5.13",
+      "description": "Secure zero-trust network access client for Symmatrics organizations.",
+      "tags": [
+        "network",
+        "security",
+        "vpn",
+        "zero-trust",
+        "ztna"
+      ],
+      "category": "Security & Privacy",
+      "icon": {
+        "monogram": "SY",
+        "background": "#7C3AED",
         "foreground": "#FFFFFF"
       }
     },
@@ -295653,7 +298959,7 @@
       "id": "Synology.ImageAssistant",
       "name": "Synology Image Assistant",
       "publisher": "Synology Inc.",
-      "version": "1.0.3-76",
+      "version": "1.0.4-87",
       "description": "A desktop app that generates image previews and compressed videos of formats such as HEIC photos and HEVC videos, ensuring proper display of Synology Photos files on any devices",
       "tags": [
         "nas",
@@ -296245,6 +299551,49 @@
       }
     },
     {
+      "id": "t21dev.Porter",
+      "name": "Porter",
+      "publisher": "t21 dev",
+      "version": "0.7.1",
+      "description": "See which process holds a port, and stop it.",
+      "tags": [
+        "developer-tools",
+        "localhost",
+        "network",
+        "port",
+        "process-manager",
+        "tauri"
+      ],
+      "category": "Development",
+      "icon": {
+        "monogram": "PO",
+        "background": "#BE123C",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "t21dev.TurboReader",
+      "name": "Turbo Reader",
+      "publisher": "t21 dev",
+      "version": "0.32.0",
+      "description": "A fast, small RSS reader.",
+      "tags": [
+        "atom",
+        "feed-reader",
+        "mcp",
+        "news",
+        "reader",
+        "rss",
+        "tauri"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "TR",
+        "background": "#0F766E",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "T3Tools.T3Code",
       "name": "T3 Code",
       "publisher": "T3 Tools",
@@ -296340,7 +299689,7 @@
       "id": "t8y2.Motty",
       "name": "Motty",
       "publisher": "t8y2",
-      "version": "0.5.15",
+      "version": "0.5.16",
       "description": "Native desktop SSH workspace: terminal, SFTP/SCP, port forwarding, VNC and RDP desktops, and an AI assistant in one window.",
       "tags": [
         "ai",
@@ -297330,7 +300679,7 @@
       "id": "TandemHealth.Tandem",
       "name": "Tandem",
       "publisher": "Tandem",
-      "version": "2026.12.23",
+      "version": "2026.12.29",
       "description": "Enables Tandem to work fully for video/phone calls (by capturing patient audio) and enables transfer to local medical record systems.",
       "tags": [],
       "category": "Others",
@@ -297936,6 +301285,27 @@
       "icon": {
         "monogram": "CL",
         "background": "#7C3AED",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "TAPATCH.DeadCenter",
+      "name": "DeadCenter",
+      "publisher": "TAPATCH",
+      "version": "1.0.1",
+      "description": "Custom crosshair overlay for any game - pick from 14 shapes or draw your own pixel by pixel, add an emoji or picture, and hide it from streams. Never touches the game.",
+      "tags": [
+        "crosshair",
+        "crosshair-overlay",
+        "custom-crosshair",
+        "fps",
+        "gaming",
+        "overlay"
+      ],
+      "category": "Gaming",
+      "icon": {
+        "monogram": "DE",
+        "background": "#4338CA",
         "foreground": "#FFFFFF"
       }
     },
@@ -300575,6 +303945,27 @@
       }
     },
     {
+      "id": "TektonSoftware.SigDek",
+      "name": "SigDek",
+      "publisher": "Tekton Software",
+      "version": "0.1.2",
+      "description": "Records what AI coding agents do on your machine, for your team's audit evidence.",
+      "tags": [
+        "ai",
+        "audit",
+        "claude-code",
+        "compliance",
+        "cursor",
+        "soc2"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "SI",
+        "background": "#2563EB",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "tekumara.gh-doctor",
       "name": "GitHub Doctor",
       "publisher": "tekumara",
@@ -302347,6 +305738,27 @@
       }
     },
     {
+      "id": "TerminalLynx.TerminalLynx",
+      "name": "TerminalLynx",
+      "publisher": "Derek",
+      "version": "1.2.0",
+      "description": "Local-first SSH connection manager with embedded terminal, SFTP, port forwarding, and serverless P2P sync.",
+      "tags": [
+        "devops",
+        "sftp",
+        "ssh",
+        "ssh-client",
+        "sysadmin",
+        "terminal"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "TE",
+        "background": "#7C3AED",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "Terminals.Terminals",
       "name": "Terminals",
       "publisher": "Robert Chartier",
@@ -303346,6 +306758,27 @@
       "icon": {
         "monogram": "TI",
         "background": "#0F766E",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "TFC.Keyware",
+      "name": "Keyware",
+      "publisher": "TFC",
+      "version": "1.3.5",
+      "description": "Remap any key or mouse button with tap/hold actions, app-specific profiles and an AI binder.",
+      "tags": [
+        "hotkeys",
+        "keyboard",
+        "macros",
+        "mouse",
+        "remap",
+        "remapper"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "KE",
+        "background": "#BE123C",
         "foreground": "#FFFFFF"
       }
     },
@@ -305414,7 +308847,7 @@
       "id": "TheRepublic.Tenax",
       "name": "Tenax CLI",
       "publisher": "The Republic",
-      "version": "0.22.2",
+      "version": "0.22.4",
       "description": "Command line for Tenax, Kubernetes backups and point-in-time restore for Postgres, MySQL and volumes.",
       "tags": [
         "backup",
@@ -305888,7 +309321,7 @@
       "id": "Thinkery.LeanCTX",
       "name": "LeanCTX",
       "publisher": "Thinkery AG",
-      "version": "3.12.30",
+      "version": "3.12.31",
       "description": "Context gateway for AI systems that selects and compresses the context an agent reads before it reaches the model.",
       "tags": [
         "agent",
@@ -306945,6 +310378,29 @@
       }
     },
     {
+      "id": "Threadlines.Threadlines",
+      "name": "Threadlines",
+      "publisher": "Threadlines",
+      "version": "0.10.1",
+      "description": "Desktop app for Claude Code, Codex and other coding agents.",
+      "tags": [
+        "ai",
+        "claude-code",
+        "codex",
+        "coding-agent",
+        "cursor",
+        "developer-tools",
+        "git",
+        "opencode"
+      ],
+      "category": "Development",
+      "icon": {
+        "monogram": "TH",
+        "background": "#0F766E",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "Threebit.OutaStory",
       "name": "OutaStory",
       "publisher": "ThreeB IT GmbH",
@@ -307204,7 +310660,7 @@
       "id": "Thunder.Thunder",
       "name": "迅雷",
       "publisher": "迅雷网络技术有限公司",
-      "version": "25.1.60.1786",
+      "version": "25.1.74.1831",
       "description": "Broadband Download, Thunder in a Flash!",
       "tags": [
         "bittorrent",
@@ -308196,6 +311652,31 @@
       }
     },
     {
+      "id": "TimelineScan.FrontBackScanner",
+      "name": "FrontBack Scanner",
+      "publisher": "Timeline Scan",
+      "version": "1.7",
+      "description": "Batch photo scanning for flatbeds. Every print on the glass is saved as its own cropped, straightened file, with its back paired to its front.",
+      "tags": [
+        "batch-scanning",
+        "crop",
+        "digitize",
+        "flatbed",
+        "photo-scanner",
+        "photo-scanning",
+        "photos",
+        "scanner",
+        "scanning",
+        "wia"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "FS",
+        "background": "#BE123C",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "Timely.Memory",
       "name": "Memory",
       "publisher": "timelyapp",
@@ -308632,6 +312113,27 @@
       "icon": {
         "monogram": "ME",
         "background": "#2563EB",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "tinhthanh.Vetgo",
+      "name": "Vetgo",
+      "publisher": "tinhthanh",
+      "version": "0.3.31-fork.18",
+      "description": "Run coding agents on your own machines and watch them from one desktop app.",
+      "tags": [
+        "ai",
+        "claude-code",
+        "coding-agents",
+        "developer-tools",
+        "tmux",
+        "wsl"
+      ],
+      "category": "Development",
+      "icon": {
+        "monogram": "VE",
+        "background": "#4338CA",
         "foreground": "#FFFFFF"
       }
     },
@@ -309151,7 +312653,7 @@
       "id": "tnunamak.Clawmeter",
       "name": "Clawmeter",
       "publisher": "Tim Nunamaker",
-      "version": "0.70.12",
+      "version": "0.70.15",
       "description": "System tray and CLI quota meter for AI coding tools.",
       "tags": [
         "ai",
@@ -311302,7 +314804,7 @@
       "id": "Tracer-Cloud.OpenSRE",
       "name": "OpenSRE",
       "publisher": "Tracer",
-      "version": "0.1.2026.12.28",
+      "version": "0.1.2026.12.29",
       "description": "Open-source CLI agent that investigates failing CI/CD pipelines, traces the root cause and pushes a fix for you to review.",
       "tags": [
         "agent",
@@ -311880,6 +315382,20 @@
       "icon": {
         "monogram": "LI",
         "background": "#7C3AED",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "Traycer.Desktop",
+      "name": "Traycer",
+      "publisher": "Traycer AI",
+      "version": "1.5.4",
+      "description": "Open-source desktop app for orchestrating coding agents with shared context, collaboration, and cross-device sync.",
+      "tags": [],
+      "category": "Others",
+      "icon": {
+        "monogram": "TR",
+        "background": "#0F766E",
         "foreground": "#FFFFFF"
       }
     },
@@ -315387,6 +318903,27 @@
       }
     },
     {
+      "id": "UmydoSolutions.ATLBuddy",
+      "name": "ATL Buddy",
+      "publisher": "UmyDo Solutions",
+      "version": "1.0.0",
+      "description": "Lab management for Atal Tinkering Labs - students, inventory, projects, grants and NITI Aayog reports, stored locally.",
+      "tags": [
+        "atl",
+        "education",
+        "inventory",
+        "lab",
+        "makerspace",
+        "stem"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "AB",
+        "background": "#0F766E",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "Unboom.Unboom",
       "name": "Unboom",
       "publisher": "Unboom",
@@ -317030,6 +320567,27 @@
       }
     },
     {
+      "id": "Urraca.UrracaPDF",
+      "name": "Urraca PDF",
+      "publisher": "Urraca PDF",
+      "version": "1.7.2",
+      "description": "Offline Windows PDF tool to merge, split by size, OCR, redact, sign, stamp, extract tables, and convert to Word locally.",
+      "tags": [
+        "ocr",
+        "offline",
+        "pdf",
+        "pdf-converter",
+        "pdf-editor",
+        "privacy"
+      ],
+      "category": "Security & Privacy",
+      "icon": {
+        "monogram": "UP",
+        "background": "#4338CA",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "urwithajit9.evnx",
       "name": "evnx",
       "publisher": "Ajit Kumar",
@@ -317226,6 +320784,25 @@
       "icon": {
         "monogram": "UP",
         "background": "#047857",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "Usini.Bete",
+      "name": "Bête",
+      "publisher": "usini",
+      "version": "0.5.24",
+      "description": "A free-form board for organizing notes, images, links and app shortcuts.",
+      "tags": [
+        "board",
+        "bookmarks",
+        "notes",
+        "productivity"
+      ],
+      "category": "Productivity",
+      "icon": {
+        "monogram": "BÊ",
+        "background": "#2563EB",
         "foreground": "#FFFFFF"
       }
     },
@@ -317731,6 +321308,44 @@
       "icon": {
         "monogram": "白描",
         "background": "#0F766E",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "UzType.UzType",
+      "name": "UzType",
+      "publisher": "UzType",
+      "version": "0.1.6",
+      "description": "Type the new Uzbek Latin letters (ş, ç, ö, ğ) in any Windows app.",
+      "tags": [
+        "alphabet",
+        "keyboard",
+        "typing",
+        "uzbek"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "UZ",
+        "background": "#BE123C",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "V0Visualizer.V0Visualizer",
+      "name": "V0 Visualizer",
+      "publisher": "V0 Visualizer",
+      "version": "0.7.0",
+      "description": "Your music, on your desktop.",
+      "tags": [
+        "discord",
+        "last-fm",
+        "music",
+        "stats"
+      ],
+      "category": "Multimedia",
+      "icon": {
+        "monogram": "VV",
+        "background": "#7C3AED",
         "foreground": "#FFFFFF"
       }
     },
@@ -318940,6 +322555,26 @@
       }
     },
     {
+      "id": "VectorRilke.qBittorrent-arm64",
+      "name": "qBittorrent Native ARM64",
+      "publisher": "Vector Rilke",
+      "version": "5.3.0",
+      "description": "Unofficial native Windows ARM64 build of qBittorrent, compiled from upstream source. Single portable executable, no installer.",
+      "tags": [
+        "arm64",
+        "qbittorrent",
+        "torrent",
+        "windows-on-arm",
+        "woa"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "QN",
+        "background": "#047857",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "Veeam.VeeamAgent",
       "name": "Veeam Agent for Microsoft Windows",
       "publisher": "Veeam",
@@ -319714,6 +323349,28 @@
       }
     },
     {
+      "id": "VertoLabs.DeskMagic",
+      "name": "DeskMagic",
+      "publisher": "VertoLabs",
+      "version": "1.0.0",
+      "description": "Ask your screen anything. Shake your cursor, point at anything on screen, and ask Claude, ChatGPT or Gemini about it.",
+      "tags": [
+        "ai",
+        "ai-assistant",
+        "chatgpt",
+        "claude",
+        "gemini",
+        "productivity",
+        "screenshot"
+      ],
+      "category": "Productivity",
+      "icon": {
+        "monogram": "DE",
+        "background": "#7C3AED",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "VeryGoodSoftware.MarkdownStyle",
       "name": "markdown-style",
       "publisher": "Very Good Software",
@@ -320029,7 +323686,7 @@
       "id": "Vicinae.Vicinae",
       "name": "Vicinae",
       "publisher": "Vicinae",
-      "version": "0.31.2",
+      "version": "0.31.3",
       "description": "A focused launcher for your desktop - native, fast, extensible.",
       "tags": [
         "clipboard-manager",
@@ -320446,6 +324103,20 @@
       }
     },
     {
+      "id": "Vido.Vido",
+      "name": "Vido",
+      "publisher": "Vido Contributors",
+      "version": "1.3.0",
+      "description": "Free, open-source game clipper for Windows. One hotkey saves your last moments instantly, sorted by game and ready to paste into Discord. Built-in editor, GPU encoding, ~30 MB idle RAM. No account, no cloud, no ads, no telemetry.",
+      "tags": [],
+      "category": "Gaming",
+      "icon": {
+        "monogram": "VI",
+        "background": "#2563EB",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "VidyasagarAcademy.9-zip",
       "name": "9-zip",
       "publisher": "Vidyasagar Academy",
@@ -320778,6 +324449,25 @@
       }
     },
     {
+      "id": "VinnovateIT.LatchCLI",
+      "name": "Latch CLI",
+      "publisher": "VinnovateIT",
+      "version": "1.5.0",
+      "description": "Automatic VIT hostel Wi-Fi login from the terminal",
+      "tags": [
+        "cli",
+        "network",
+        "vit",
+        "wifi"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "LC",
+        "background": "#047857",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "Vinyas.WattAWidget",
       "name": "WattAWidget",
       "publisher": "Vinyas",
@@ -320836,6 +324526,31 @@
       "icon": {
         "monogram": "DI",
         "background": "#BE123C",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "ViralMint.ViralMint",
+      "name": "ViralMint",
+      "publisher": "openclaw-easy",
+      "version": "1.3.1",
+      "description": "Open-source video pipeline (clipper, AI video & more) for content creators.",
+      "tags": [
+        "ai-video",
+        "captions",
+        "clipper",
+        "content-creation",
+        "ffmpeg",
+        "short-form-video",
+        "video-downloader",
+        "video-editing",
+        "whisper",
+        "youtube"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "VI",
+        "background": "#2563EB",
         "foreground": "#FFFFFF"
       }
     },
@@ -322288,7 +326003,7 @@
       "id": "Vitzso.OpenFit",
       "name": "OpenFit",
       "publisher": "OpenFit contributors",
-      "version": "0.1.10",
+      "version": "0.1.11",
       "description": "Private, self-hosted fitness tracker with a local AI coach.",
       "tags": [
         "calorie-counter",
@@ -326590,7 +330305,7 @@
       "id": "VovSoft.VCFEditor",
       "name": "Vovsoft VCF Editor",
       "publisher": "VOVSOFT",
-      "version": "3.4.0.0",
+      "version": "3.5.0.0",
       "description": "Vovsoft VCF Editor is a powerful, offline tool designed for managing and editing vCard files (VCF) on Windows.",
       "tags": [
         "Editor",
@@ -329242,7 +332957,7 @@
       "id": "wasmCloud.wash",
       "name": "wash",
       "publisher": "wasmCloud",
-      "version": "2.14.0",
+      "version": "2.14.1",
       "description": "The wasmCloud Shell (wash) - a CLI for building, running, and managing WebAssembly components and wasmCloud applications.",
       "tags": [
         "cli",
@@ -330269,6 +333984,29 @@
       }
     },
     {
+      "id": "Webstarted.Toolbox",
+      "name": "Webstarted Toolbox",
+      "publisher": "Webstarted",
+      "version": "0.309.0",
+      "description": "A free all-in-one system tray app with widgets.",
+      "tags": [
+        "clipboard",
+        "developer-tools",
+        "keep-awake",
+        "notes",
+        "productivity",
+        "timer",
+        "tray",
+        "widgets"
+      ],
+      "category": "Productivity",
+      "icon": {
+        "monogram": "WT",
+        "background": "#0F766E",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "Webstudio.Webstudio",
       "name": "Webstudio",
       "publisher": "Webstudio",
@@ -330464,6 +334202,28 @@
       "icon": {
         "monogram": "WP",
         "background": "#047857",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "WellDone.WellSnap",
+      "name": "WellSnap",
+      "publisher": "WellDone",
+      "version": "0.3.3",
+      "description": "Free open-source screenshot tool with arrows, blur and numbered callouts.",
+      "tags": [
+        "annotation",
+        "blur",
+        "open-source",
+        "print-screen",
+        "screen-capture",
+        "screenshot",
+        "snipping-tool"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "WE",
+        "background": "#C2410C",
         "foreground": "#FFFFFF"
       }
     },
@@ -332917,9 +336677,9 @@
     },
     {
       "id": "WinFsp.WinFsp.Beta",
-      "name": "WinFsp 2024 Beta2",
+      "name": "WinFsp 2026 Beta5",
       "publisher": "Navimatics LLC",
-      "version": "2.1.24255",
+      "version": "2.2.26286",
       "description": "Windows File System Proxy - FUSE for Windows",
       "tags": [
         "sshfs",
@@ -333927,7 +337687,7 @@
       "id": "Wiremux.Wiremux",
       "name": "Wiremux",
       "publisher": "Wiremux",
-      "version": "0.12.7",
+      "version": "0.12.9",
       "description": "Wiremux maps Chat Completions, Messages, Responses, Gemini, and Converse through one IR.",
       "tags": [
         "anthropic",
@@ -334859,6 +338619,27 @@
       "icon": {
         "monogram": "WO",
         "background": "#0F766E",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "WMP.SpeedBump",
+      "name": "SpeedBump",
+      "publisher": "WMP",
+      "version": "0.4.5.1",
+      "description": "A Java-based extensible toolbox for downloads, and media processing.",
+      "tags": [
+        "download-manager",
+        "downloader",
+        "java",
+        "media-processing",
+        "toolbox",
+        "torrent"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "SP",
+        "background": "#7C3AED",
         "foreground": "#FFFFFF"
       }
     },
@@ -337194,6 +340975,29 @@
       }
     },
     {
+      "id": "WPCSolutions.ScreenGauge",
+      "name": "ScreenGauge",
+      "publisher": "WPC Solutions",
+      "version": "1.0.0",
+      "description": "Measure anything on your screen, pixel by pixel. ScreenGauge freezes your monitors and gives you four tools: measure the gap between edges, fit a box around content, read the exact color of a pixel, and capture what you need as an image.",
+      "tags": [
+        "color-picker",
+        "eyedropper",
+        "magnifier",
+        "measure",
+        "pixel",
+        "ruler",
+        "screen-ruler",
+        "screenshot"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "SC",
+        "background": "#0F766E",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "WPD.WPD",
       "name": "WPD",
       "publisher": "WPD",
@@ -337737,7 +341541,7 @@
       "id": "xAI.GrokBot",
       "name": "Grok Bot",
       "publisher": "SpaceXAI",
-      "version": "1.15.1",
+      "version": "1.16.0",
       "description": "AI teammates that use your tools, learn your workflows, and get real work done 24/7.",
       "tags": [
         "agent",
@@ -337758,7 +341562,7 @@
       "id": "xAI.GrokBuild",
       "name": "Grok Build CLI",
       "publisher": "xAI Corp.",
-      "version": "1.0.121",
+      "version": "1.0.122",
       "description": "A powerful new coding agent and CLI for complex coding work.",
       "tags": [
         "agent",
@@ -338916,6 +342720,30 @@
       "icon": {
         "monogram": "YM",
         "background": "#0F766E",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "xiaolai.VMark",
+      "name": "VMark",
+      "publisher": "xiaolai",
+      "version": "1.1.6",
+      "description": "The plain-text workspace where humans and AI collaborate",
+      "tags": [
+        "ai",
+        "cjk",
+        "local-first",
+        "markdown",
+        "markdown-editor",
+        "mcp",
+        "mermaid",
+        "text-editor",
+        "wysiwyg"
+      ],
+      "category": "Utilities",
+      "icon": {
+        "monogram": "VM",
+        "background": "#7C3AED",
         "foreground": "#FFFFFF"
       }
     },
@@ -340778,6 +344606,24 @@
       "icon": {
         "monogram": "MA",
         "background": "#2563EB",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "Xssistant.Deckhand",
+      "name": "Deckhand",
+      "publisher": "Xssistant",
+      "version": "0.9.60",
+      "description": "A rule-based file organiser for Windows.",
+      "tags": [
+        "automation",
+        "file-management",
+        "file-organiser"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "DE",
+        "background": "#7C3AED",
         "foreground": "#FFFFFF"
       }
     },
@@ -342667,7 +346513,7 @@
       "id": "yetone.Alma",
       "name": "Alma",
       "publisher": "yetone",
-      "version": "0.4.3178",
+      "version": "0.4.3187",
       "description": "A beautiful desktop application that unifies your AI experience. Seamlessly switch between OpenAI, Anthropic, Google Gemini, and custom providers.",
       "tags": [
         "agent",
@@ -342730,7 +346576,7 @@
       "id": "yetone.Magpie.CLI",
       "name": "magpie CLI",
       "publisher": "yetone",
-      "version": "0.1.7926",
+      "version": "0.1.7940",
       "description": "Pick every agent's model from one place - the terminal-only CLI build of magpie.",
       "tags": [
         "ai",
@@ -344209,6 +348055,24 @@
       }
     },
     {
+      "id": "yueTc.Y-Mail",
+      "name": "Y-Mail",
+      "publisher": "yueTc",
+      "version": "0.4.8",
+      "description": "A modern unified email manager.",
+      "tags": [
+        "email",
+        "email-client",
+        "mail"
+      ],
+      "category": "Communications",
+      "icon": {
+        "monogram": "YM",
+        "background": "#4338CA",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "yugecin.osukps",
       "name": "osukps",
       "publisher": "yugecin/Robin",
@@ -344549,6 +348413,27 @@
       "icon": {
         "monogram": "CR",
         "background": "#047857",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "Ywhome.AI-Tools",
+      "name": "AI-Tools",
+      "publisher": "AI-Tools Team",
+      "version": "1.1.14",
+      "description": "Manage MCP servers and AI agent skills for 36 AI clients in one desktop app",
+      "tags": [
+        "agent-skills",
+        "ai",
+        "configuration",
+        "desktop",
+        "developer-tools",
+        "mcp"
+      ],
+      "category": "Development",
+      "icon": {
+        "monogram": "AT",
+        "background": "#2563EB",
         "foreground": "#FFFFFF"
       }
     },
@@ -346727,6 +350612,29 @@
       }
     },
     {
+      "id": "zhitong.SoloPDF",
+      "name": "SoloPDF",
+      "publisher": "zhitong",
+      "version": "1.1.0",
+      "description": "Free, ad-free, local-first PDF reader & offline toolkit — highlights become Markdown notes",
+      "tags": [
+        "annotations",
+        "ebook-reader",
+        "epub",
+        "markdown",
+        "ocr",
+        "pdf",
+        "pdf-reader",
+        "tauri"
+      ],
+      "category": "Productivity",
+      "icon": {
+        "monogram": "SO",
+        "background": "#0F766E",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "zhitongblog.Ziplark",
       "name": "Ziplark",
       "publisher": "zhitongblog",
@@ -346882,6 +350790,30 @@
       "icon": {
         "monogram": "AL",
         "background": "#C2410C",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
+      "id": "Zhuk.QuickSoundTray",
+      "name": "QuickSoundTray",
+      "publisher": "Zhuk",
+      "version": "1.3.0",
+      "description": "Compact tray volume mixer for Windows with per-app volume, one-click device switching, a mic mute hotkey and sound modes.",
+      "tags": [
+        "audio",
+        "audio-switcher",
+        "hotkey",
+        "microphone",
+        "mixer",
+        "sound",
+        "tray",
+        "volume",
+        "volume-mixer"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "QU",
+        "background": "#2563EB",
         "foreground": "#FFFFFF"
       }
     },
@@ -347775,6 +351707,25 @@
       }
     },
     {
+      "id": "Zoorik.zoorikctl",
+      "name": "zoorikctl",
+      "publisher": "Zoorik",
+      "version": "0.4.5",
+      "description": "Prepare a Kubernetes cluster for Zoorik and connect it.",
+      "tags": [
+        "aks",
+        "cli",
+        "eks",
+        "kubernetes"
+      ],
+      "category": "Others",
+      "icon": {
+        "monogram": "ZO",
+        "background": "#047857",
+        "foreground": "#FFFFFF"
+      }
+    },
+    {
       "id": "Zophie.Sticker",
       "name": "Sticker",
       "publisher": "Zophie",
@@ -347909,7 +351860,7 @@
       "id": "ZSeven-W.OpenPencil",
       "name": "OpenPencil",
       "publisher": "OpenPencil contributors",
-      "version": "0.11.0",
+      "version": "0.11.1",
       "description": "An AI-native vector design tool that turns prompts into editable product interfaces.",
       "tags": [
         "ai",
